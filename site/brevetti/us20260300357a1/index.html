@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US20260300357A1: Adattamento di LLM per il recupero di informazioni tramite adapter — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un metodo per adattare modelli linguistici di grandi dimensioni (LLM) pre-addestrati al recupero di informazioni senza accedere ai parametri interni del modello. Un adapter trainabile trasforma gli embedding originali di query e corpus in embedding adattati, utilizzando funzioni" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us20260300357a1/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US20260300357A1: Adattamento di LLM per il recupero di informazioni tramite adapter — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un metodo per adattare modelli linguistici di grandi dimensioni (LLM) pre-addestrati al recupero di informazioni senza accedere ai parametri interni del modello. Un adapter trainabile trasforma gli embedding originali di query e corpus in embedding adattati, utilizzando funzioni" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us20260300357a1/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US20260300357A1",
+      "item": "https://www.osservatorioseo.com/brevetti/us20260300357a1/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US20260300357A1: Adattamento di LLM per il recupero di informazioni tramite adapter",
+  "description": "Il brevetto descrive un metodo per adattare modelli linguistici di grandi dimensioni (LLM) pre-addestrati al recupero di informazioni senza accedere ai parametri interni del modello. Un adapter trainabile trasforma gli embedding originali di query e corpus in embedding adattati, utilizzando funzioni di perdita (ranking loss, recovery loss, prediction loss) per ottimizzare la rilevanza tra query e documenti.",
+  "articleBody": "Il brevetto descrive un metodo per adattare modelli linguistici di grandi dimensioni (LLM) pre-addestrati al recupero di informazioni senza accedere ai parametri interni del modello. Un adapter trainabile trasforma gli embedding originali di query e corpus in embedding adattati, utilizzando funzioni di perdita (ranking loss, recovery loss, prediction loss) per ottimizzare la rilevanza tra query e documenti.\n\nLe rivendicazioni indipendenti 1 e 11 coprono un metodo e un sistema per addestrare un adapter per il recupero di informazioni. La rivendicazione 1 descrive un metodo che genera, tramite un encoder LLM fisso, un embedding originale della query e un embedding originale del corpus, mantenendo fissi i parametri dell\u0027encoder. Un adapter trainabile genera poi un embedding adattato della query e un embedding adattato del corpus a partire dagli embedding originali. Una rete predittore di query predice una query basandosi sull\u0027embedding adattato del corpus. Il metodo calcola una perdita di predizione (prediction loss) usando un regolarizzatore, confrontando la query predetta con la query originale, e aggiorna i parametri dell\u0027adapter trainabile in base a questa perdita, mantenendo fissi i parametri dell\u0027encoder LLM.\n\nLa rivendicazione 2 aggiunge il calcolo di una perdita di recupero (recovery loss) determinando la differenza tra l\u0027embedding originale del corpus e quello adattato, utilizzata per aggiornare ulteriormente l\u0027adapter. La rivendicazione 3 introduce il calcolo di un punteggio di rilevanza adattato (adapted relevance score) che rappresenta la similarit\u00e0 tra gli embedding adattati di query e corpus. La rivendicazione 4 specifica che questo punteggio pu\u00f2 essere determinato usando una funzione di similarit\u00e0 coseno. La rivendicazione 5 estende il metodo a una pluralit\u00e0 di corpora: per ciascuno viene generato un embedding adattato, calcolato un punteggio di rilevanza rispetto alla query, e prodotto un output di recupero ordinato classificando i corpora in base ai rispettivi punteggi tramite un matching engine.\n\nLa rivendicazione 6 specifica che l\u0027adapter trainabile pu\u00f2 comprendere un\u0027architettura di rete neurale condivisa applicata indipendentemente sia all\u0027embedding originale della query sia a quello del corpus. La rivendicazione 7 dettaglia che la predizione della query dall\u0027embedding adattato del corpus avviene generando un embedding predetto della query tramite una funzione di predizione, e la perdita di predizione \u00e8 calcolata come differenza vettoriale tra l\u0027embedding predetto e quello originale. La rivendicazione 8 chiarisce che l\u0027aggiornamento dei parametri dell\u0027adapter avviene modificando i pesi dell\u0027adapter senza accedere o modificare i pesi interni dell\u0027encoder LLM fisso. La rivendicazione 9 introduce l\u0027uso di una skip connection per determinare la differenza tra embedding originale e adattato della query. La rivendicazione 10 definisce che gli embedding originali sono rappresentazioni vettoriali numeriche di query e corpus in forma testuale.\n\nLa descrizione contempla un sistema denominato IR adapter che si integra sopra modelli di embedding LLM pre-addestrati e fissi per personalizzare il recupero di informazioni su dataset specifici. Il documento specifica ripetutamente che il metodo non richiede accesso ai parametri interni dei modelli pre-addestrati, operando solo sugli output di inferenza (paragrafi del Background e Summary). La descrizione menziona che i modelli pre-addestrati possono essere Sentence-T5-XL encoder (blocco 102, FIG. 2).\n\nIl sistema contempla tre tipi di regolarizzatori. Il recovery loss regularizer (blocchi 207, 208 in FIG. 2) minimizza la differenza tra embedding originali e adattati per evitare di perdere informazioni dal modello pre-addestrato, con la formula matematica specifica fornita nel testo. Il ranking loss supervised training model (blocco 213) confronta gli adapted relevance score con ground truth relevance score: penalizza il modello quando il punteggio adattato \u00e8 inferiore al ground truth, proporzionalmente alla differenza, mentre non penalizza quando \u00e8 uguale o superiore. Il prediction loss regularizer (blocco 214) predice la query dato il corpus, utilizzato quando il corpus \u00e8 rilevante per una particolare query.\n\nLa descrizione contempla l\u0027uso di coppie (query, corpus) etichettate come positive o negative (blocco 103). Le coppie positive indicano correlazione tra query e corpus, le negative assenza di correlazione. Il sistema calcola un adapted relevance score per ciascuna coppia usando una funzione di similarit\u00e0 coseno (blocco 105, elemento 211). La descrizione menziona l\u0027uso di skip connections (elementi 209, 210) per identificare le modifiche tra embedding originali e adattati.\n\nPer la SEO, questo brevetto potrebbe indicare un approccio al ranking di documenti basato su embedding adattati specificamente per compiti di recupero informazioni. Se applicato alla ricerca web, potrebbe significare che Google potrebbe adattare LLM generici al ranking di pagine web senza riaddestrarli completamente, utilizzando segnali di rilevanza query-documento. Il riferimento a ground truth relevance score potrebbe suggerire l\u0027uso di dati di training supervisionati per ottimizzare il matching tra query e contenuti. Tuttavia, la descrizione non specifica mai esplicitamente Google Search come ambito di applicazione: i riferimenti sono generici a information retrieval, corpus database, enterprise organization data (blocco 101, FIG. 3).\n\nLa menzione di evaluation su 14 BEIR retrieval datasets (sezione Detailed Description) suggerisce un contesto di ricerca accademica su benchmark standard di IR, non necessariamente produzione in Search. Il fatto che il brevetto enfatizzi l\u0027applicabilit\u00e0 a black-box embedding models potrebbe indicare interesse per sistemi dove i parametri del modello base non sono accessibili, scenario pi\u00f9 comune in contesti enterprise o API di terze parti che in sistemi proprietari interni.",
+  "wordCount": 837,
+  "datePublished": "2026-11-28T18:23:15.351913+00:00",
+  "dateModified": "2026-11-28T18:23:15.351913+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us20260300357a1/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Customizing Large Language Models For Information Retrieval",
+    "identifier": "US20260300357A1",
+    "url": "https://patents.google.com/patent/US20260300357A1/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US20260300357A1</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; DOMANDA DI BREVETTO · US20260300357A1</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Adattamento di LLM per il recupero di informazioni tramite adapter</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Customizing Large Language Models For Information Retrieval</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un metodo per adattare modelli linguistici di grandi dimensioni (LLM) pre-addestrati al recupero di informazioni senza accedere ai parametri interni del modello. Un adapter trainabile trasforma gli embedding originali di query e corpus in embedding adattati, utilizzando funzioni di perdita (ranking loss, recovery loss, prediction loss) per ottimizzare la rilevanza tra query e documenti.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Recupero di informazioni, non specificato se Search web</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">01 Ottobre 2026</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Pending</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Risposte AI in Search: sintesi e scelta delle fonti</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">20</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>Le rivendicazioni indipendenti 1 e 11 coprono un metodo e un sistema per addestrare un adapter per il recupero di informazioni. La rivendicazione 1 descrive un metodo che genera, tramite un encoder LLM fisso, un embedding originale della query e un embedding originale del corpus, mantenendo fissi i parametri dell&#39;encoder. Un adapter trainabile genera poi un embedding adattato della query e un embedding adattato del corpus a partire dagli embedding originali. Una rete predittore di query predice una query basandosi sull&#39;embedding adattato del corpus. Il metodo calcola una perdita di predizione (prediction loss) usando un regolarizzatore, confrontando la query predetta con la query originale, e aggiorna i parametri dell&#39;adapter trainabile in base a questa perdita, mantenendo fissi i parametri dell&#39;encoder LLM.</p>
+      <p>La rivendicazione 2 aggiunge il calcolo di una perdita di recupero (recovery loss) determinando la differenza tra l&#39;embedding originale del corpus e quello adattato, utilizzata per aggiornare ulteriormente l&#39;adapter. La rivendicazione 3 introduce il calcolo di un punteggio di rilevanza adattato (adapted relevance score) che rappresenta la similarità tra gli embedding adattati di query e corpus. La rivendicazione 4 specifica che questo punteggio può essere determinato usando una funzione di similarità coseno. La rivendicazione 5 estende il metodo a una pluralità di corpora: per ciascuno viene generato un embedding adattato, calcolato un punteggio di rilevanza rispetto alla query, e prodotto un output di recupero ordinato classificando i corpora in base ai rispettivi punteggi tramite un matching engine.</p>
+      <p>La rivendicazione 6 specifica che l&#39;adapter trainabile può comprendere un&#39;architettura di rete neurale condivisa applicata indipendentemente sia all&#39;embedding originale della query sia a quello del corpus. La rivendicazione 7 dettaglia che la predizione della query dall&#39;embedding adattato del corpus avviene generando un embedding predetto della query tramite una funzione di predizione, e la perdita di predizione è calcolata come differenza vettoriale tra l&#39;embedding predetto e quello originale. La rivendicazione 8 chiarisce che l&#39;aggiornamento dei parametri dell&#39;adapter avviene modificando i pesi dell&#39;adapter senza accedere o modificare i pesi interni dell&#39;encoder LLM fisso. La rivendicazione 9 introduce l&#39;uso di una skip connection per determinare la differenza tra embedding originale e adattato della query. La rivendicazione 10 definisce che gli embedding originali sono rappresentazioni vettoriali numeriche di query e corpus in forma testuale.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla un sistema denominato IR adapter che si integra sopra modelli di embedding LLM pre-addestrati e fissi per personalizzare il recupero di informazioni su dataset specifici. Il documento specifica ripetutamente che il metodo non richiede accesso ai parametri interni dei modelli pre-addestrati, operando solo sugli output di inferenza (paragrafi del Background e Summary). La descrizione menziona che i modelli pre-addestrati possono essere Sentence-T5-XL encoder (blocco 102, FIG. 2).</p>
+      <p>Il sistema contempla tre tipi di regolarizzatori. Il recovery loss regularizer (blocchi 207, 208 in FIG. 2) minimizza la differenza tra embedding originali e adattati per evitare di perdere informazioni dal modello pre-addestrato, con la formula matematica specifica fornita nel testo. Il ranking loss supervised training model (blocco 213) confronta gli adapted relevance score con ground truth relevance score: penalizza il modello quando il punteggio adattato è inferiore al ground truth, proporzionalmente alla differenza, mentre non penalizza quando è uguale o superiore. Il prediction loss regularizer (blocco 214) predice la query dato il corpus, utilizzato quando il corpus è rilevante per una particolare query.</p>
+      <p>La descrizione contempla l&#39;uso di coppie (query, corpus) etichettate come positive o negative (blocco 103). Le coppie positive indicano correlazione tra query e corpus, le negative assenza di correlazione. Il sistema calcola un adapted relevance score per ciascuna coppia usando una funzione di similarità coseno (blocco 105, elemento 211). La descrizione menziona l&#39;uso di skip connections (elementi 209, 210) per identificare le modifiche tra embedding originali e adattati.</p>
+      <p>Per la SEO, questo brevetto potrebbe indicare un approccio al ranking di documenti basato su embedding adattati specificamente per compiti di recupero informazioni. Se applicato alla ricerca web, potrebbe significare che Google potrebbe adattare LLM generici al ranking di pagine web senza riaddestrarli completamente, utilizzando segnali di rilevanza query-documento. Il riferimento a ground truth relevance score potrebbe suggerire l&#39;uso di dati di training supervisionati per ottimizzare il matching tra query e contenuti. Tuttavia, la descrizione non specifica mai esplicitamente Google Search come ambito di applicazione: i riferimenti sono generici a information retrieval, corpus database, enterprise organization data (blocco 101, FIG. 3).</p>
+      <p>La menzione di evaluation su 14 BEIR retrieval datasets (sezione Detailed Description) suggerisce un contesto di ricerca accademica su benchmark standard di IR, non necessariamente produzione in Search. Il fatto che il brevetto enfatizzi l&#39;applicabilità a black-box embedding models potrebbe indicare interesse per sistemi dove i parametri del modello base non sono accessibili, scenario più comune in contesti enterprise o API di terze parti che in sistemi proprietari interni.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto non dimostra che questo sistema sia implementato in Google Search: tutti i riferimenti sono generici a information retrieval, con menzioni di enterprise organization data e corpus database che suggeriscono possibili applicazioni non-web.</li>
+      <li>Non specifica quali segnali concreti di ranking web (link, comportamento utente, freshness) siano utilizzati: i ground truth relevance score menzionati potrebbero derivare da qualsiasi fonte di training supervisionato.</li>
+      <li>È una domanda di brevetto (A1) parte di una famiglia con continuation (US12675515B2), quindi rappresenta una protezione in corso e non un brevetto concesso indipendente.</li>
+      <li>La valutazione menzionata usa dataset BEIR di ricerca accademica, non dati di produzione di un motore di ricerca web, limitando le inferenze sull&#39;applicazione pratica in Search.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Concentrarsi sulla rilevanza semantica tra contenuto e intent della query resta fondamentale: il brevetto contempla ottimizzazione del matching query-documento tramite embedding, principio valido indipendentemente dall&#39;implementazione specifica.</li>
+      <li class="pl-2">Contenuti che rispondono chiaramente e direttamente alle query potrebbero essere favoriti: il sistema contemplato penalizza discrepanze tra rilevanza predetta e attesa, suggerendo valore nella corrispondenza esplicita query-contenuto.</li>
+      <li class="pl-2">Mantenere coerenza semantica nel contenuto è prudente: i recovery loss regularizer contemplati mirano a preservare informazioni semantiche originali durante l&#39;adattamento, indicando che alterazioni semantiche eccessive potrebbero essere problematiche.</li>
+      <li class="pl-2">Per contenuti enterprise o specializzati, assicurare che le relazioni query-contenuto siano chiare e verificabili resta una best practice, coerente con l&#39;approccio supervisionato contemplato nel brevetto.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">IR adapter</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Componente trainabile che si integra sopra un LLM fisso per adattare gli embedding al recupero di informazioni senza modificare i parametri del modello base</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">adapted query embedding / adapted corpus embedding</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Rappresentazioni vettoriali modificate di query e corpus, generate dall&#39;adapter per ottimizzare il matching nel recupero informazioni</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">recovery loss regularizer</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Funzione di perdita che minimizza la differenza tra embedding originali e adattati per evitare di perdere informazioni dal modello pre-addestrato</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">ranking loss</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Funzione di perdita che penalizza il modello quando gli adapted relevance score sono inferiori ai ground truth relevance score, proporzionalmente alla differenza</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">prediction loss regularizer</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Funzione di perdita che predice la query dato il corpus, utilizzata per addestrare l&#39;adapter quando il corpus è rilevante per una query specifica</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">adapted relevance score</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Punteggio di similarità tra embedding adattati di query e corpus, calcolato tipicamente con funzione di similarità coseno</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">ground truth relevance score</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Punteggio di rilevanza atteso per una coppia (query, corpus), usato come riferimento per addestrare l&#39;adapter tramite confronto con gli adapted relevance score</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">skip connection</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Connessione che mappa la differenza tra embedding originali e adattati per identificare le modifiche introdotte dall&#39;adapter</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; FAMIGLIA BREVETTUALE</h2>
+    <p class="text-sm text-on-surface-variant mb-4">Pubblicazioni collegate per priorità. Una continuation estende la tutela dello stesso trovato: non è una prova indipendente.</p>
+    <div class="flex flex-col divide-y divide-outline-variant border-t border-b border-outline-variant">
+      <a href="https://patents.google.com/patent/US12675515B2/en" rel="nofollow noopener" target="_blank" class="py-3 flex items-baseline gap-4 group hover:bg-surface-container-lowest transition-colors">
+        <span class="text-sm font-mono text-white shrink-0 w-44">US12675515B2</span>
+        <span class="flex-1 text-sm text-on-surface-variant group-hover:text-primary-container">Customizing large language models for information retrieval</span>
+        <span class="text-[10px] font-mono uppercase text-outline shrink-0">Continuation</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US20260300357A1/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 28 Novembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>

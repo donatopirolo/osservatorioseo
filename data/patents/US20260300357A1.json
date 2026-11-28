@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US20260300357A1",
+    "title": "Customizing Large Language Models For Information Retrieval",
+    "abstract": "Aspects of the disclosed technology include techniques and mechanisms for customizing large language models (LLMs) for information retrieval (IR). For a plurality of (query, corpus) pairs, an IR adapter may generate embeddings and adapted embeddings associated with each of the query and the corpus. The IR adapter may analyze the adapted embeddings using a similarity function to determine the similarity between the adapted embeddings. The output of the similarity function may be used to determine a correlation between the query and the corpus, wherein the correlation may be fed back into the IR adapter to train an LLM.",
+    "claims": [
+      "1 . A computer-implemented method for training an information retrieval (IR) adapter, the method comprising: generating, using a fixed large language model (LLM) encoder, an original query embedding representing a query and an original corpus embedding representing a corpus, wherein parameters of the fixed LLM encoder are fixed; generating, using a trainable IR adapter, an adapted query embedding from the original query embedding and an adapted corpus embedding from the original corpus embedding; predicting, using a query predictor network, a predicted query based on the adapted corpus embedding; calculating a prediction loss using a prediction loss regularizer based on the predicted query and the query; and updating parameters of the trainable IR adapter based at least in part on the prediction loss, wherein the parameters of the fixed LLM encoder remain fixed during said updating.",
+      "2 . The computer-implemented method of claim 1 , further comprising: calculating a recovery loss using a recovery loss regularizer by determining a difference between the original corpus embedding and the adapted corpus embedding; and updating the parameters of the trainable IR adapter further based on the recovery loss.",
+      "3 . The computer-implemented method of claim 1 , further comprising: determining an adapted relevance score representing a similarity between the adapted query embedding and the adapted corpus embedding.",
+      "4 . The computer-implemented method of claim 3 , wherein the adapted relevance score is determined using a cosine similarity function.",
+      "5 . The computer-implemented method of claim 3 , further comprising: receiving a plurality of corpora; generating an adapted corpus embedding for each of the plurality of corpora; determining an adapted relevance score for each of the plurality of corpora relative to the query; and outputting a sorted retrieval output by ranking the plurality of corpora based on their respective adapted relevance scores using a matching engine.",
+      "6 . The computer-implemented method of claim 1 , wherein the trainable IR adapter comprises a shared neural network architecture that is applied independently to both the original query embedding and the original corpus embedding.",
+      "7 . The computer-implemented method of claim 1 , wherein predicting the predicted query based on the adapted corpus embedding comprises: generating, using a prediction function of the query predictor network, a predicted query embedding from the adapted corpus embedding; and wherein calculating the prediction loss comprises determining a vector difference between the predicted query embedding and the original query embedding.",
+      "8 . The computer-implemented method of claim 1 , wherein updating the parameters of the trainable IR adapter comprises modifying weights of the trainable IR adapter without accessing or modifying internal weights of the fixed LLM encoder.",
+      "9 . The computer-implemented method of claim 1 , further comprising: determining, using a skip connection, a difference between the original query embedding and the adapted query embedding.",
+      "10 . The computer-implemented method of claim 1 , wherein the original query embedding comprises a numerical vector representation of the query in text form, and wherein the original corpus embedding comprises a numerical vector representation of the corpus in text form.",
+      "11 . An information retrieval (IR) adapter for customizing large language models (LLMs), the IR adapter comprising: one or more processors; memory comprising instructions, which, when executed, cause the IR adapter to: generate, using a fixed large language model (LLM) encoder, an original query embedding representing a query and an original corpus embedding representing a corpus, wherein parameters of the fixed LLM encoder are fixed; transform the original query embedding to an adapted query embedding and the original corpus embedding to an adapted corpus embedding; predict, using a query predictor network, a predicted query based on the adapted corpus embedding; calculate a prediction loss using a prediction loss regularizer based on the predicted query and the query; and update parameters of the IR adapter based at least in part on the prediction loss, wherein the parameters of the fixed LLM encoder remain fixed during said updating.",
+      "12 . The IR adapter of claim 11 , wherein the instructions, when executed, further cause the IR adapter to: calculate a recovery loss using a recovery loss regularizer by determining a difference between the original corpus embedding and the adapted corpus embedding; and update the parameters of the IR adapter further based on the recovery loss.",
+      "13 . The IR adapter of claim 11 , wherein the instructions, when executed, further cause the IR adapter to: determine an adapted relevance score representing a similarity between the adapted query embedding and the adapted corpus embedding.",
+      "14 . The IR adapter of claim 13 , wherein the adapted relevance score is determined using a cosine similarity function.",
+      "15 . The IR adapter of claim 13 , wherein the instructions, when executed, further cause the IR adapter to: receive a plurality of corpora; generate an adapted corpus embedding for each of the plurality of corpora; determine an adapted relevance score for each of the plurality of corpora relative to the query; and output a sorted retrieval output by ranking the plurality of corpora based on their respective adapted relevance scores using a matching engine.",
+      "16 . The IR adapter of claim 11 , wherein the IR adapter comprises a shared neural network architecture that is applied independently to both the original query embedding and the original corpus embedding.",
+      "17 . The IR adapter of claim 11 , wherein predicting the predicted query based on the adapted corpus embedding further causes the IR adapter to: generate, using a prediction function of the query predictor network, a predicted query embedding from the adapted corpus embedding; and wherein calculating the prediction loss comprises determining a vector difference between the predicted query embedding and the original query embedding.",
+      "18 . The IR adapter of claim 11 , wherein updating the parameters of the IR adapter comprises modifying weights of the IR adapter without accessing or modifying internal weights of the fixed LLM encoder.",
+      "19 . The IR adapter of claim 11 , wherein the instructions, when executed, further cause the IR adapter to: determine, using a skip connection, a difference between the original query embedding and the adapted query embedding.",
+      "20 . The IR adapter of claim 11 , wherein the original query embedding comprises a numerical vector representation of the query in text form, and wherein the original corpus embedding comprises a numerical vector representation of the corpus in text form."
+    ],
+    "independent_claims": [
+      "1 . A computer-implemented method for training an information retrieval (IR) adapter, the method comprising: generating, using a fixed large language model (LLM) encoder, an original query embedding representing a query and an original corpus embedding representing a corpus, wherein parameters of the fixed LLM encoder are fixed; generating, using a trainable IR adapter, an adapted query embedding from the original query embedding and an adapted corpus embedding from the original corpus embedding; predicting, using a query predictor network, a predicted query based on the adapted corpus embedding; calculating a prediction loss using a prediction loss regularizer based on the predicted query and the query; and updating parameters of the trainable IR adapter based at least in part on the prediction loss, wherein the parameters of the fixed LLM encoder remain fixed during said updating.",
+      "11 . An information retrieval (IR) adapter for customizing large language models (LLMs), the IR adapter comprising: one or more processors; memory comprising instructions, which, when executed, cause the IR adapter to: generate, using a fixed large language model (LLM) encoder, an original query embedding representing a query and an original corpus embedding representing a corpus, wherein parameters of the fixed LLM encoder are fixed; transform the original query embedding to an adapted query embedding and the original corpus embedding to an adapted corpus embedding; predict, using a query predictor network, a predicted query based on the adapted corpus embedding; calculate a prediction loss using a prediction loss regularizer based on the predicted query and the query; and update parameters of the IR adapter based at least in part on the prediction loss, wherein the parameters of the fixed LLM encoder remain fixed during said updating."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Jinsung Yoon",
+      "Sercan Omer Arik"
+    ],
+    "priority_date": null,
+    "filing_date": "2026-06-10",
+    "publication_date": "2026-10-01",
+    "status": "Pending",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/30",
+      "G06F16/33",
+      "G06F16/3331",
+      "G06F16/334",
+      "G06F16/3347",
+      "G06F16/332"
+    ],
+    "family": [
+      {
+        "number": "US12675515B2",
+        "relation": "Continuation",
+        "direction": "parent",
+        "title": "Customizing large language models for information retrieval"
+      }
+    ],
+    "cited_by_count": 0
+  },
+  "analysis": {
+    "title_it": "Adattamento di LLM per il recupero di informazioni tramite adapter",
+    "summary": "Il brevetto descrive un metodo per adattare modelli linguistici di grandi dimensioni (LLM) pre-addestrati al recupero di informazioni senza accedere ai parametri interni del modello. Un adapter trainabile trasforma gli embedding originali di query e corpus in embedding adattati, utilizzando funzioni di perdita (ranking loss, recovery loss, prediction loss) per ottimizzare la rilevanza tra query e documenti.",
+    "theme": "selezione_fonti_ai",
+    "seo_relevance": 3,
+    "scope": "Recupero di informazioni, non specificato se Search web",
+    "what_it_claims": "Le rivendicazioni indipendenti 1 e 11 coprono un metodo e un sistema per addestrare un adapter per il recupero di informazioni. La rivendicazione 1 descrive un metodo che genera, tramite un encoder LLM fisso, un embedding originale della query e un embedding originale del corpus, mantenendo fissi i parametri dell'encoder. Un adapter trainabile genera poi un embedding adattato della query e un embedding adattato del corpus a partire dagli embedding originali. Una rete predittore di query predice una query basandosi sull'embedding adattato del corpus. Il metodo calcola una perdita di predizione (prediction loss) usando un regolarizzatore, confrontando la query predetta con la query originale, e aggiorna i parametri dell'adapter trainabile in base a questa perdita, mantenendo fissi i parametri dell'encoder LLM.\n\nLa rivendicazione 2 aggiunge il calcolo di una perdita di recupero (recovery loss) determinando la differenza tra l'embedding originale del corpus e quello adattato, utilizzata per aggiornare ulteriormente l'adapter. La rivendicazione 3 introduce il calcolo di un punteggio di rilevanza adattato (adapted relevance score) che rappresenta la similarità tra gli embedding adattati di query e corpus. La rivendicazione 4 specifica che questo punteggio può essere determinato usando una funzione di similarità coseno. La rivendicazione 5 estende il metodo a una pluralità di corpora: per ciascuno viene generato un embedding adattato, calcolato un punteggio di rilevanza rispetto alla query, e prodotto un output di recupero ordinato classificando i corpora in base ai rispettivi punteggi tramite un matching engine.\n\nLa rivendicazione 6 specifica che l'adapter trainabile può comprendere un'architettura di rete neurale condivisa applicata indipendentemente sia all'embedding originale della query sia a quello del corpus. La rivendicazione 7 dettaglia che la predizione della query dall'embedding adattato del corpus avviene generando un embedding predetto della query tramite una funzione di predizione, e la perdita di predizione è calcolata come differenza vettoriale tra l'embedding predetto e quello originale. La rivendicazione 8 chiarisce che l'aggiornamento dei parametri dell'adapter avviene modificando i pesi dell'adapter senza accedere o modificare i pesi interni dell'encoder LLM fisso. La rivendicazione 9 introduce l'uso di una skip connection per determinare la differenza tra embedding originale e adattato della query. La rivendicazione 10 definisce che gli embedding originali sono rappresentazioni vettoriali numeriche di query e corpus in forma testuale.",
+    "seo_reading": "La descrizione contempla un sistema denominato IR adapter che si integra sopra modelli di embedding LLM pre-addestrati e fissi per personalizzare il recupero di informazioni su dataset specifici. Il documento specifica ripetutamente che il metodo non richiede accesso ai parametri interni dei modelli pre-addestrati, operando solo sugli output di inferenza (paragrafi del Background e Summary). La descrizione menziona che i modelli pre-addestrati possono essere Sentence-T5-XL encoder (blocco 102, FIG. 2).\n\nIl sistema contempla tre tipi di regolarizzatori. Il recovery loss regularizer (blocchi 207, 208 in FIG. 2) minimizza la differenza tra embedding originali e adattati per evitare di perdere informazioni dal modello pre-addestrato, con la formula matematica specifica fornita nel testo. Il ranking loss supervised training model (blocco 213) confronta gli adapted relevance score con ground truth relevance score: penalizza il modello quando il punteggio adattato è inferiore al ground truth, proporzionalmente alla differenza, mentre non penalizza quando è uguale o superiore. Il prediction loss regularizer (blocco 214) predice la query dato il corpus, utilizzato quando il corpus è rilevante per una particolare query.\n\nLa descrizione contempla l'uso di coppie (query, corpus) etichettate come positive o negative (blocco 103). Le coppie positive indicano correlazione tra query e corpus, le negative assenza di correlazione. Il sistema calcola un adapted relevance score per ciascuna coppia usando una funzione di similarità coseno (blocco 105, elemento 211). La descrizione menziona l'uso di skip connections (elementi 209, 210) per identificare le modifiche tra embedding originali e adattati.\n\nPer la SEO, questo brevetto potrebbe indicare un approccio al ranking di documenti basato su embedding adattati specificamente per compiti di recupero informazioni. Se applicato alla ricerca web, potrebbe significare che Google potrebbe adattare LLM generici al ranking di pagine web senza riaddestrarli completamente, utilizzando segnali di rilevanza query-documento. Il riferimento a ground truth relevance score potrebbe suggerire l'uso di dati di training supervisionati per ottimizzare il matching tra query e contenuti. Tuttavia, la descrizione non specifica mai esplicitamente Google Search come ambito di applicazione: i riferimenti sono generici a information retrieval, corpus database, enterprise organization data (blocco 101, FIG. 3).\n\nLa menzione di evaluation su 14 BEIR retrieval datasets (sezione Detailed Description) suggerisce un contesto di ricerca accademica su benchmark standard di IR, non necessariamente produzione in Search. Il fatto che il brevetto enfatizzi l'applicabilità a black-box embedding models potrebbe indicare interesse per sistemi dove i parametri del modello base non sono accessibili, scenario più comune in contesti enterprise o API di terze parti che in sistemi proprietari interni.",
+    "limits": [
+      "Il brevetto non dimostra che questo sistema sia implementato in Google Search: tutti i riferimenti sono generici a information retrieval, con menzioni di enterprise organization data e corpus database che suggeriscono possibili applicazioni non-web.",
+      "Non specifica quali segnali concreti di ranking web (link, comportamento utente, freshness) siano utilizzati: i ground truth relevance score menzionati potrebbero derivare da qualsiasi fonte di training supervisionato.",
+      "È una domanda di brevetto (A1) parte di una famiglia con continuation (US12675515B2), quindi rappresenta una protezione in corso e non un brevetto concesso indipendente.",
+      "La valutazione menzionata usa dataset BEIR di ricerca accademica, non dati di produzione di un motore di ricerca web, limitando le inferenze sull'applicazione pratica in Search."
+    ],
+    "implications": [
+      "Concentrarsi sulla rilevanza semantica tra contenuto e intent della query resta fondamentale: il brevetto contempla ottimizzazione del matching query-documento tramite embedding, principio valido indipendentemente dall'implementazione specifica.",
+      "Contenuti che rispondono chiaramente e direttamente alle query potrebbero essere favoriti: il sistema contemplato penalizza discrepanze tra rilevanza predetta e attesa, suggerendo valore nella corrispondenza esplicita query-contenuto.",
+      "Mantenere coerenza semantica nel contenuto è prudente: i recovery loss regularizer contemplati mirano a preservare informazioni semantiche originali durante l'adattamento, indicando che alterazioni semantiche eccessive potrebbero essere problematiche.",
+      "Per contenuti enterprise o specializzati, assicurare che le relazioni query-contenuto siano chiare e verificabili resta una best practice, coerente con l'approccio supervisionato contemplato nel brevetto."
+    ],
+    "key_terms": [
+      {
+        "term": "IR adapter",
+        "explanation": "Componente trainabile che si integra sopra un LLM fisso per adattare gli embedding al recupero di informazioni senza modificare i parametri del modello base"
+      },
+      {
+        "term": "adapted query embedding / adapted corpus embedding",
+        "explanation": "Rappresentazioni vettoriali modificate di query e corpus, generate dall'adapter per ottimizzare il matching nel recupero informazioni"
+      },
+      {
+        "term": "recovery loss regularizer",
+        "explanation": "Funzione di perdita che minimizza la differenza tra embedding originali e adattati per evitare di perdere informazioni dal modello pre-addestrato"
+      },
+      {
+        "term": "ranking loss",
+        "explanation": "Funzione di perdita che penalizza il modello quando gli adapted relevance score sono inferiori ai ground truth relevance score, proporzionalmente alla differenza"
+      },
+      {
+        "term": "prediction loss regularizer",
+        "explanation": "Funzione di perdita che predice la query dato il corpus, utilizzata per addestrare l'adapter quando il corpus è rilevante per una query specifica"
+      },
+      {
+        "term": "adapted relevance score",
+        "explanation": "Punteggio di similarità tra embedding adattati di query e corpus, calcolato tipicamente con funzione di similarità coseno"
+      },
+      {
+        "term": "ground truth relevance score",
+        "explanation": "Punteggio di rilevanza atteso per una coppia (query, corpus), usato come riferimento per addestrare l'adapter tramite confronto con gli adapted relevance score"
+      },
+      {
+        "term": "skip connection",
+        "explanation": "Connessione che mappa la differenza tra embedding originali e adattati per identificare le modifiche introdotte dall'adapter"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-11-28T18:23:15.351913Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.06917112
+}
