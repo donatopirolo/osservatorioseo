@@ -1,0 +1,88 @@
+--- prev
++++ curr
+@@ -1,3 +1,3 @@
+-# The /llms.txt file, v2
++# The /llms.txt file, v2.1
+ 
+ A proposal to standardise on using an `/llms.txt` file to provide information to help agents use a website. 
+@@ -13,5 +13,5 @@
+ Modified
+ 
+-August 10, 2026
++November 28, 2026
+ 
+ ## Background
+@@ -21,5 +21,5 @@
+ But web pages are built for people. An HTML page wraps its information in navigation, ads, and JavaScript, and converting it back into clean text is difficult and imprecise. Context windows, while larger than they were, are still too small for most websites in their entirety, and every wasted token costs time and money. Agents are best served by concise, expert-level information gathered in a single, accessible location.
+ 
+-This is v2 of the proposal, updated based on what I learned from two years of adoption: thousands of sites publish an llms.txt file, documentation platforms generate one automatically, and Chrome’s Lighthouse audits sites for one as part of its agentic browsing checks. The AI labs themselves publish llms.txt files for their own developer docs: OpenAI, Anthropic, and Gemini. The Changes page describes what changed since v1, and why.
++This is v2.1 of the proposal, updated based on what I learned from two years of adoption: thousands of sites publish an llms.txt file, documentation platforms generate one automatically, and Chrome’s Lighthouse audits sites for one as part of its agentic browsing checks. The AI labs themselves publish llms.txt files for their own developer docs: OpenAI, Anthropic, and Gemini. The Changes page describes what changed since v1, and why.
+ 
+ ## Proposal
+@@ -57,7 +57,8 @@
+  * An H1 with the name of the project or site. This is the only required section
+  * A blockquote with a short summary of the project, containing key information necessary for understanding the rest of the file
+- * Zero or more markdown sections (e.g. paragraphs, lists, etc) of any type except headings, containing more detailed information about the project and how to interpret the provided files
+- * Zero or more markdown sections delimited by H2 headers, containing “file lists” of URLs where further detail is available 
+- * Each “file list” is a markdown list, containing a required markdown hyperlink `[name](url)`, then optionally a `:` and notes about the file.
++ * An optional standalone `Base URL: https://.../` line in the top section, setting the base URL for resolving relative links. Parsers append a trailing `/` if missing. When omitted, relative links resolve against the URL the `llms.txt` file was fetched from
++ * Zero or more markdown blocks (paragraphs, lists, code blocks, or H3+ subheadings; H1 and H2 are reserved) containing more detailed information about the project and how to interpret the provided files
++ * Zero or more markdown sections delimited by H2 headers, containing an optional brief summary paragraph followed by a “file list” of URLs where further detail is available 
++ * Each “file list” is a markdown list, containing a required markdown hyperlink `[name](url)` (relative to `Base URL:` or the file’s own URL, or an absolute URL), then optionally a `:` and notes about the file.
+ 
+ Here is a mock example:
+@@ -68,17 +69,23 @@
+  > Optional description goes here
+  
++ Base URL: https://example.com/docs/
++ 
+  Optional details go here
++ 
++ ### Optional subheading
++ 
++ More guidance goes here
+  
+  ## Section name
+  
+- - [Link title](https://link_url): Optional link details
++ Optional short summary of what this section covers.
+  
+- ## Optional
++ - [Link title](page.html.md): Optional link details
+  
+- - [Link title](https://link_url)
++ ## External resources
++ 
++ - [External title](https://other.example/guide.md)
+ 
+ __
+-
+-The “Optional” section is used, by convention, for secondary information: links an agent can skip when a shorter context is needed.
+ 
+ ## Existing standards
+@@ -105,4 +112,6 @@
+  > FastHTML is a python library which brings together Starlette, Uvicorn, HTMX, and fastcore's `FT` "FastTags" into a library for creating server-rendered hypermedia applications.
+  
++ Base URL: https://www.fastht.ml/docs/
++ 
+  Important notes:
+  
+@@ -112,5 +121,5 @@
+  ## Docs
+  
+- - [FastHTML quick start](https://fastht.ml/docs/tutorials/quickstart_for_web_devs.html.md): A brief overview of many FastHTML features
++ - [FastHTML quick start](tutorials/quickstart_for_web_devs.html.md): A brief overview of many FastHTML features
+  - [HTMX reference](https://github.com/bigskysoftware/htmx/blob/master/www/content/reference.md): Brief description of all HTMX attributes, CSS classes, headers, events, extensions, js lib methods, and config options
+  
+@@ -119,7 +128,9 @@
+  - [Todo list application](https://github.com/AnswerDotAI/fasthtml/blob/main/examples/adv_app.py): Detailed walk-thru of a complete CRUD app in FastHTML showing idiomatic use of FastHTML and HTMX patterns.
+  
+- ## Optional
++ ## Reference
+  
+- - [Starlette full documentation](https://gist.githubusercontent.com/jph00/809e4a4808d4510be0e3dc9565e9cbd3/raw/9b717589ca44cedc8aaf00b2b8cacef922964c0f/starlette-sml.md): A subset of the Starlette documentation useful for FastHTML development. 
++ Underlying libraries used by FastHTML.
++ 
++ - [Starlette full documentation](https://gist.githubusercontent.com/jph00/809e4a4808d4510be0e3dc9565e9cbd3/raw/9b717589ca44cedc8aaf00b2b8cacef922964c0f/starlette-sml.md): A subset of the Starlette documentation useful for FastHTML development.
+ 
+ __
