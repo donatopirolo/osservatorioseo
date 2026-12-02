@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US20260288891A1: Ricerca basata su task con modelli machine-learned — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un sistema di ricerca che utilizza modelli machine-learned per scomporre query task-based (es. &#39;pianifica viaggio a Parigi&#39;) in subtask (voli, hotel, ristoranti). I risultati vengono ordinati secondo punteggi di interazione utente e la pagina dei risultati si aggiorna dinamicame" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us20260288891a1/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US20260288891A1: Ricerca basata su task con modelli machine-learned — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un sistema di ricerca che utilizza modelli machine-learned per scomporre query task-based (es. &#39;pianifica viaggio a Parigi&#39;) in subtask (voli, hotel, ristoranti). I risultati vengono ordinati secondo punteggi di interazione utente e la pagina dei risultati si aggiorna dinamicame" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us20260288891a1/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US20260288891A1",
+      "item": "https://www.osservatorioseo.com/brevetti/us20260288891a1/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US20260288891A1: Ricerca basata su task con modelli machine-learned",
+  "description": "Il brevetto descrive un sistema di ricerca che utilizza modelli machine-learned per scomporre query task-based (es. \u0027pianifica viaggio a Parigi\u0027) in subtask (voli, hotel, ristoranti). I risultati vengono ordinati secondo punteggi di interazione utente e la pagina dei risultati si aggiorna dinamicamente durante la navigazione in base alle interazioni dell\u0027utente. Il sistema consente inoltre ai content provider di targetizzare contenuti sponsorizzati su task e subtask generati automaticamente dai modelli.",
+  "articleBody": "Il brevetto descrive un sistema di ricerca che utilizza modelli machine-learned per scomporre query task-based (es. \u0027pianifica viaggio a Parigi\u0027) in subtask (voli, hotel, ristoranti). I risultati vengono ordinati secondo punteggi di interazione utente e la pagina dei risultati si aggiorna dinamicamente durante la navigazione in base alle interazioni dell\u0027utente. Il sistema consente inoltre ai content provider di targetizzare contenuti sponsorizzati su task e subtask generati automaticamente dai modelli.\n\nLe rivendicazioni indipendenti (1, 15, 20) coprono un sistema che riceve una query utente, determina tramite un modello multi-task machine-learned che la query \u00e8 associata a un primo e secondo subtask di un task, esegue ricerche separate per ciascun subtask ottenendo rispettivi content item, presenta i risultati ordinandoli secondo user interaction score (il primo content item sopra il secondo se il suo score \u00e8 maggiore), modifica lo score del secondo subtask in risposta a interazione utente con il secondo content item, e aggiorna dinamicamente la pagina dei risultati per includere un terzo content item associato al secondo subtask mentre la pagina viene scrollata.\n\nLe rivendicazioni dipendenti aggiungono dettagli rilevanti: la rivendicazione 2 contempla l\u0027ottenimento di web resource da un content provider, con il primo content item associato a un primo prodotto e il secondo a un secondo prodotto, determinando che i prodotti sono associati ai rispettivi subtask. La rivendicazione 3 prevede la presentazione del subtask al content provider come potenziale targeting per contenuti sponsorizzati. La rivendicazione 4 specifica che il modello multi-task pu\u00f2 essere addestrato usando dati del content provider. La rivendicazione 5 copre il riordinamento dei risultati in una query successiva basato sugli score di interazione aggiornati. La rivendicazione 6 indica addestramento tramite reinforcement learning from human feedback (RLHF) includendo le interazioni utente. La rivendicazione 7 contempla comandi di scrolling, la 8 comandi di pagina successiva. La rivendicazione 9 prevede un routing: se la query non \u00e8 associata a task, viene processata da un large language model per generare una risposta. La rivendicazione 10 indica che il modello genera la pagina basandosi su interazioni utente storiche. La rivendicazione 11 copre contenuti sponsorizzati associati al subtask, generati dal modello basandosi su interazioni con il primo content item. La rivendicazione 12 specifica che lo score \u00e8 calcolato come aggregazione di interazioni di pi\u00f9 utenti con content item associati al subtask. La rivendicazione 13 prevede aggiornamento dei parametri del modello basato su interazioni utente. La rivendicazione 14 contempla la generazione di subtask e la loro presentazione a content provider.\n\nLa descrizione contempla un sistema che utilizza LLM e modelli multi-task machine-learned per processare query task-based. Il sistema pu\u00f2 dividere un task di alto livello come \u0027plan for a Paris trip\u0027 in subtask quali \u0027flights to Paris\u0027, \u0027hotels in Paris\u0027, \u0027restaurants in Paris\u0027 (paragrafi che descrivono FIG. 1). Viene contemplato un user interface per content provider che presenta suggested tasks and subtasks generati dai modelli, consentendo targeting di interi task o singoli subtask (FIG. 2, paragrafo che descrive l\u0027interfaccia 200).\n\nLa descrizione contempla una dynamic search result page che si aggiorna in real-time basandosi su user interaction. Per query ampie come \u0027Paris\u0027, il sistema pu\u00f2 inizialmente presentare risultati ordinati secondo predicted subtask aggregati da pi\u00f9 utenti, poi aggiornare dinamicamente la pagina quando l\u0027utente interagisce maggiormente con un subtask specifico (es. news invece di travel), mostrando pi\u00f9 contenuti associati a quel subtask durante lo scrolling o al click su pagina successiva (FIG. 3, flow diagram 300). Il modello multi-task pu\u00f2 essere addestrato usando content provider data e RLHF data, che include advertiser flow data, advertiser feedback data e altri user data (sezione che descrive method 600, operazione 602).\n\nViene contemplato che lo user interaction score possa essere calcolato come aggregazione di interazioni di pi\u00f9 utenti con content item associati a un subtask (rivendicazione 12). Il sistema pu\u00f2 utilizzare reinforcement learning per aggiornare parametri del modello basandosi su interazioni utente (rivendicazione 6, 13). La descrizione menziona che i modelli multi-task possono generare subset di subtask come \u0027flights and hotels\u0027 o \u0027hotels and rental cars\u0027 per facilitare il targeting da parte dei content provider (paragrafo sulla training del multi-task model).\n\nPer la SEO, questo potrebbe significare che Google stia esplorando modalit\u00e0 di organizzazione dei risultati non pi\u00f9 solo per query ma per task e subtask, con ordinamento dinamico basato su segnali comportamentali aggregati e personalizzati. I content provider potrebbero targetizzare contenuti sponsorizzati a livelli di astrazione superiori rispetto alle keyword tradizionali. Tuttavia, l\u0027applicazione pratica dipenderebbe da quanto il sistema riesca a identificare correttamente i task dalle query e quanto gli utenti interagiscano effettivamente con risultati organizzati in questo modo. La descrizione non fornisce metriche di performance n\u00e9 indica che questo sistema sia gi\u00e0 in produzione in Google Search.",
+  "wordCount": 771,
+  "datePublished": "2026-12-02T08:11:08.129592+00:00",
+  "dateModified": "2026-12-02T08:11:08.129592+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us20260288891a1/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Search System Having Task-Based Machined-Learned Models",
+    "identifier": "US20260288891A1",
+    "url": "https://patents.google.com/patent/US20260288891A1/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US20260288891A1</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; DOMANDA DI BREVETTO · US20260288891A1</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Ricerca basata su task con modelli machine-learned</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Search System Having Task-Based Machined-Learned Models</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un sistema di ricerca che utilizza modelli machine-learned per scomporre query task-based (es. &#39;pianifica viaggio a Parigi&#39;) in subtask (voli, hotel, ristoranti). I risultati vengono ordinati secondo punteggi di interazione utente e la pagina dei risultati si aggiorna dinamicamente durante la navigazione in base alle interazioni dell&#39;utente. Il sistema consente inoltre ai content provider di targetizzare contenuti sponsorizzati su task e subtask generati automaticamente dai modelli.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Ricerca task-based, contenuti sponsorizzati</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">24 Settembre 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2023-12-20</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Pending</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Organizzazione dei risultati per temi</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">20</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>Le rivendicazioni indipendenti (1, 15, 20) coprono un sistema che riceve una query utente, determina tramite un modello multi-task machine-learned che la query è associata a un primo e secondo subtask di un task, esegue ricerche separate per ciascun subtask ottenendo rispettivi content item, presenta i risultati ordinandoli secondo user interaction score (il primo content item sopra il secondo se il suo score è maggiore), modifica lo score del secondo subtask in risposta a interazione utente con il secondo content item, e aggiorna dinamicamente la pagina dei risultati per includere un terzo content item associato al secondo subtask mentre la pagina viene scrollata.</p>
+      <p>Le rivendicazioni dipendenti aggiungono dettagli rilevanti: la rivendicazione 2 contempla l&#39;ottenimento di web resource da un content provider, con il primo content item associato a un primo prodotto e il secondo a un secondo prodotto, determinando che i prodotti sono associati ai rispettivi subtask. La rivendicazione 3 prevede la presentazione del subtask al content provider come potenziale targeting per contenuti sponsorizzati. La rivendicazione 4 specifica che il modello multi-task può essere addestrato usando dati del content provider. La rivendicazione 5 copre il riordinamento dei risultati in una query successiva basato sugli score di interazione aggiornati. La rivendicazione 6 indica addestramento tramite reinforcement learning from human feedback (RLHF) includendo le interazioni utente. La rivendicazione 7 contempla comandi di scrolling, la 8 comandi di pagina successiva. La rivendicazione 9 prevede un routing: se la query non è associata a task, viene processata da un large language model per generare una risposta. La rivendicazione 10 indica che il modello genera la pagina basandosi su interazioni utente storiche. La rivendicazione 11 copre contenuti sponsorizzati associati al subtask, generati dal modello basandosi su interazioni con il primo content item. La rivendicazione 12 specifica che lo score è calcolato come aggregazione di interazioni di più utenti con content item associati al subtask. La rivendicazione 13 prevede aggiornamento dei parametri del modello basato su interazioni utente. La rivendicazione 14 contempla la generazione di subtask e la loro presentazione a content provider.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla un sistema che utilizza LLM e modelli multi-task machine-learned per processare query task-based. Il sistema può dividere un task di alto livello come &#39;plan for a Paris trip&#39; in subtask quali &#39;flights to Paris&#39;, &#39;hotels in Paris&#39;, &#39;restaurants in Paris&#39; (paragrafi che descrivono FIG. 1). Viene contemplato un user interface per content provider che presenta suggested tasks and subtasks generati dai modelli, consentendo targeting di interi task o singoli subtask (FIG. 2, paragrafo che descrive l&#39;interfaccia 200).</p>
+      <p>La descrizione contempla una dynamic search result page che si aggiorna in real-time basandosi su user interaction. Per query ampie come &#39;Paris&#39;, il sistema può inizialmente presentare risultati ordinati secondo predicted subtask aggregati da più utenti, poi aggiornare dinamicamente la pagina quando l&#39;utente interagisce maggiormente con un subtask specifico (es. news invece di travel), mostrando più contenuti associati a quel subtask durante lo scrolling o al click su pagina successiva (FIG. 3, flow diagram 300). Il modello multi-task può essere addestrato usando content provider data e RLHF data, che include advertiser flow data, advertiser feedback data e altri user data (sezione che descrive method 600, operazione 602).</p>
+      <p>Viene contemplato che lo user interaction score possa essere calcolato come aggregazione di interazioni di più utenti con content item associati a un subtask (rivendicazione 12). Il sistema può utilizzare reinforcement learning per aggiornare parametri del modello basandosi su interazioni utente (rivendicazione 6, 13). La descrizione menziona che i modelli multi-task possono generare subset di subtask come &#39;flights and hotels&#39; o &#39;hotels and rental cars&#39; per facilitare il targeting da parte dei content provider (paragrafo sulla training del multi-task model).</p>
+      <p>Per la SEO, questo potrebbe significare che Google stia esplorando modalità di organizzazione dei risultati non più solo per query ma per task e subtask, con ordinamento dinamico basato su segnali comportamentali aggregati e personalizzati. I content provider potrebbero targetizzare contenuti sponsorizzati a livelli di astrazione superiori rispetto alle keyword tradizionali. Tuttavia, l&#39;applicazione pratica dipenderebbe da quanto il sistema riesca a identificare correttamente i task dalle query e quanto gli utenti interagiscano effettivamente con risultati organizzati in questo modo. La descrizione non fornisce metriche di performance né indica che questo sistema sia già in produzione in Google Search.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto è una domanda (A1) non ancora concessa e fa parte di una famiglia con continuation (US12670223B2), quindi non costituisce prova indipendente di implementazione.</li>
+      <li>Non viene dimostrato che questo sistema sia attivo in Google Search. La descrizione usa esempi ipotetici e non fornisce dati di performance o deployment.</li>
+      <li>L&#39;ambito copre sia ricerca organica che contenuti sponsorizzati, ma non è chiaro quale peso abbiano i segnali comportamentali rispetto ad altri fattori di ranking tradizionali.</li>
+      <li>La descrizione non specifica soglie, pesi o criteri quantitativi per determinare quando una query è task-based o come vengono calcolati esattamente gli interaction score.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Organizzare contenuti attorno a task e subtask chiari può facilitare la comprensione dell&#39;intento utente, indipendentemente da questo brevetto. Strutturare pagine e sezioni per rispondere a bisogni specifici all&#39;interno di journey complessi resta valido.</li>
+      <li class="pl-2">Monitorare metriche di engagement (tempo sulla pagina, scroll depth, interazioni) può fornire segnali sulla rilevanza dei contenuti per specifici intenti, a prescindere dall&#39;uso di questo sistema.</li>
+      <li class="pl-2">Per content provider con campagne sponsorizzate, esplorare targeting basati su intenti più ampi rispetto a singole keyword può ampliare la reach, se le piattaforme offrono tali opzioni.</li>
+      <li class="pl-2">Considerare che gli utenti potrebbero cercare soluzioni a task complessi attraverso query generiche: fornire contenuti che guidano attraverso subtask correlati può migliorare l&#39;esperienza utente.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">task-based query</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Query associata a un task di alto livello (es. &#39;pianifica viaggio&#39;) piuttosto che a una domanda specifica, che può essere scomposta in subtask.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">subtask</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Componente di un task più ampio, rappresentante un&#39;azione o bisogno specifico (es. &#39;prenotare voli&#39; come subtask di &#39;pianificare viaggio&#39;).</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">user interaction score</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Punteggio associato a un subtask o content item, calcolato aggregando interazioni di utenti (clic, visualizzazioni, tempo) e utilizzato per ordinare i risultati.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">multi-task machine-learned model</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Modello machine-learned addestrato per gestire task multipli, in questo caso per identificare task/subtask e generare risultati, potenzialmente addestrato su dati specifici del content provider.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">reinforcement learning from human feedback (RLHF)</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Tecnica di addestramento che utilizza feedback umano (es. interazioni utente, accettazione/rifiuto di suggerimenti) per aggiornare i parametri del modello.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">dynamic search result page</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Pagina dei risultati che si aggiorna in tempo reale durante la navigazione (scrolling, cambio pagina) basandosi sulle interazioni dell&#39;utente per mostrare contenuti più rilevanti.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; FAMIGLIA BREVETTUALE</h2>
+    <p class="text-sm text-on-surface-variant mb-4">Pubblicazioni collegate per priorità. Una continuation estende la tutela dello stesso trovato: non è una prova indipendente.</p>
+    <div class="flex flex-col divide-y divide-outline-variant border-t border-b border-outline-variant">
+      <a href="https://patents.google.com/patent/US12670223B2/en" rel="nofollow noopener" target="_blank" class="py-3 flex items-baseline gap-4 group hover:bg-surface-container-lowest transition-colors">
+        <span class="text-sm font-mono text-white shrink-0 w-44">US12670223B2</span>
+        <span class="flex-1 text-sm text-on-surface-variant group-hover:text-primary-container">Search system having task-based machined-learned models</span>
+        <span class="text-[10px] font-mono uppercase text-outline shrink-0">Continuation</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US20260288891A1/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 02 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>
