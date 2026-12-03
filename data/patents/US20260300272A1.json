@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US20260300272A1",
+    "title": "Combining parameters of multiple search queries that share a line of inquiry",
+    "abstract": "Methods, systems, and computer readable media related to generating a combined search query based on search parameters of a current search query of a user and search parameters of one or more previously submitted search quer(ies) of the user that are determined to be of the same line of inquiry as the current search query. Two or more search queries may be determined to share a line of inquiry when it is determined that they are within a threshold level of semantic similarity to one another. Once a shared line of inquiry has been identified and a combined search query generated, users may interact with the search parameters and/or the search results to update the search parameters of the combined search query.",
+    "claims": [
+      "1 . A method implemented using one or more processors, comprising: receiving user input to initiate a state-maintaining search session; receiving a first search query and a second search query within the state-maintaining search session; automatically determining that the first search query and the second search query relate to a shared line of inquiry based on their inclusion in the state-maintaining search session; formulating a combined search query comprising a plurality of search parameters derived from the first search query and the second search query; and executing a search of one or more databases by providing the combined search query to a machine learning model.",
+      "2 . The method of claim 1 , further comprising: receiving an explicit user input to exit the state-maintaining search session; and terminating the state-maintaining search session in response to the explicit user input.",
+      "3 . The method of claim 1 , further comprising: identifying a third user input constituting an interruption of the state-maintaining search session; and terminating the state-maintaining search session in response to identifying the interruption.",
+      "4 . The method of claim 3 , wherein identifying the third user input constituting the interruption comprises detecting that a user switched applications on an input device.",
+      "5 . The method of claim 1 , further comprising: determining that a user has failed to interact with the state-maintaining search session for a threshold period of time; and automatically terminating the state-maintaining search session in response to determining that the user has failed to interact for the threshold period of time.",
+      "6 . The method of claim 1 , further comprising: receiving a third search query within the state-maintaining search session; determining that the third search query is below a threshold level of similarity to the first search query or the second search query; and automatically terminating the state-maintaining search session in response to determining that the third search query is below the threshold level of similarity.",
+      "7 . The method of claim 1 , further comprising: processing the second search query using natural language processing to identify a reference to an entity; and resolving the reference to the entity utilizing data from the first search query to formulate the combined search query.",
+      "8 . The method of claim 1 , further comprising: storing the first search query and the second search query in a historical query database; and grouping the first search query and the second search query together within the historical query database based on their inclusion in the state-maintaining search session.",
+      "9 . A system comprising: one or more processors; and memory storing instructions that, when executed by the one or more processors, cause the system to: receive user input to initiate a state-maintaining search session; receive a first search query and a second search query within the state-maintaining search session; automatically determine that the first search query and the second search query relate to a shared line of inquiry based on their inclusion in the state-maintaining search session; formulate a combined search query comprising a plurality of search parameters derived from the first search query and the second search query; and execute a search of one or more databases by providing the combined search query to a machine learning model.",
+      "10 . The system of claim 9 , wherein the instructions, when executed by the one or more processors, further cause the system to: receive an explicit user input to exit the state-maintaining search session; and terminate the state-maintaining search session in response to the explicit user input.",
+      "11 . The system of claim 9 , wherein the instructions, when executed by the one or more processors, further cause the system to: identify a third user input constituting an interruption of the state-maintaining search session; and terminate the state-maintaining search session in response to identifying the interruption.",
+      "12 . The system of claim 11 , wherein identifying the third user input constituting the interruption comprises detecting that a user switched applications on an input device.",
+      "13 . The system of claim 9 , wherein the instructions, when executed by the one or more processors, further cause the system to: determine that a user has failed to interact with the state-maintaining search session for a threshold period of time; and automatically terminate the state-maintaining search session in response to determining that the user has failed to interact for the threshold period of time.",
+      "14 . The system of claim 9 , wherein the instructions, when executed by the one or more processors, further cause the system to: receive a third search query within the state-maintaining search session; determine that the third search query is below a threshold level of similarity to the first search query or the second search query; and automatically terminate the state-maintaining search session in response to determining that the third search query is below the threshold level of similarity.",
+      "15 . A non-transitory computer-readable medium storing instructions that, when executed by one or more processors, cause a system to: receive user input to initiate a state-maintaining search session; receive a first search query and a second search query within the state-maintaining search session; automatically determine that the first search query and the second search query relate to a shared line of inquiry based on their inclusion in the state-maintaining search session; formulate a combined search query comprising a plurality of search parameters derived from the first search query and the second search query; and execute a search of one or more databases by providing the combined search query to a machine learning model.",
+      "16 . The non-transitory computer-readable medium of claim 15 , wherein the instructions, when executed by the one or more processors, further cause the system to: receive an explicit user input to exit the state-maintaining search session; and terminate the state-maintaining search session in response to the explicit user input.",
+      "17 . The non-transitory computer-readable medium of claim 15 , wherein the instructions, when executed by the one or more processors, further cause the system to: identify a third user input constituting an interruption of the state-maintaining search session; and terminate the state-maintaining search session in response to identifying the interruption.",
+      "18 . The non-transitory computer-readable medium of claim 17 , wherein identifying the third user input constituting the interruption comprises detecting that a user switched applications on an input device.",
+      "19 . The non-transitory computer-readable medium of claim 15 , wherein the instructions, when executed by the one or more processors, further cause the system to: determine that a user has failed to interact with the state-maintaining search session for a threshold period of time; and automatically terminate the state-maintaining search session in response to determining that the user has failed to interact for the threshold period of time.",
+      "20 . The non-transitory computer-readable medium of claim 15 , wherein the instructions, when executed by the one or more processors, further cause the system to: receive a third search query within the state-maintaining search session; determine that the third search query is below a threshold level of similarity to the first search query or the second search query; and automatically terminate the state-maintaining search session in response to determining that the third search query is below the threshold level of similarity."
+    ],
+    "independent_claims": [
+      "1 . A method implemented using one or more processors, comprising: receiving user input to initiate a state-maintaining search session; receiving a first search query and a second search query within the state-maintaining search session; automatically determining that the first search query and the second search query relate to a shared line of inquiry based on their inclusion in the state-maintaining search session; formulating a combined search query comprising a plurality of search parameters derived from the first search query and the second search query; and executing a search of one or more databases by providing the combined search query to a machine learning model.",
+      "9 . A system comprising: one or more processors; and memory storing instructions that, when executed by the one or more processors, cause the system to: receive user input to initiate a state-maintaining search session; receive a first search query and a second search query within the state-maintaining search session; automatically determine that the first search query and the second search query relate to a shared line of inquiry based on their inclusion in the state-maintaining search session; formulate a combined search query comprising a plurality of search parameters derived from the first search query and the second search query; and execute a search of one or more databases by providing the combined search query to a machine learning model.",
+      "15 . A non-transitory computer-readable medium storing instructions that, when executed by one or more processors, cause a system to: receive user input to initiate a state-maintaining search session; receive a first search query and a second search query within the state-maintaining search session; automatically determine that the first search query and the second search query relate to a shared line of inquiry based on their inclusion in the state-maintaining search session; formulate a combined search query comprising a plurality of search parameters derived from the first search query and the second search query; and execute a search of one or more databases by providing the combined search query to a machine learning model."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Matthew Sharifi",
+      "Victor Carbune"
+    ],
+    "priority_date": null,
+    "filing_date": "2026-03-20",
+    "publication_date": "2026-10-01",
+    "status": "Pending",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/20",
+      "G06F16/24",
+      "G06F16/242",
+      "G06F16/2428",
+      "G06F16/23",
+      "G06F16/245",
+      "G06F16/2457",
+      "G06F16/24575",
+      "G06F16/248",
+      "G06F18/00",
+      "G06F18/20",
+      "G06F18/21",
+      "G06F18/214",
+      "G06F18/22"
+    ],
+    "family": [
+      {
+        "number": "US12608369B2",
+        "relation": "Continuation",
+        "direction": "parent",
+        "title": "Combining parameters of multiple search queries that share a line of inquiry"
+      }
+    ],
+    "cited_by_count": 0
+  },
+  "analysis": {
+    "title_it": "Combinazione di parametri da query successive nella stessa linea di ricerca",
+    "summary": "Il brevetto affronta il problema delle ricerche stateless, in cui ogni query restituisce gli stessi risultati indipendentemente dalle query precedenti. Propone di determinare automaticamente quando più query condividono una 'line of inquiry' (linea di ricerca) e di formulare una query combinata che include parametri da tutte le query correlate, mantenendo così uno stato attraverso più turni di ricerca.",
+    "theme": "ricerca_conversazionale",
+    "seo_relevance": 3,
+    "scope": "Ricerca conversazionale, assistenti virtuali, ricerca web",
+    "what_it_claims": "Le rivendicazioni indipendenti (1, 9, 15) coprono un metodo, un sistema e un supporto leggibile che prevedono: ricevere input dell'utente per avviare una 'state-maintaining search session' (sessione di ricerca con mantenimento dello stato); ricevere una prima e una seconda query all'interno di tale sessione; determinare automaticamente che le due query si riferiscono a una 'shared line of inquiry' (linea di ricerca condivisa) basandosi sulla loro inclusione nella sessione; formulare una 'combined search query' (query combinata) comprendente parametri derivati da entrambe le query; eseguire una ricerca fornendo la query combinata a un modello di machine learning.\n\nLe rivendicazioni dipendenti aggiungono dettagli operativi rilevanti. Le rivendicazioni 2 e 10 coprono la ricezione di input esplicito per uscire dalla sessione e la sua terminazione conseguente. Le rivendicazioni 3, 4, 11 e 12 contemplano l'identificazione di un'interruzione (come il cambio di applicazione) e la terminazione della sessione in risposta. Le rivendicazioni 5 e 13 prevedono la terminazione automatica dopo un periodo di inattività. Le rivendicazioni 6 e 14 coprono la terminazione quando una terza query è sotto una soglia di similarità rispetto alle precedenti. La rivendicazione 7 contempla l'uso di natural language processing per identificare riferimenti a entità nella seconda query e risolverli utilizzando dati dalla prima query. Le rivendicazioni 8 prevedono la memorizzazione delle query in un database storico e il loro raggruppamento basato sulla sessione condivisa.",
+    "seo_reading": "La descrizione contempla diversi metodi per determinare la 'shared line of inquiry'. Un approccio prevede l'embedding delle query in latent space e il calcolo della distanza tra gli embedding come proxy per la similarità semantica (paragrafi relativi al blocco 420-430). La descrizione menziona esplicitamente che la prossimità temporale tra due query può influenzare se vengono considerate semanticamente simili, specialmente quando la similarità basata solo sul contenuto non è sufficiente. Il numero di query intermedie tra due query potrebbe essere inversamente correlato alla probabilità che facciano parte della stessa linea di ricerca.\n\nLa descrizione contempla anche l'uso di 'linking grammars' ed euristiche per identificare 'link back phrases' come 'Actually, I need...' che segnalano che l'input successivo dovrebbe aumentare la query precedente (esempio con 'Bluetooth earbuds' nelle figure 3A-3B). La descrizione prevede che gli attributi e parametri dei risultati di ricerca responsivi possano essere embedded insieme alle query che li hanno causati, fungendo da vincolo aggiuntivo per determinare se ricerche successive fanno parte della stessa linea (paragrafo relativo al blocco 430).\n\nLa descrizione contempla che i parametri possano essere designati come mandatory, optional, weighted o unweighted, con tali designazioni determinate da fattori come la similarità semantica dei termini, la frequenza di sottomissione da parte di più utenti, e relazioni indicate da un knowledge graph. La descrizione prevede interfacce interattive con 'token' grafici che permettono agli utenti di modificare i parametri tramite azioni come strikethrough per rimuovere parametri o modificarli in 'NOT [parameter]' (figure 1B, 2).\n\nPer la SEO, questo brevetto potrebbe indicare che Google stia esplorando modalità per interpretare sequenze di query come parte di un'unica sessione di ricerca, specialmente in contesti conversazionali. Potrebbe significare che i risultati presentati potrebbero essere influenzati non solo dalla query corrente ma da query precedenti semanticamente correlate. Tuttavia, il brevetto non dimostra che questo sistema sia in uso in Google Search tradizionale.",
+    "limits": [
+      "Si tratta di una domanda di brevetto (A1), non ancora concessa, e fa parte di una famiglia con continuation (US12608369B2), quindi non costituisce evidenza indipendente di implementazione.",
+      "Il brevetto descrive principalmente un sistema per assistenti virtuali e ricerca conversazionale, non necessariamente applicabile alla ricerca web tradizionale basata su form.",
+      "Non fornisce evidenza che Google utilizzi questi metodi in produzione, né specifica soglie concrete di similarità semantica o dettagli implementativi dei modelli di machine learning menzionati.",
+      "La descrizione contempla scenari multi-utente e sessioni condivise che sembrano casi d'uso specifici, non generalizzabili all'intera esperienza di ricerca web."
+    ],
+    "implications": [
+      "In contesti conversazionali o di assistente virtale, considera che le query potrebbero essere interpretate nel contesto di interazioni precedenti, quindi mantieni coerenza tematica se produci contenuti per questi scenari.",
+      "Se ottimizzi per ricerche vocali o conversazionali, struttura i contenuti in modo da rispondere a progressioni logiche di domande correlate, non solo a query isolate.",
+      "Monitora le query che portano traffico al tuo sito per identificare possibili 'linee di ricerca' degli utenti e crea contenuti che rispondano a sequenze di domande correlate, non solo a singole keyword.",
+      "Considera che in futuro i motori di ricerca potrebbero valorizzare contenuti che rispondono a intent progressivamente più specifici all'interno di uno stesso topic, quindi struttura le informazioni in modo gerarchico e interconnesso."
+    ],
+    "key_terms": [
+      {
+        "term": "state-maintaining search session",
+        "explanation": "Sessione di ricerca che mantiene uno stato attraverso query multiple, permettendo al sistema di ricordare e utilizzare parametri da query precedenti"
+      },
+      {
+        "term": "shared line of inquiry",
+        "explanation": "Linea di ricerca condivisa tra più query, determinata quando le query sono semanticamente simili o altrimenti correlate a uno stesso obiettivo informativo"
+      },
+      {
+        "term": "combined search query",
+        "explanation": "Query combinata che include parametri di ricerca derivati da più query successive determinate come parte della stessa linea di ricerca"
+      },
+      {
+        "term": "link back phrase",
+        "explanation": "Frase che segnala l'intenzione dell'utente di collegare l'input corrente a una query precedente, come 'Actually, I meant...' o 'Actually, I need...'"
+      },
+      {
+        "term": "search parameter",
+        "explanation": "Uno o più termini e relativi modificatori estratti da una query, che possono essere designati come mandatory, optional, weighted o unweighted nella query combinata"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-03T12:48:09.667495Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.08087076000000001
+}

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US20260300272A1: Combinazione di parametri da query successive nella stessa linea di ricerca — Brevetti Google</title>
+<meta name="description" content="Il brevetto affronta il problema delle ricerche stateless, in cui ogni query restituisce gli stessi risultati indipendentemente dalle query precedenti. Propone di determinare automaticamente quando più query condividono una &#39;line of inquiry&#39; (linea di ricerca) e di formulare una query combinata che " />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us20260300272a1/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US20260300272A1: Combinazione di parametri da query successive nella stessa linea di ricerca — Brevetti Google" />
+<meta property="og:description" content="Il brevetto affronta il problema delle ricerche stateless, in cui ogni query restituisce gli stessi risultati indipendentemente dalle query precedenti. Propone di determinare automaticamente quando più query condividono una &#39;line of inquiry&#39; (linea di ricerca) e di formulare una query combinata che " />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us20260300272a1/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US20260300272A1",
+      "item": "https://www.osservatorioseo.com/brevetti/us20260300272a1/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US20260300272A1: Combinazione di parametri da query successive nella stessa linea di ricerca",
+  "description": "Il brevetto affronta il problema delle ricerche stateless, in cui ogni query restituisce gli stessi risultati indipendentemente dalle query precedenti. Propone di determinare automaticamente quando pi\u00f9 query condividono una \u0027line of inquiry\u0027 (linea di ricerca) e di formulare una query combinata che include parametri da tutte le query correlate, mantenendo cos\u00ec uno stato attraverso pi\u00f9 turni di ricerca.",
+  "articleBody": "Il brevetto affronta il problema delle ricerche stateless, in cui ogni query restituisce gli stessi risultati indipendentemente dalle query precedenti. Propone di determinare automaticamente quando pi\u00f9 query condividono una \u0027line of inquiry\u0027 (linea di ricerca) e di formulare una query combinata che include parametri da tutte le query correlate, mantenendo cos\u00ec uno stato attraverso pi\u00f9 turni di ricerca.\n\nLe rivendicazioni indipendenti (1, 9, 15) coprono un metodo, un sistema e un supporto leggibile che prevedono: ricevere input dell\u0027utente per avviare una \u0027state-maintaining search session\u0027 (sessione di ricerca con mantenimento dello stato); ricevere una prima e una seconda query all\u0027interno di tale sessione; determinare automaticamente che le due query si riferiscono a una \u0027shared line of inquiry\u0027 (linea di ricerca condivisa) basandosi sulla loro inclusione nella sessione; formulare una \u0027combined search query\u0027 (query combinata) comprendente parametri derivati da entrambe le query; eseguire una ricerca fornendo la query combinata a un modello di machine learning.\n\nLe rivendicazioni dipendenti aggiungono dettagli operativi rilevanti. Le rivendicazioni 2 e 10 coprono la ricezione di input esplicito per uscire dalla sessione e la sua terminazione conseguente. Le rivendicazioni 3, 4, 11 e 12 contemplano l\u0027identificazione di un\u0027interruzione (come il cambio di applicazione) e la terminazione della sessione in risposta. Le rivendicazioni 5 e 13 prevedono la terminazione automatica dopo un periodo di inattivit\u00e0. Le rivendicazioni 6 e 14 coprono la terminazione quando una terza query \u00e8 sotto una soglia di similarit\u00e0 rispetto alle precedenti. La rivendicazione 7 contempla l\u0027uso di natural language processing per identificare riferimenti a entit\u00e0 nella seconda query e risolverli utilizzando dati dalla prima query. Le rivendicazioni 8 prevedono la memorizzazione delle query in un database storico e il loro raggruppamento basato sulla sessione condivisa.\n\nLa descrizione contempla diversi metodi per determinare la \u0027shared line of inquiry\u0027. Un approccio prevede l\u0027embedding delle query in latent space e il calcolo della distanza tra gli embedding come proxy per la similarit\u00e0 semantica (paragrafi relativi al blocco 420-430). La descrizione menziona esplicitamente che la prossimit\u00e0 temporale tra due query pu\u00f2 influenzare se vengono considerate semanticamente simili, specialmente quando la similarit\u00e0 basata solo sul contenuto non \u00e8 sufficiente. Il numero di query intermedie tra due query potrebbe essere inversamente correlato alla probabilit\u00e0 che facciano parte della stessa linea di ricerca.\n\nLa descrizione contempla anche l\u0027uso di \u0027linking grammars\u0027 ed euristiche per identificare \u0027link back phrases\u0027 come \u0027Actually, I need...\u0027 che segnalano che l\u0027input successivo dovrebbe aumentare la query precedente (esempio con \u0027Bluetooth earbuds\u0027 nelle figure 3A-3B). La descrizione prevede che gli attributi e parametri dei risultati di ricerca responsivi possano essere embedded insieme alle query che li hanno causati, fungendo da vincolo aggiuntivo per determinare se ricerche successive fanno parte della stessa linea (paragrafo relativo al blocco 430).\n\nLa descrizione contempla che i parametri possano essere designati come mandatory, optional, weighted o unweighted, con tali designazioni determinate da fattori come la similarit\u00e0 semantica dei termini, la frequenza di sottomissione da parte di pi\u00f9 utenti, e relazioni indicate da un knowledge graph. La descrizione prevede interfacce interattive con \u0027token\u0027 grafici che permettono agli utenti di modificare i parametri tramite azioni come strikethrough per rimuovere parametri o modificarli in \u0027NOT [parameter]\u0027 (figure 1B, 2).\n\nPer la SEO, questo brevetto potrebbe indicare che Google stia esplorando modalit\u00e0 per interpretare sequenze di query come parte di un\u0027unica sessione di ricerca, specialmente in contesti conversazionali. Potrebbe significare che i risultati presentati potrebbero essere influenzati non solo dalla query corrente ma da query precedenti semanticamente correlate. Tuttavia, il brevetto non dimostra che questo sistema sia in uso in Google Search tradizionale.",
+  "wordCount": 588,
+  "datePublished": "2026-12-03T12:48:09.667495+00:00",
+  "dateModified": "2026-12-03T12:48:09.667495+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us20260300272a1/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Combining parameters of multiple search queries that share a line of inquiry",
+    "identifier": "US20260300272A1",
+    "url": "https://patents.google.com/patent/US20260300272A1/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US20260300272A1</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; DOMANDA DI BREVETTO · US20260300272A1</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Combinazione di parametri da query successive nella stessa linea di ricerca</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Combining parameters of multiple search queries that share a line of inquiry</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto affronta il problema delle ricerche stateless, in cui ogni query restituisce gli stessi risultati indipendentemente dalle query precedenti. Propone di determinare automaticamente quando più query condividono una &#39;line of inquiry&#39; (linea di ricerca) e di formulare una query combinata che include parametri da tutte le query correlate, mantenendo così uno stato attraverso più turni di ricerca.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Ricerca conversazionale, assistenti virtuali, ricerca web</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">01 Ottobre 2026</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Pending</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Ricerca conversazionale e contesto</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">20</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>Le rivendicazioni indipendenti (1, 9, 15) coprono un metodo, un sistema e un supporto leggibile che prevedono: ricevere input dell&#39;utente per avviare una &#39;state-maintaining search session&#39; (sessione di ricerca con mantenimento dello stato); ricevere una prima e una seconda query all&#39;interno di tale sessione; determinare automaticamente che le due query si riferiscono a una &#39;shared line of inquiry&#39; (linea di ricerca condivisa) basandosi sulla loro inclusione nella sessione; formulare una &#39;combined search query&#39; (query combinata) comprendente parametri derivati da entrambe le query; eseguire una ricerca fornendo la query combinata a un modello di machine learning.</p>
+      <p>Le rivendicazioni dipendenti aggiungono dettagli operativi rilevanti. Le rivendicazioni 2 e 10 coprono la ricezione di input esplicito per uscire dalla sessione e la sua terminazione conseguente. Le rivendicazioni 3, 4, 11 e 12 contemplano l&#39;identificazione di un&#39;interruzione (come il cambio di applicazione) e la terminazione della sessione in risposta. Le rivendicazioni 5 e 13 prevedono la terminazione automatica dopo un periodo di inattività. Le rivendicazioni 6 e 14 coprono la terminazione quando una terza query è sotto una soglia di similarità rispetto alle precedenti. La rivendicazione 7 contempla l&#39;uso di natural language processing per identificare riferimenti a entità nella seconda query e risolverli utilizzando dati dalla prima query. Le rivendicazioni 8 prevedono la memorizzazione delle query in un database storico e il loro raggruppamento basato sulla sessione condivisa.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla diversi metodi per determinare la &#39;shared line of inquiry&#39;. Un approccio prevede l&#39;embedding delle query in latent space e il calcolo della distanza tra gli embedding come proxy per la similarità semantica (paragrafi relativi al blocco 420-430). La descrizione menziona esplicitamente che la prossimità temporale tra due query può influenzare se vengono considerate semanticamente simili, specialmente quando la similarità basata solo sul contenuto non è sufficiente. Il numero di query intermedie tra due query potrebbe essere inversamente correlato alla probabilità che facciano parte della stessa linea di ricerca.</p>
+      <p>La descrizione contempla anche l&#39;uso di &#39;linking grammars&#39; ed euristiche per identificare &#39;link back phrases&#39; come &#39;Actually, I need...&#39; che segnalano che l&#39;input successivo dovrebbe aumentare la query precedente (esempio con &#39;Bluetooth earbuds&#39; nelle figure 3A-3B). La descrizione prevede che gli attributi e parametri dei risultati di ricerca responsivi possano essere embedded insieme alle query che li hanno causati, fungendo da vincolo aggiuntivo per determinare se ricerche successive fanno parte della stessa linea (paragrafo relativo al blocco 430).</p>
+      <p>La descrizione contempla che i parametri possano essere designati come mandatory, optional, weighted o unweighted, con tali designazioni determinate da fattori come la similarità semantica dei termini, la frequenza di sottomissione da parte di più utenti, e relazioni indicate da un knowledge graph. La descrizione prevede interfacce interattive con &#39;token&#39; grafici che permettono agli utenti di modificare i parametri tramite azioni come strikethrough per rimuovere parametri o modificarli in &#39;NOT [parameter]&#39; (figure 1B, 2).</p>
+      <p>Per la SEO, questo brevetto potrebbe indicare che Google stia esplorando modalità per interpretare sequenze di query come parte di un&#39;unica sessione di ricerca, specialmente in contesti conversazionali. Potrebbe significare che i risultati presentati potrebbero essere influenzati non solo dalla query corrente ma da query precedenti semanticamente correlate. Tuttavia, il brevetto non dimostra che questo sistema sia in uso in Google Search tradizionale.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Si tratta di una domanda di brevetto (A1), non ancora concessa, e fa parte di una famiglia con continuation (US12608369B2), quindi non costituisce evidenza indipendente di implementazione.</li>
+      <li>Il brevetto descrive principalmente un sistema per assistenti virtuali e ricerca conversazionale, non necessariamente applicabile alla ricerca web tradizionale basata su form.</li>
+      <li>Non fornisce evidenza che Google utilizzi questi metodi in produzione, né specifica soglie concrete di similarità semantica o dettagli implementativi dei modelli di machine learning menzionati.</li>
+      <li>La descrizione contempla scenari multi-utente e sessioni condivise che sembrano casi d&#39;uso specifici, non generalizzabili all&#39;intera esperienza di ricerca web.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">In contesti conversazionali o di assistente virtale, considera che le query potrebbero essere interpretate nel contesto di interazioni precedenti, quindi mantieni coerenza tematica se produci contenuti per questi scenari.</li>
+      <li class="pl-2">Se ottimizzi per ricerche vocali o conversazionali, struttura i contenuti in modo da rispondere a progressioni logiche di domande correlate, non solo a query isolate.</li>
+      <li class="pl-2">Monitora le query che portano traffico al tuo sito per identificare possibili &#39;linee di ricerca&#39; degli utenti e crea contenuti che rispondano a sequenze di domande correlate, non solo a singole keyword.</li>
+      <li class="pl-2">Considera che in futuro i motori di ricerca potrebbero valorizzare contenuti che rispondono a intent progressivamente più specifici all&#39;interno di uno stesso topic, quindi struttura le informazioni in modo gerarchico e interconnesso.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">state-maintaining search session</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Sessione di ricerca che mantiene uno stato attraverso query multiple, permettendo al sistema di ricordare e utilizzare parametri da query precedenti</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">shared line of inquiry</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Linea di ricerca condivisa tra più query, determinata quando le query sono semanticamente simili o altrimenti correlate a uno stesso obiettivo informativo</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">combined search query</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Query combinata che include parametri di ricerca derivati da più query successive determinate come parte della stessa linea di ricerca</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">link back phrase</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Frase che segnala l&#39;intenzione dell&#39;utente di collegare l&#39;input corrente a una query precedente, come &#39;Actually, I meant...&#39; o &#39;Actually, I need...&#39;</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">search parameter</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Uno o più termini e relativi modificatori estratti da una query, che possono essere designati come mandatory, optional, weighted o unweighted nella query combinata</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; FAMIGLIA BREVETTUALE</h2>
+    <p class="text-sm text-on-surface-variant mb-4">Pubblicazioni collegate per priorità. Una continuation estende la tutela dello stesso trovato: non è una prova indipendente.</p>
+    <div class="flex flex-col divide-y divide-outline-variant border-t border-b border-outline-variant">
+      <a href="https://patents.google.com/patent/US12608369B2/en" rel="nofollow noopener" target="_blank" class="py-3 flex items-baseline gap-4 group hover:bg-surface-container-lowest transition-colors">
+        <span class="text-sm font-mono text-white shrink-0 w-44">US12608369B2</span>
+        <span class="flex-1 text-sm text-on-surface-variant group-hover:text-primary-container">Combining parameters of multiple search queries that share a line of inquiry</span>
+        <span class="text-[10px] font-mono uppercase text-outline shrink-0">Continuation</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US20260300272A1/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 03 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>
