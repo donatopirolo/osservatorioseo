@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>Cambio comportamento Google su 5xx, 429 e errori DNS in robots.txt — Modifiche Osservatorio SEO</title>
+<meta name="description" content="Google ha unificato il trattamento degli errori 5xx e 429 (too many requests) nel robots.txt, specificando che dopo ~30 giorni di errori persistenti…" />
+<link rel="canonical" href="https://www.osservatorioseo.com/modifiche/google-robots-txt/2026-12-03/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="Cambio comportamento Google su 5xx, 429 e errori DNS in robots.txt — Modifiche Osservatorio SEO" />
+<meta property="og:description" content="Google ha unificato il trattamento degli errori 5xx e 429 (too many requests) nel robots.txt, specificando che dopo ~30 giorni di errori persistenti…" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/modifiche/google-robots-txt/2026-12-03/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Modifiche",
+      "item": "https://www.osservatorioseo.com/modifiche/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Google robots.txt Specification",
+      "item": "https://www.osservatorioseo.com/modifiche/google-robots-txt/"
+    },    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "3 dicembre 2026",
+      "item": "https://www.osservatorioseo.com/modifiche/google-robots-txt/2026-12-03/"
+    }  ]
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/modifiche/" class="hover:text-primary-container">MODIFICHE</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/modifiche/google-robots-txt/" class="hover:text-primary-container">Google robots.txt Specification</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">3 dicembre 2026</span>
+</nav>
+
+<article class="max-w-4xl mx-auto">
+  <header class="mb-10 max-w-3xl">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; MODIFICA RILEVATA · <time datetime="2026-12-03">3 dicembre 2026</time></p>
+    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4 text-white">Cambio comportamento Google su 5xx, 429 e errori DNS in robots.txt</h1>
+    <div class="text-lg text-on-surface-variant leading-relaxed space-y-4">
+      <p>Google ha unificato il trattamento degli errori 5xx e 429 (too many requests) nel robots.txt, specificando che dopo ~30 giorni di errori persistenti cesserà di usare la versione cached. Cruciale: gli errori DNS/networking ora comportano stop immediato del crawling SENZA fallback alla cache, a differenza di 5xx/429. Rimosso il dettaglio su 503 che causa &#39;frequent retrying&#39;.</p>
+    </div>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Documento:</dt> <dd class="inline"><a href="/modifiche/google-robots-txt/" class="text-white hover:text-primary-container underline">Google robots.txt Specification</a></dd></div>
+      <div><dt class="inline text-outline uppercase">Righe:</dt> <dd class="inline"><span class="text-[#8dffa8]">+5</span> <span class="text-[#ffb4ab]">&minus;5</span></dd></div>
+<div><dt class="inline text-outline uppercase">Importanza:</dt> <dd class="inline text-[#f5a623]">★★★★☆</dd></div>      <div><dt class="inline text-outline uppercase">Edizione:</dt> <dd class="inline"><a href="/archivio/2026/12/03/" class="text-white hover:text-primary-container underline">feed del 3 dicembre 2026</a></dd></div>
+    </dl>
+    <p class="mt-6 flex flex-wrap gap-3 text-xs font-mono uppercase">
+<a href="https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec" target="_blank" rel="noopener" class="border border-outline px-3 py-1 hover:border-primary-container hover:text-primary-container">Pagina originale &rarr;</a><a href="https://web.archive.org/web/*/https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec" target="_blank" rel="noopener nofollow" class="border border-outline px-3 py-1 hover:border-primary-container hover:text-primary-container">Versioni su Wayback Machine &rarr;</a>    </p>
+  </header>
+
+  <section class="mb-10">
+    <div class="flex items-center gap-4 mb-4">
+      <h2 class="text-xs text-outline uppercase font-mono tracking-widest">&gt; PRIMA E DOPO</h2>
+      <div class="flex-grow h-px bg-outline-variant border-dashed border-t"></div>
+    </div>
+    <p class="text-xs text-outline font-mono mb-4">
+      <ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline px-1">testo aggiunto</ins>
+      <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through px-1 ml-2">testo tolto</del>
+<span class="ml-2">in grigio il contesto invariato</span>    </p>
+
+    <div class="mb-4 border border-outline-variant bg-surface-container-lowest">
+      <div class="px-4 py-1 text-[10px] font-mono uppercase text-outline border-b border-outline-variant">riga 87</div>
+      <div class="font-mono text-[13px] leading-relaxed">
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline">`3xx (redirection)` | Google follows at least five redirect hops as defined by RFC 1945 and then stops and treats it as a `404` for the robots.txt file. This also applies to any disallowed URLs in the redirect chain, since the crawler couldn&#39;t fetch rules due to the redirects. Google doesn&#39;t follow logical redirects in robots.txt files (frames, JavaScript, or meta refresh-type redirects). </div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline">`4xx (client errors)` | Google&#39;s crawlers treat all `4xx` errors, except `429`, as if a valid robots.txt file didn&#39;t exist. This means that Google assumes that there are no crawl restrictions. Don&#39;t use `401` and `403` status codes for limiting the crawl rate. The `4xx` status codes, except `429`, have no effect on crawl rate. Learn how to limit your crawl rate. </div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words border-l-2 border-[#f5a623] text-on-surface">`5xx (server errors)` <ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">and `429 (too many requests)` </ins>| If Google <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">finds</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">receives a `5xx` or `429` status code when fetching</ins> a robots.txt file<del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60"> but can&#39;t fetch it</del>, Google follows this behavior: </div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline">&nbsp;</div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline"> 1. For the first 12 hours, Google stops crawling the site but keeps trying to fetch the robots.txt file. </div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words border-l-2 border-[#f5a623] text-on-surface"> 2. If Google can&#39;t fetch a new version, for <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">the</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">up</ins> <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">next</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">to</ins> 30 days Google <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">will use</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">uses</ins> the last good version, while still trying to fetch a new version. <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">A `503 (service unavailable)` error results in fairly frequent retrying. </del>If there&#39;s no cached version available, Google <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">assumes</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">stops</ins> <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">there&#39;s</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">crawling</ins> <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">no</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">the</ins> <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">crawl restrictions</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">site</ins>. </div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words border-l-2 border-[#f5a623] text-on-surface"> 3. If the errors <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">are</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">persist</ins> <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">still</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">for</ins> <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">not</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">an</ins> <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">fixed</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">extended</ins> <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">after</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">period (about</ins> 30 days<ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">)</ins>: </div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline"> * If the site is generally available to Google, Google will behave as if there is no robots.txt file (but still keep checking for a new version). </div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline"> * If the site has general availability problems, Google will stop crawling the site, while still periodically requesting a robots.txt file. </div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline">&nbsp;</div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline">&nbsp;</div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words border-l-2 border-[#f5a623] text-on-surface">Other errors | <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">A</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">If a</ins> robots.txt file <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">which cannot</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">can&#39;t</ins> be fetched due to DNS or networking issues<del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">,</del> <ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">(</ins>such as timeouts, <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">invalid</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">reset</ins> <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">responses</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">connections</ins>,<del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60"> reset</del> or interrupted connections<ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">)</ins>,<ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline"> Google generally stops crawling the site until the issue is resolved. Unlike `5xx`</ins> and <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">HTTP chunking</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">`429`</ins> errors, <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">is</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">Google&#39;s</ins> <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">treated</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">crawlers</ins> <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">as</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">generally don&#39;t fall back to</ins> a <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">server</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">cached</ins> <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">error</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">copy of the robots.txt file</ins>. </div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline">&nbsp;</div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline">## Caching</div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline">&nbsp;</div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words border-l-2 border-[#f5a623] text-on-surface">Google generally caches the contents of<ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline"> a</ins> robots.txt file for up to 24 hours, but may cache it longer in situations where refreshing the cached version isn&#39;t possible (for example, due to <del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">timeouts</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">`5xx`</ins> or `<del class="bg-[#4a1c1c] text-[#ffb4ab] line-through decoration-[#ffb4ab]/60">5xx</del><ins class="bg-[#0f3a1a] text-[#8dffa8] no-underline">429</ins>` errors). The cached response may be shared by different crawlers. Google may increase or decrease the cache lifetime based on max-age Cache-Control HTTP headers. </div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline">&nbsp;</div>
+        <div class="px-4 py-1 whitespace-pre-wrap break-words text-outline">## File format</div>
+      </div>
+    </div>
+
+  </section>
+
+  <nav class="mb-10 grid grid-cols-1 sm:grid-cols-2 gap-4 font-mono text-xs" aria-label="Altre modifiche allo stesso documento">
+    <a href="/modifiche/google-robots-txt/2026-10-24/" class="p-4 border border-outline-variant hover:border-primary-container group">
+      <span class="block text-outline uppercase mb-1">&larr; Modifica precedente · 24 ottobre 2026</span>
+      <span class="block text-white group-hover:text-primary-container text-sm">Aggiunta raccomandazione sull&#39;uso del percent-encoding nei robots.txt</span>
+    </a>
+  </nav>
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Il testo nel confronto è tratto da <a href="https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec" target="_blank" rel="noopener" class="text-primary-container underline">developers.google.com</a>, pubblicato da Google in licenza <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license" class="text-primary-container underline">CC BY 4.0</a>, convertito in testo semplice.
+      Il riassunto è generato con l'AI a partire dal diff e non è rivisto editorialmente.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>

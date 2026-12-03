@@ -1,0 +1,28 @@
+--- prev
++++ curr
+@@ -11,5 +11,25 @@
+ To get the latest crawling documentation updates delivered to you, add the URL of this page to your feed reader, or add the feed URL directly: `https://developers.google.com/crawling/docs/changelog/crawling_docs_updates.rss`. 
+ 
++## December 2026
++
++December 2
++ 
++
++### Corrected error handling details in Google's interpretation of the robots.txt specification
++
++**What** : Updated the Handling of errors and HTTP status codes section of Google's interpretation of the robots.txt specification. The update adds `429` alongside `5xx` errors, corrects how uncached `5xx` errors are handled, removes the note about `503` retry frequency, generalizes the period of time where a robots.txt is unreachable, and clarifies DNS and network error handling. 
++
++**Why** : Google's crawler behavior hasn't changed; we're correcting documentation inaccuracies so the page matches actual crawler behavior and RFC 9309. 
++
+ ## November 2026
++
++November 27
++ 
++
++### Added `Google-Lens` to the list of user-triggered fetchers
++
++**What** : Added the Google Lens fetcher (`Google-Lens`) to the list of user-triggered fetchers. 
++
++**Why** : This fetcher isn't new; we're documenting an existing user-triggered fetcher that can show up in server logs when users submit URLs in Google Lens and Google Search. 
+ 
+ November 24
