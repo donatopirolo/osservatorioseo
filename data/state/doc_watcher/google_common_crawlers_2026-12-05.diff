@@ -1,0 +1,31 @@
+--- prev
++++ curr
+@@ -110,28 +110,4 @@
+ **Affected products** | Crawling preferences addressed to the `Googlebot-News` user agent affect the Google News product, including news.google.com and the Google News app. 
+  
+-## Google StoreBot
+-
+- **User-Agent in HTTP requests** | | Desktop agent | 
+- 
+- 
+- Mozilla/5.0 (X11; Linux x86_64; Storebot-Google/1.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/_W.X.Y.Z_ Safari/537.36 
+- 
+----|--- 
+-Mobile agent | 
+- 
+- 
+- Mozilla/5.0 (Linux; Android 8.0; Pixel 2 Build/OPD3.170816.012; Storebot-Google/1.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/_W.X.Y.Z_ Mobile Safari/537.36 
+- 
+-**robots.txt** | | User-agent token in robots.txt | `Storebot-Google` 
+----|--- 
+-Example robots.txt group | 
+- 
+- 
+- user-agent: **Storebot-Google**
+- allow: /archive/1Q84
+- disallow: /archive/konbini 
+- 
+-**Affected products** | Crawling preferences addressed to the `Storebot-Google` user agent affect all surfaces of Google Shopping (for example, the Shopping tab in Google Search and Google Shopping). 
+- 
+ ## Google-InspectionTool
+ 

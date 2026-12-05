@@ -1,0 +1,16 @@
+--- prev
++++ curr
+@@ -12,4 +12,13 @@
+ 
+ ## December 2026
++
++December 4
++ 
++
++### Moved `Storebot-Google` to the special-case crawlers documentation
++
++**What** : Moved Google StoreBot (`Storebot-Google`) from the common crawlers list to the special-case crawlers list. If you verify `Storebot-Google` requests by IP address or reverse DNS, match them against `special-crawlers.json` and `rate-limited-proxy-***-***-***-***.google.com`. 
++
++**Why** : `Storebot-Google` crawls merchant sites (including shopping carts and checkout flows) under Google Merchant Center agreements, where it may ignore `robots.txt` rules and operates from the special-case crawler IP ranges rather than the common crawler ranges. It was mistakenly listed on the common crawlers page; moving it corrects our documentation to match how the crawler operates in production. 
+ 
+ December 2

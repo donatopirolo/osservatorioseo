@@ -115,6 +115,34 @@ Example robots.txt group |
 **robots.txt** | The Google-Safety user agent ignores robots.txt rules. 
 **Affected products** | The Google-Safety user agent handles abuse-specific crawling, such as malware discovery for publicly posted links on Google properties. As such it's unaffected by crawling preferences. 
  
+## Google StoreBot
+
+ **User-Agent in HTTP requests** | | Desktop agent | 
+ 
+ 
+ Mozilla/5.0 (X11; Linux x86_64; Storebot-Google/1.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/_W.X.Y.Z_ Safari/537.36 
+ 
+---|--- 
+Mobile agent | 
+ 
+ 
+ Mozilla/5.0 (Linux; Android 10.0; Pixel 2 Build/OPD3.170816.012; Storebot-Google/1.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/_W.X.Y.Z_ Mobile Safari/537.36 
+ 
+**robots.txt** | | User-agent token in robots.txt | `Storebot-Google`
+
+* * *
+
+`Storebot-Google` may ignore robots.txt rules (including the global `*` user agent) when crawling merchant sites under Google Merchant Center agreements. 
+---|--- 
+Example robots.txt group | 
+ 
+ 
+ user-agent: **Storebot-Google**
+ allow: /archive/1Q84
+ disallow: /archive/konbini 
+ 
+**Affected products** | Crawling preferences addressed to the `Storebot-Google` user agent affect all surfaces of Google Shopping (for example, the Shopping tab in Google Search and Google Shopping). 
+ 
 ## `Mediapartners-Google`
 
  **User-Agent in HTTP requests** | | Desktop agent | 

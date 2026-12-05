@@ -1,0 +1,74 @@
+--- prev
++++ curr
+@@ -31,5 +31,5 @@
+ ### Standard JavaScript implementation (recommended)
+ 
+-By adding only two lines to your HTML, you can add an automatically translated, interactive button, which lets readers seamlessly add your site to their favorites and return to where they left off on your page. You can also set the theme of the button (dark or light), plus override the button language. We recommend this implementation because it provides the best user experience for readers. 
++By adding only two lines to your HTML, you can add an automatically translated, interactive button, which lets readers seamlessly add your site to their favorites and return to where they left off on your page. You can also set the theme of the button (dark or light), override the button language, and customize the button label. We recommend this implementation because it provides the best user experience for readers. 
+ 
+ Here's how it looks:
+@@ -43,5 +43,7 @@
+  2. Add the following `<div>` tag anywhere you'd like the button to appear in the body of your web page. 
+  
+- <div google-add-preferred-source-btn></div>
++ <div google-favorites-btn></div>
++
++**Note** : If you already added the button with the `google-add-preferred-source-btn` attribute, your existing implementation continues to work and automatically displays the updated "Add to favorites" branding. You don't need to change your code. 
+ 
+ #### Set the button theme
+@@ -50,5 +52,5 @@
+  
+  
+- <div google-add-preferred-source-btn **data-theme="dark"** ></div>
++ <div google-favorites-btn **data-theme="dark"** ></div>
+ 
+ #### Override the button language
+@@ -57,11 +59,23 @@
+  
+  
+- <div google-add-preferred-source-btn **data-lang="en"** ></div>
++ <div google-favorites-btn **data-lang="en"** ></div>
+ 
+ Download supported language codes
+ 
++#### Customize the button label
++
++By default, the button displays "Add to favorites". To clarify whether readers are adding a publication, author, or creator, add the `data-label` attribute to your `<div>` element and set it to `default`, `source`, or `creator`. Choose the button label that makes sense for your site: 
++
++ * `default`: "Add to favorites"
++ * `source`: "Add source to favorites"
++ * `creator`: "Add creator to favorites"
++
++ 
++ 
++ <div google-favorites-btn **data-label="creator"** ></div>
++
+ ### Advanced JavaScript implementation with custom design assets
+ 
+-By default, the standard JavaScript button automatically scans the DOM for elements with the `google-add-preferred-source-btn` attribute and renders the standard badge. However, for custom integrations where you want to trigger the flow from your own UI elements or application milestones, you can initialize the client programmatically and bind the flow to custom triggers. 
++By default, the standard JavaScript button automatically scans the DOM for elements with the `google-favorites-btn` attribute and renders the standard badge. However, for custom integrations where you want to trigger the flow from your own UI elements or application milestones, you can initialize the client programmatically and bind the flow to custom triggers. 
+ 
+ When integrating the favorites library into custom user interfaces, application milestones, or modern framework applications, you can take full programmatic control over runtime settings and flow initiation using our JavaScript SDK. We provide two distinct integration approaches depending on your tooling and architecture: ES Module imports (ESM) and standard script callback queues (IIFE). Both distribution models expose identical capabilities and methods. 
+@@ -78,5 +92,6 @@
+  preferredSource.init({
+  theme: 'light', // Theme choice: "light" or "dark" (default "light")
+- lang: 'en' // Optional: override language (defaults to page language)
++ lang: 'en', // Optional: override language (defaults to page language)
++ label: 'default' // Optional: "default", "source", or "creator" (defaults to "default")
+  });
+  
+@@ -94,5 +109,5 @@
+  <script async preferred-sources-control="manual" src="https://news.google.com/swg/js/v1/publisher.js"></script>
+ 
+-**Note** : If the `preferred-sources-control="manual"` attribute is omitted, the library searches for and immediately initializes any elements with the `google-add-preferred-source-btn` attribute. 
++**Note** : If the `preferred-sources-control="manual"` attribute is omitted, the library searches for and immediately initializes any elements with the `google-favorites-btn` attribute. 
+ 
+ Then use the global `PREFERRED_SOURCE` callback queue to initialize options and bind custom triggers: 
+@@ -105,5 +120,6 @@
+  preferredSource.init({
+  theme: 'light',
+- lang: 'en'
++ lang: 'en',
++ label: 'default'
+  });
+  
