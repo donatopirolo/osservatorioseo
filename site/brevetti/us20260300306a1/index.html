@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US20260300306A1: Ranking di documenti tramite matrice di similarità e rete neurale — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un metodo per classificare documenti rispetto a una query calcolando una matrice di similarità tra embedding della query (generati da un primo transformer) ed embedding dei documenti (generati da un secondo transformer), processando tale matrice tramite una rete neurale (multi-l" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us20260300306a1/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US20260300306A1: Ranking di documenti tramite matrice di similarità e rete neurale — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un metodo per classificare documenti rispetto a una query calcolando una matrice di similarità tra embedding della query (generati da un primo transformer) ed embedding dei documenti (generati da un secondo transformer), processando tale matrice tramite una rete neurale (multi-l" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us20260300306a1/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US20260300306A1",
+      "item": "https://www.osservatorioseo.com/brevetti/us20260300306a1/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US20260300306A1: Ranking di documenti tramite matrice di similarit\u00e0 e rete neurale",
+  "description": "Il brevetto descrive un metodo per classificare documenti rispetto a una query calcolando una matrice di similarit\u00e0 tra embedding della query (generati da un primo transformer) ed embedding dei documenti (generati da un secondo transformer), processando tale matrice tramite una rete neurale (multi-layer perceptron) per ottenere valori di rilevanza, e infine ordinando i documenti in base a tali valori. L\u0027approccio si colloca tra i modelli dual-encoder (veloci ma meno accurati) e cross-encoder (accurati ma costosi), proponendo un\u0027architettura a \"late interaction\" ottimizzata per il re-ranking.",
+  "articleBody": "Il brevetto descrive un metodo per classificare documenti rispetto a una query calcolando una matrice di similarit\u00e0 tra embedding della query (generati da un primo transformer) ed embedding dei documenti (generati da un secondo transformer), processando tale matrice tramite una rete neurale (multi-layer perceptron) per ottenere valori di rilevanza, e infine ordinando i documenti in base a tali valori. L\u0027approccio si colloca tra i modelli dual-encoder (veloci ma meno accurati) e cross-encoder (accurati ma costosi), proponendo un\u0027architettura a \"late interaction\" ottimizzata per il re-ranking.\n\nLa rivendicazione indipendente 1 copre un metodo implementato da computer che prevede: ricevere una query; calcolare una matrice di similarit\u00e0 basata su un primo contenuto associato alla query generato da un primo transformer e un secondo contenuto associato a una pluralit\u00e0 di documenti generato da un secondo transformer; processare la matrice di similarit\u00e0 tramite una rete neurale per generare valori di rilevanza corrispondenti rispettivamente alla pluralit\u00e0 di documenti; classificare la pluralit\u00e0 di documenti rispetto alla query in base ai valori di rilevanza.\n\nLa rivendicazione 2 specifica che la query include una pluralit\u00e0 di token di query passati attraverso il primo transformer per generare il primo contenuto, che corrisponde a una pluralit\u00e0 di query embeddings. La rivendicazione 3 aggiunge che i documenti includono token di documento passati attraverso il secondo transformer per generare embeddings di documento. La rivendicazione 4 precisa che il secondo contenuto pu\u00f2 essere generato prima che la query venga ricevuta dal sistema (pre-computazione offline degli embeddings dei documenti).\n\nLe rivendicazioni 5 e 6 descrivono due architetture alternative per processare la matrice di similarit\u00e0. La rivendicazione 5 (flattened LITE) prevede l\u0027appiattimento della matrice in un vettore unidimensionale e il suo processamento tramite layer feedforward di un multi-layer perceptron. La rivendicazione 6 (separable LITE) descrive un approccio pi\u00f9 articolato: processare ciascuna riga della matrice tramite layer MLP per generare una prima matrice aggiornata (column vector), processare ciascuna colonna di tale vettore tramite gli stessi layer per generare una seconda matrice aggiornata, e proiettare quest\u0027ultima per ottenere un singolo valore scalare di rilevanza.\n\nLa rivendicazione 7 contempla un approccio a due fasi: calcolare una seconda matrice di similarit\u00e0 rispetto a un corpus di documenti, processarla per generare valori di rilevanza per l\u0027intero corpus, classificare il corpus, e selezionare un numero predeterminato di documenti dal corpus per ottenere la pluralit\u00e0 di documenti da sottoporre a re-ranking. Le rivendicazioni 9 e 10 coprono tecniche di riduzione della dimensionalit\u00e0: la 9 tramite average pooling degli embeddings dei documenti, la 10 tramite proiezione lineare per ridurre la dimensione dei token da una prima a una seconda dimensione inferiore. Le rivendicazioni 11-20 replicano le stesse funzionalit\u00e0 in forma di sistema (claim 11) e supporto non transitorio leggibile da computer (claim 20).\n\nLa descrizione contempla un\u0027architettura denominata LITE (Lightweight scoring with Token Einsum) che si posiziona tra i modelli dual-encoder e cross-encoder. Nella sezione Background, il documento spiega che i cross-encoder (basati su BERT) concatenano query e documento in un unico transformer ottenendo alta accuratezza ma elevata latenza, mentre i dual-encoder applicano transformer separati a query e documento calcolando il dot product finale, con minore accuratezza ma latenza ridotta. I modelli late-interaction come ColBERT calcolano la matrice di similarit\u00e0 token-wise Q^T D e applicano una riduzione sum-max, ma richiedono storage significativo (complessit\u00e0 O(10^2) per documento) e utilizzano funzioni di riduzione hand-crafted.\n\nLa descrizione contempla (paragrafi relativi a FIG. 1 e sezioni Implementation) che il modello LITE calcoli la matrice S = Q^T D \u2208 R^(L1\u00d7L2), dove Q sono gli embeddings della query (dimensione P\u00d7L1) e D gli embeddings dei documenti (dimensione P\u00d7L2). Il documento specifica due varianti: flattened LITE, che appiattisce S in un vettore e applica un feedforward network rappresentato come FF(z)=LN(\u03c3(W2 LN(\u03c3(W1 z+b1))+b2)) con layer normalization e attivazione ReLU, ottenendo lo score s(q,d)=w^T FF(vec(S)); separable LITE, che applica aggiornamenti row-wise (S\u0027_i,:), poi column-wise (S\u0027\u0027_:,j) tramite MLP condivisi, e infine proiezione lineare s(q,d)=w^T vec(S\u0027\u0027).\n\nLa descrizione contempla (sezioni relative alle rivendicazioni 9-10 e paragrafi su storage reduction) tecniche per ridurre il costo di storage: average pooling per ridurre il numero di token L2, e proiezione lineare learnable per ridurre la dimensione individuale P, mantenendo fisso il prodotto P\u00d7L2. Gli esperimenti descritti (FIGS. 6-8) mostrano che su MS MARCO e Natural Questions, separable LITE raggiunge MRR@10 superiore a ColBERT e K-NRM quando L2 \u00e8 ridotto aggressivamente (FIG. 6), e mantiene performance migliori anche riducendo P (FIG. 7). La descrizione afferma che LITE \"can provably approximate a broad class of ground truth scoring functions\" e che i modelli sono \"universal approximators of continuous scoring functions in l2 distance\".\n\nPer la SEO, questo brevetto potrebbe indicare un\u0027evoluzione dei sistemi di ranking verso architetture ibride che bilanciano accuratezza e costi computazionali. Se implementato, un sistema del genere potrebbe valutare la rilevanza documento-query attraverso interazioni token-level pi\u00f9 sofisticate rispetto ai semplici dot product, ma senza il costo computazionale pieno dei cross-encoder. La pre-computazione offline degli embeddings dei documenti (rivendicazione 4) suggerirebbe che i contenuti vengano processati e indicizzati in forma vettoriale prima dell\u0027arrivo delle query, rendendo potenzialmente rilevante la stabilit\u00e0 e la coerenza semantica dei contenuti nel tempo. Le tecniche di riduzione dimensionale (pooling, proiezione) potrebbero favorire documenti con segnali semantici concentrati piuttosto che dispersi su molti token. Tuttavia, la descrizione non fornisce indicazioni su quali caratteristiche testuali o strutturali dei documenti influenzino positivamente gli embeddings o i valori di rilevanza finali, n\u00e9 su eventuali segnali di qualit\u00e0, autorevolezza o freschezza integrati nel processo.",
+  "wordCount": 897,
+  "datePublished": "2026-12-05T18:53:12.489829+00:00",
+  "dateModified": "2026-12-05T18:53:12.489829+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us20260300306a1/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Ranking Documents with Respect to a Query Based on Relevance Values",
+    "identifier": "US20260300306A1",
+    "url": "https://patents.google.com/patent/US20260300306A1/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US20260300306A1</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; DOMANDA DI BREVETTO · US20260300306A1</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Ranking di documenti tramite matrice di similarità e rete neurale</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Ranking Documents with Respect to a Query Based on Relevance Values</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un metodo per classificare documenti rispetto a una query calcolando una matrice di similarità tra embedding della query (generati da un primo transformer) ed embedding dei documenti (generati da un secondo transformer), processando tale matrice tramite una rete neurale (multi-layer perceptron) per ottenere valori di rilevanza, e infine ordinando i documenti in base a tali valori. L&#39;approccio si colloca tra i modelli dual-encoder (veloci ma meno accurati) e cross-encoder (accurati ma costosi), proponendo un&#39;architettura a &#34;late interaction&#34; ottimizzata per il re-ranking.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Recupero informazioni, ranking documenti in risposta a query</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">01 Ottobre 2026</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Pending</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Link e ranking</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★★☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">20</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La rivendicazione indipendente 1 copre un metodo implementato da computer che prevede: ricevere una query; calcolare una matrice di similarità basata su un primo contenuto associato alla query generato da un primo transformer e un secondo contenuto associato a una pluralità di documenti generato da un secondo transformer; processare la matrice di similarità tramite una rete neurale per generare valori di rilevanza corrispondenti rispettivamente alla pluralità di documenti; classificare la pluralità di documenti rispetto alla query in base ai valori di rilevanza.</p>
+      <p>La rivendicazione 2 specifica che la query include una pluralità di token di query passati attraverso il primo transformer per generare il primo contenuto, che corrisponde a una pluralità di query embeddings. La rivendicazione 3 aggiunge che i documenti includono token di documento passati attraverso il secondo transformer per generare embeddings di documento. La rivendicazione 4 precisa che il secondo contenuto può essere generato prima che la query venga ricevuta dal sistema (pre-computazione offline degli embeddings dei documenti).</p>
+      <p>Le rivendicazioni 5 e 6 descrivono due architetture alternative per processare la matrice di similarità. La rivendicazione 5 (flattened LITE) prevede l&#39;appiattimento della matrice in un vettore unidimensionale e il suo processamento tramite layer feedforward di un multi-layer perceptron. La rivendicazione 6 (separable LITE) descrive un approccio più articolato: processare ciascuna riga della matrice tramite layer MLP per generare una prima matrice aggiornata (column vector), processare ciascuna colonna di tale vettore tramite gli stessi layer per generare una seconda matrice aggiornata, e proiettare quest&#39;ultima per ottenere un singolo valore scalare di rilevanza.</p>
+      <p>La rivendicazione 7 contempla un approccio a due fasi: calcolare una seconda matrice di similarità rispetto a un corpus di documenti, processarla per generare valori di rilevanza per l&#39;intero corpus, classificare il corpus, e selezionare un numero predeterminato di documenti dal corpus per ottenere la pluralità di documenti da sottoporre a re-ranking. Le rivendicazioni 9 e 10 coprono tecniche di riduzione della dimensionalità: la 9 tramite average pooling degli embeddings dei documenti, la 10 tramite proiezione lineare per ridurre la dimensione dei token da una prima a una seconda dimensione inferiore. Le rivendicazioni 11-20 replicano le stesse funzionalità in forma di sistema (claim 11) e supporto non transitorio leggibile da computer (claim 20).</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla un&#39;architettura denominata LITE (Lightweight scoring with Token Einsum) che si posiziona tra i modelli dual-encoder e cross-encoder. Nella sezione Background, il documento spiega che i cross-encoder (basati su BERT) concatenano query e documento in un unico transformer ottenendo alta accuratezza ma elevata latenza, mentre i dual-encoder applicano transformer separati a query e documento calcolando il dot product finale, con minore accuratezza ma latenza ridotta. I modelli late-interaction come ColBERT calcolano la matrice di similarità token-wise Q^T D e applicano una riduzione sum-max, ma richiedono storage significativo (complessità O(10^2) per documento) e utilizzano funzioni di riduzione hand-crafted.</p>
+      <p>La descrizione contempla (paragrafi relativi a FIG. 1 e sezioni Implementation) che il modello LITE calcoli la matrice S = Q^T D ∈ R^(L1×L2), dove Q sono gli embeddings della query (dimensione P×L1) e D gli embeddings dei documenti (dimensione P×L2). Il documento specifica due varianti: flattened LITE, che appiattisce S in un vettore e applica un feedforward network rappresentato come FF(z)=LN(σ(W2 LN(σ(W1 z+b1))+b2)) con layer normalization e attivazione ReLU, ottenendo lo score s(q,d)=w^T FF(vec(S)); separable LITE, che applica aggiornamenti row-wise (S&#39;_i,:), poi column-wise (S&#39;&#39;_:,j) tramite MLP condivisi, e infine proiezione lineare s(q,d)=w^T vec(S&#39;&#39;).</p>
+      <p>La descrizione contempla (sezioni relative alle rivendicazioni 9-10 e paragrafi su storage reduction) tecniche per ridurre il costo di storage: average pooling per ridurre il numero di token L2, e proiezione lineare learnable per ridurre la dimensione individuale P, mantenendo fisso il prodotto P×L2. Gli esperimenti descritti (FIGS. 6-8) mostrano che su MS MARCO e Natural Questions, separable LITE raggiunge MRR@10 superiore a ColBERT e K-NRM quando L2 è ridotto aggressivamente (FIG. 6), e mantiene performance migliori anche riducendo P (FIG. 7). La descrizione afferma che LITE &#34;can provably approximate a broad class of ground truth scoring functions&#34; e che i modelli sono &#34;universal approximators of continuous scoring functions in l2 distance&#34;.</p>
+      <p>Per la SEO, questo brevetto potrebbe indicare un&#39;evoluzione dei sistemi di ranking verso architetture ibride che bilanciano accuratezza e costi computazionali. Se implementato, un sistema del genere potrebbe valutare la rilevanza documento-query attraverso interazioni token-level più sofisticate rispetto ai semplici dot product, ma senza il costo computazionale pieno dei cross-encoder. La pre-computazione offline degli embeddings dei documenti (rivendicazione 4) suggerirebbe che i contenuti vengano processati e indicizzati in forma vettoriale prima dell&#39;arrivo delle query, rendendo potenzialmente rilevante la stabilità e la coerenza semantica dei contenuti nel tempo. Le tecniche di riduzione dimensionale (pooling, proiezione) potrebbero favorire documenti con segnali semantici concentrati piuttosto che dispersi su molti token. Tuttavia, la descrizione non fornisce indicazioni su quali caratteristiche testuali o strutturali dei documenti influenzino positivamente gli embeddings o i valori di rilevanza finali, né su eventuali segnali di qualità, autorevolezza o freschezza integrati nel processo.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto è una domanda (A1) non ancora concessa e non dimostra che Google utilizzi o abbia mai utilizzato questa architettura in produzione per il ranking dei risultati di ricerca web.</li>
+      <li>La descrizione non specifica quali dataset o corpus di documenti siano utilizzati in produzione, né se il metodo si applichi alla ricerca web generale o ad altri contesti (es. ricerca interna, recommendation).</li>
+      <li>Non vengono descritti segnali di ranking tradizionali (link, autorevolezza, freschezza, user signals) né come questi si integrerebbero con i valori di rilevanza generati dal modello LITE.</li>
+      <li>Gli esperimenti citati (MS MARCO, Natural Questions, BEIR) sono benchmark accademici e i risultati non implicano necessariamente performance equivalenti su query reali o su scala web.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Mantenere contenuti con coerenza semantica chiara e struttura logica, poiché architetture basate su embeddings tendono a premiare testi dove i concetti sono espressi in modo consistente e contestualmente rilevante rispetto alle query attese.</li>
+      <li class="pl-2">Investire nella qualità e completezza dei contenuti piuttosto che in ottimizzazioni superficiali, dato che modelli transformer-based catturano relazioni semantiche profonde tra termini e concetti.</li>
+      <li class="pl-2">Monitorare la stabilità delle performance nel tempo, poiché sistemi che pre-computano embeddings offline potrebbero richiedere re-indicizzazioni periodiche per riflettere aggiornamenti di contenuto.</li>
+      <li class="pl-2">Considerare che approcci di ranking basati su reti neurali potrebbero ridurre l&#39;importanza relativa di segnali tradizionali isolati, favorendo una valutazione olistica della rilevanza semantica complessiva.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">similarity matrix</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Matrice S = Q^T D che contiene i dot product tra tutti i token embeddings della query e tutti i token embeddings di un documento, rappresentando le similarità token-wise.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">late-interaction model</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Architettura che utilizza transformer separati per query e documenti (come i dual-encoder) ma mantiene informazioni token-level e applica funzioni non lineari alla matrice di similarità prima del punteggio finale.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">flattened LITE</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Variante del modello LITE che appiattisce la matrice di similarità in un vettore unidimensionale e lo processa tramite layer feedforward di un multi-layer perceptron.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">separable LITE</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Variante del modello LITE che applica MLP condivisi prima alle righe poi alle colonne della matrice di similarità, seguiti da proiezione lineare per ottenere lo score finale.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">query embeddings</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Rappresentazioni vettoriali dei token della query generate dal primo transformer, che catturano il significato semantico e contestuale di ciascun termine della query.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">document embeddings</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Rappresentazioni vettoriali dei token dei documenti generate dal secondo transformer, pre-computabili offline, che catturano il significato semantico e contestuale del contenuto.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">average pooling</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Tecnica di riduzione dimensionale che calcola la media degli embeddings di più token per ridurre il numero totale di token (L2) mantenuti per ciascun documento.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">linear projection</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Trasformazione lineare learnable che riduce la dimensione individuale P di ciascun token embedding a una dimensione inferiore, riducendo i requisiti di storage.</dd>
+      </div>
+    </dl>
+  </section>
+
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US20260300306A1/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 05 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>

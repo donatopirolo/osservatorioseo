@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US12730848B2: Generazione e raggruppamento di snippet di contenuto con modelli generativi — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un sistema per generare snippet di contenuto isolando porzioni selezionate dall&#39;utente di contenuti visualizzati su un dispositivo, archiviandoli con dati di origine e metadati di contesto. Un modello generativo categorizza gli snippet, determina contenuti simili e decide quando" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us12730848b2/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US12730848B2: Generazione e raggruppamento di snippet di contenuto con modelli generativi — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un sistema per generare snippet di contenuto isolando porzioni selezionate dall&#39;utente di contenuti visualizzati su un dispositivo, archiviandoli con dati di origine e metadati di contesto. Un modello generativo categorizza gli snippet, determina contenuti simili e decide quando" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us12730848b2/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US12730848B2",
+      "item": "https://www.osservatorioseo.com/brevetti/us12730848b2/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US12730848B2: Generazione e raggruppamento di snippet di contenuto con modelli generativi",
+  "description": "Il brevetto descrive un sistema per generare snippet di contenuto isolando porzioni selezionate dall\u0027utente di contenuti visualizzati su un dispositivo, archiviandoli con dati di origine e metadati di contesto. Un modello generativo categorizza gli snippet, determina contenuti simili e decide quando suggerirli all\u0027utente, anche attraverso raggruppamenti semantici e ricerche proattive.",
+  "articleBody": "Il brevetto descrive un sistema per generare snippet di contenuto isolando porzioni selezionate dall\u0027utente di contenuti visualizzati su un dispositivo, archiviandoli con dati di origine e metadati di contesto. Un modello generativo categorizza gli snippet, determina contenuti simili e decide quando suggerirli all\u0027utente, anche attraverso raggruppamenti semantici e ricerche proattive.\n\nLa rivendicazione indipendente 1 copre un sistema che ottiene contenuto visualizzato con molteplici caratteristiche visive tramite un\u0027interfaccia overlay a livello di sistema operativo, configurata per operare su pi\u00f9 applicazioni. Il sistema ottiene un input utente che seleziona una sotto-porzione del contenuto (un sottoinsieme delle caratteristiche visive), genera un dataset di contenuto selezionato comprendente dati visivi (caratteristiche visive della sotto-porzione) e dati di origine (fonte del contenuto), processa il dataset con un modello generativo per determinare un raggruppamento di contenuto (content grouping) associato ad altri snippet di contenuto correlati, e memorizza il dataset con il raggruppamento. La rivendicazione 2 specifica che l\u0027input utente pu\u00f2 essere un gesto (gesture input) su una regione del contenuto, processato per determinare la selezione della sotto-porzione contenente caratteristiche visive di interesse. La rivendicazione 3 aggiunge che la sotto-porzione pu\u00f2 essere determinata tramite comprensione semantica della regione, con caratteristiche associate a un oggetto. Le rivendicazioni 4 e 5 specificano tipi di gesto: lasso (che racchiude la sotto-porzione) o scribble (che copre almeno un sottoinsieme). La rivendicazione 6 dettaglia la generazione del dataset: processare il contenuto con un modello di segmentazione per generare dati di immagine segmentata, ottenere informazioni di origine (applicazione e fonte del contenuto) e generare il dataset includendo dati segmentati, informazioni di origine e metadati associati a un contesto utente. La rivendicazione 7 specifica che il contesto utente include l\u0027utente associato all\u0027input, il tempo di generazione del dataset e la cronologia di visualizzazione associata al contenuto. La rivendicazione 8 prevede che memorizzare il dataset con il raggruppamento includa memorizzarlo con dati di cronologia di ricerca dell\u0027utente e sintonizzare un modello di personalizzazione machine-learned basato sul raggruppamento e sulla cronologia, associato a un utente particolare. La rivendicazione 9 aggiunge la determinazione di un elemento di contenuto suggerito con il modello di personalizzazione basato sul raggruppamento e la sua visualizzazione. La rivendicazione 10 specifica che i dati visivi possono comprendere una bitmap di almeno un sottoinsieme della sotto-porzione. La rivendicazione indipendente 11 copre un metodo che ottiene dati contestuali associati a un utente (contesto di un dispositivo utente) tramite interfaccia overlay a livello OS, processa i dati contestuali con un modello generativo per determinare che un particolare snippet di contenuto \u00e8 associato al contesto (snippet generato ottenendo input utente descrittivo di selezione di sotto-porzione di contenuto visualizzato e generando un dataset con dati visivi e dati di origine), e fornisce lo snippet per la visualizzazione. La rivendicazione 12 specifica che processare i dati contestuali include determinare con il modello generativo (un modello di linguaggio autoregressivo) un intento di ricerca candidato proattivo associato al contesto (ricerca suggerita prevista come rilevante per l\u0027utente) e determinare che un raggruppamento di contenuto include contenuto responsivo all\u0027intento proattivo, raggruppamento che include lo snippet particolare e altri snippet precedentemente generati con associazione determinata. La rivendicazione 13 descrive la generazione del raggruppamento: ottenere pi\u00f9 snippet associati all\u0027utente, processarli con il modello generativo per determinare che lo snippet particolare e uno o pi\u00f9 snippet aggiuntivi sono associati a un argomento condiviso (shared topic), e generare il raggruppamento basato sull\u0027argomento condiviso. La rivendicazione 14 specifica che l\u0027argomento condiviso pu\u00f2 essere determinato in base al fatto che gli snippet sono associati a una particolare entit\u00e0. La rivendicazione 15 indica che i dati contestuali possono comprendere dati di cronologia di ricerca. La rivendicazione 16 aggiunge l\u0027ottenimento di una query di ricerca, il processamento della query e dei dati contestuali con il modello generativo per determinare lo snippet particolare e generare una risposta generata dal modello, il processamento con un motore di ricerca per determinare risultati di ricerca web, e la fornitura di un\u0027interfaccia di risultati di ricerca che include la risposta generata dal modello, lo snippet particolare e almeno un sottoinsieme dei risultati web. La rivendicazione indipendente 17 copre supporti non transitori che memorizzano istruzioni per fornire contenuto per la visualizzazione (con pi\u00f9 caratteristiche visive), ottenere input utente e dati di visualizzazione tramite interfaccia overlay a livello OS (input descrittivo di selezione di sotto-porzione con sottoinsieme di caratteristiche visive), generare dataset di contenuto selezionato (dati visivi e dati di origine), ottenere pi\u00f9 altri snippet associati a un utente, processare il dataset selezionato e gli altri snippet con un modello generativo per generare un raggruppamento di contenuto (che include il dataset selezionato e uno o pi\u00f9 snippet aggiuntivi), e memorizzare il raggruppamento. La rivendicazione 18 prevede l\u0027ottenimento di input di invocazione dell\u0027interfaccia prima dell\u0027input utente, input associato a una richiesta di invocare l\u0027interfaccia overlay. La rivendicazione 19 specifica che l\u0027input di invocazione pu\u00f2 comprendere un input di gesto di pressione prolungata (long press). La rivendicazione 20 indica che l\u0027interfaccia overlay include un\u0027interfaccia utente per segmentare e processare contenuto visivo fornito per la visualizzazione attraverso pi\u00f9 applicazioni diverse.\n\nLa descrizione contempla un\u0027interfaccia overlay implementata a livello di sistema operativo di un dispositivo utente (paragrafi relativi a FIG. 2A, 2B) che pu\u00f2 ottenere dati di visualizzazione da pi\u00f9 applicazioni diverse (social media, browser, galleria, giochi) senza essere limitata a una singola app. Il sistema pu\u00f2 generare snippet di contenuto isolando sotto-porzioni di contenuto visualizzato basandosi su input utente, che la descrizione contempla possa includere gesti come lasso, scribble o tap (paragrafi relativi a FIG. 3A, blocco 334). La descrizione contempla l\u0027uso di un modello di segmentazione per isolare la sotto-porzione selezionata (paragrafo relativo a snippet generation model 16, FIG. 1B) e l\u0027inclusione di dati di origine come URL, API call, informazioni su applicazione di origine, autore o editore (paragrafi relativi a source determination model, FIG. 1B). La descrizione contempla che i dati contestuali possano includere cronologia di ricerca dell\u0027utente, cronologia di navigazione, ora, posizione, contenuto precedentemente visualizzato, tipo di applicazione e informazioni di profilo utente (paragrafo relativo a context data 24, FIG. 1B). La descrizione contempla che lo snippet di contenuto possa includere anche dati di risultati di ricerca visiva generati processando la sotto-porzione segmentata con un motore di ricerca e/o modelli machine-learned, includendo classificazione di oggetti, risultati di ricerca visiva e risposte generate da modelli (paragrafi relativi a snippet generation model 16, FIG. 1B). La descrizione contempla l\u0027uso di un modello generativo (esplicitamente menzionato come large language model o vision language model in pi\u00f9 punti) per processare gli snippet di contenuto e determinare raggruppamenti di contenuto (content groupings) basati su relazioni semantiche determinate tra snippet (paragrafi relativi a generative model 20, FIG. 1B). La descrizione contempla che i raggruppamenti possano essere basati su argomenti condivisi (shared topics), task condivisi, entit\u00e0 condivise o altre relazioni semantiche (paragrafi relativi a content grouping 22). La descrizione contempla la generazione di tag generati dal modello (model-generated tags 28) descrittivi di classificazione, comprensione semantica, didascalie previste o categorizzazioni (FIG. 1B). La descrizione contempla che il modello generativo possa determinare suggerimenti di contenuto (content suggestions 30) basati sugli snippet, che possono includere snippet precedentemente generati, contenuti precedentemente visualizzati, risorse web, query di ricerca generate dal modello o suggerimenti di azione (paragrafi relativi a FIG. 1B). La descrizione contempla che gli snippet e i raggruppamenti possano essere memorizzati in un database di snippet di contenuto (content snippet database 26) insieme a dati di cronologia di ricerca e navigazione (paragrafi relativi a FIG. 1B, 3A blocco 340). La descrizione contempla la sintonizzazione di un modello di personalizzazione machine-learned basato sui raggruppamenti di contenuto e sulla cronologia di ricerca dell\u0027utente (rivendicazione 8, paragrafi relativi a FIG. 3A). La descrizione contempla l\u0027uso del modello di personalizzazione per determinare elementi di contenuto suggeriti basati sui raggruppamenti (rivendicazione 9). La descrizione contempla il processamento di dati contestuali con il modello generativo per determinare quando fornire (surface) un particolare snippet di contenuto all\u0027utente (paragrafi relativi a FIG. 1B, 3B). La descrizione contempla la determinazione di un intento di ricerca candidato proattivo (proactive candidate search intent) con il modello generativo basato su dati contestuali, descritto come una ricerca suggerita prevista come rilevante per l\u0027utente (rivendicazione 12, paragrafi relativi a FIG. 3B blocco 354). La descrizione contempla che il modello generativo possa essere un modello di linguaggio autoregressivo (rivendicazione 12). La descrizione contempla che gli snippet possano essere forniti in un\u0027interfaccia di risultati di ricerca insieme a una risposta generata dal modello e risultati di ricerca web (rivendicazione 16, paragrafi relativi a FIG. 3B blocco 360). La descrizione contempla ricerche proattive basate sui raggruppamenti determinati, con risultati che possono essere ottenuti, memorizzati e forniti come elementi di contenuto suggeriti (paragrafo relativo a FIG. 3A blocco 340). Per la SEO, questo brevetto potrebbe indicare direzioni di sviluppo in cui Google (o altri motori) potrebbero integrare snippet di contenuto generati dall\u0027utente e raggruppati semanticamente in esperienze di ricerca. Se implementato in Search, il sistema potrebbe utilizzare snippet salvati dall\u0027utente (con dati di origine e contesto) per personalizzare risultati, suggerire query proattive o fornire contenuti in base a interessi determinati dai raggruppamenti semantici. I raggruppamenti basati su modelli generativi potrebbero informare la comprensione degli interessi utente per ranking personalizzato o per determinare quando riemergere contenuti salvati. Tuttavia, l\u0027ambito descritto \u00e8 un\u0027interfaccia overlay a livello OS che opera su pi\u00f9 applicazioni (social media, email, galleria, browser), non specificamente la ricerca web di Google. Il brevetto contempla che gli snippet possano apparire in interfacce di risultati di ricerca, ma non specifica se si tratti di Google Search o di funzionalit\u00e0 di ricerca interne al sistema operativo o ad altre applicazioni. La descrizione di ricerche proattive e suggerimenti di contenuto basati su raggruppamenti semantici potrebbe suggerire un utilizzo per personalizzazione, ma il testo non afferma che questi segnali influenzino il ranking organico di pagine web in Search. La menzione di memorizzazione con cronologia di ricerca e sintonizzazione di modelli di personalizzazione potrebbe indicare un uso per comprendere intent e contesto utente, ma resta al livello di snippet generati dall\u0027utente, non di segnali di ranking di documenti web. L\u0027uso di modelli generativi (LLM, vision language models) per categorizzare e raggruppare snippet potrebbe riflettere capacit\u00e0 tecniche applicabili anche ad altri contesti (es. comprensione di query, raggruppamento di risultati), ma il brevetto non dimostra applicazione diretta a ranking di ricerca web.",
+  "wordCount": 1697,
+  "datePublished": "2026-12-05T18:54:15.032385+00:00",
+  "dateModified": "2026-12-05T18:54:15.032385+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us12730848b2/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Content snippet generation and storage with generative model content grouping",
+    "identifier": "US12730848B2",
+    "url": "https://patents.google.com/patent/US12730848B2/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US12730848B2</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; BREVETTO CONCESSO · US12730848B2</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Generazione e raggruppamento di snippet di contenuto con modelli generativi</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Content snippet generation and storage with generative model content grouping</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un sistema per generare snippet di contenuto isolando porzioni selezionate dall&#39;utente di contenuti visualizzati su un dispositivo, archiviandoli con dati di origine e metadati di contesto. Un modello generativo categorizza gli snippet, determina contenuti simili e decide quando suggerirli all&#39;utente, anche attraverso raggruppamenti semantici e ricerche proattive.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Interfaccia overlay a livello OS, applicazioni multiple, non necessariamente Search web</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">08 Settembre 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2024-02-29</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Active</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Risposte AI in Search: sintesi e scelta delle fonti</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">20</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La rivendicazione indipendente 1 copre un sistema che ottiene contenuto visualizzato con molteplici caratteristiche visive tramite un&#39;interfaccia overlay a livello di sistema operativo, configurata per operare su più applicazioni. Il sistema ottiene un input utente che seleziona una sotto-porzione del contenuto (un sottoinsieme delle caratteristiche visive), genera un dataset di contenuto selezionato comprendente dati visivi (caratteristiche visive della sotto-porzione) e dati di origine (fonte del contenuto), processa il dataset con un modello generativo per determinare un raggruppamento di contenuto (content grouping) associato ad altri snippet di contenuto correlati, e memorizza il dataset con il raggruppamento. La rivendicazione 2 specifica che l&#39;input utente può essere un gesto (gesture input) su una regione del contenuto, processato per determinare la selezione della sotto-porzione contenente caratteristiche visive di interesse. La rivendicazione 3 aggiunge che la sotto-porzione può essere determinata tramite comprensione semantica della regione, con caratteristiche associate a un oggetto. Le rivendicazioni 4 e 5 specificano tipi di gesto: lasso (che racchiude la sotto-porzione) o scribble (che copre almeno un sottoinsieme). La rivendicazione 6 dettaglia la generazione del dataset: processare il contenuto con un modello di segmentazione per generare dati di immagine segmentata, ottenere informazioni di origine (applicazione e fonte del contenuto) e generare il dataset includendo dati segmentati, informazioni di origine e metadati associati a un contesto utente. La rivendicazione 7 specifica che il contesto utente include l&#39;utente associato all&#39;input, il tempo di generazione del dataset e la cronologia di visualizzazione associata al contenuto. La rivendicazione 8 prevede che memorizzare il dataset con il raggruppamento includa memorizzarlo con dati di cronologia di ricerca dell&#39;utente e sintonizzare un modello di personalizzazione machine-learned basato sul raggruppamento e sulla cronologia, associato a un utente particolare. La rivendicazione 9 aggiunge la determinazione di un elemento di contenuto suggerito con il modello di personalizzazione basato sul raggruppamento e la sua visualizzazione. La rivendicazione 10 specifica che i dati visivi possono comprendere una bitmap di almeno un sottoinsieme della sotto-porzione. La rivendicazione indipendente 11 copre un metodo che ottiene dati contestuali associati a un utente (contesto di un dispositivo utente) tramite interfaccia overlay a livello OS, processa i dati contestuali con un modello generativo per determinare che un particolare snippet di contenuto è associato al contesto (snippet generato ottenendo input utente descrittivo di selezione di sotto-porzione di contenuto visualizzato e generando un dataset con dati visivi e dati di origine), e fornisce lo snippet per la visualizzazione. La rivendicazione 12 specifica che processare i dati contestuali include determinare con il modello generativo (un modello di linguaggio autoregressivo) un intento di ricerca candidato proattivo associato al contesto (ricerca suggerita prevista come rilevante per l&#39;utente) e determinare che un raggruppamento di contenuto include contenuto responsivo all&#39;intento proattivo, raggruppamento che include lo snippet particolare e altri snippet precedentemente generati con associazione determinata. La rivendicazione 13 descrive la generazione del raggruppamento: ottenere più snippet associati all&#39;utente, processarli con il modello generativo per determinare che lo snippet particolare e uno o più snippet aggiuntivi sono associati a un argomento condiviso (shared topic), e generare il raggruppamento basato sull&#39;argomento condiviso. La rivendicazione 14 specifica che l&#39;argomento condiviso può essere determinato in base al fatto che gli snippet sono associati a una particolare entità. La rivendicazione 15 indica che i dati contestuali possono comprendere dati di cronologia di ricerca. La rivendicazione 16 aggiunge l&#39;ottenimento di una query di ricerca, il processamento della query e dei dati contestuali con il modello generativo per determinare lo snippet particolare e generare una risposta generata dal modello, il processamento con un motore di ricerca per determinare risultati di ricerca web, e la fornitura di un&#39;interfaccia di risultati di ricerca che include la risposta generata dal modello, lo snippet particolare e almeno un sottoinsieme dei risultati web. La rivendicazione indipendente 17 copre supporti non transitori che memorizzano istruzioni per fornire contenuto per la visualizzazione (con più caratteristiche visive), ottenere input utente e dati di visualizzazione tramite interfaccia overlay a livello OS (input descrittivo di selezione di sotto-porzione con sottoinsieme di caratteristiche visive), generare dataset di contenuto selezionato (dati visivi e dati di origine), ottenere più altri snippet associati a un utente, processare il dataset selezionato e gli altri snippet con un modello generativo per generare un raggruppamento di contenuto (che include il dataset selezionato e uno o più snippet aggiuntivi), e memorizzare il raggruppamento. La rivendicazione 18 prevede l&#39;ottenimento di input di invocazione dell&#39;interfaccia prima dell&#39;input utente, input associato a una richiesta di invocare l&#39;interfaccia overlay. La rivendicazione 19 specifica che l&#39;input di invocazione può comprendere un input di gesto di pressione prolungata (long press). La rivendicazione 20 indica che l&#39;interfaccia overlay include un&#39;interfaccia utente per segmentare e processare contenuto visivo fornito per la visualizzazione attraverso più applicazioni diverse.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla un&#39;interfaccia overlay implementata a livello di sistema operativo di un dispositivo utente (paragrafi relativi a FIG. 2A, 2B) che può ottenere dati di visualizzazione da più applicazioni diverse (social media, browser, galleria, giochi) senza essere limitata a una singola app. Il sistema può generare snippet di contenuto isolando sotto-porzioni di contenuto visualizzato basandosi su input utente, che la descrizione contempla possa includere gesti come lasso, scribble o tap (paragrafi relativi a FIG. 3A, blocco 334). La descrizione contempla l&#39;uso di un modello di segmentazione per isolare la sotto-porzione selezionata (paragrafo relativo a snippet generation model 16, FIG. 1B) e l&#39;inclusione di dati di origine come URL, API call, informazioni su applicazione di origine, autore o editore (paragrafi relativi a source determination model, FIG. 1B). La descrizione contempla che i dati contestuali possano includere cronologia di ricerca dell&#39;utente, cronologia di navigazione, ora, posizione, contenuto precedentemente visualizzato, tipo di applicazione e informazioni di profilo utente (paragrafo relativo a context data 24, FIG. 1B). La descrizione contempla che lo snippet di contenuto possa includere anche dati di risultati di ricerca visiva generati processando la sotto-porzione segmentata con un motore di ricerca e/o modelli machine-learned, includendo classificazione di oggetti, risultati di ricerca visiva e risposte generate da modelli (paragrafi relativi a snippet generation model 16, FIG. 1B). La descrizione contempla l&#39;uso di un modello generativo (esplicitamente menzionato come large language model o vision language model in più punti) per processare gli snippet di contenuto e determinare raggruppamenti di contenuto (content groupings) basati su relazioni semantiche determinate tra snippet (paragrafi relativi a generative model 20, FIG. 1B). La descrizione contempla che i raggruppamenti possano essere basati su argomenti condivisi (shared topics), task condivisi, entità condivise o altre relazioni semantiche (paragrafi relativi a content grouping 22). La descrizione contempla la generazione di tag generati dal modello (model-generated tags 28) descrittivi di classificazione, comprensione semantica, didascalie previste o categorizzazioni (FIG. 1B). La descrizione contempla che il modello generativo possa determinare suggerimenti di contenuto (content suggestions 30) basati sugli snippet, che possono includere snippet precedentemente generati, contenuti precedentemente visualizzati, risorse web, query di ricerca generate dal modello o suggerimenti di azione (paragrafi relativi a FIG. 1B). La descrizione contempla che gli snippet e i raggruppamenti possano essere memorizzati in un database di snippet di contenuto (content snippet database 26) insieme a dati di cronologia di ricerca e navigazione (paragrafi relativi a FIG. 1B, 3A blocco 340). La descrizione contempla la sintonizzazione di un modello di personalizzazione machine-learned basato sui raggruppamenti di contenuto e sulla cronologia di ricerca dell&#39;utente (rivendicazione 8, paragrafi relativi a FIG. 3A). La descrizione contempla l&#39;uso del modello di personalizzazione per determinare elementi di contenuto suggeriti basati sui raggruppamenti (rivendicazione 9). La descrizione contempla il processamento di dati contestuali con il modello generativo per determinare quando fornire (surface) un particolare snippet di contenuto all&#39;utente (paragrafi relativi a FIG. 1B, 3B). La descrizione contempla la determinazione di un intento di ricerca candidato proattivo (proactive candidate search intent) con il modello generativo basato su dati contestuali, descritto come una ricerca suggerita prevista come rilevante per l&#39;utente (rivendicazione 12, paragrafi relativi a FIG. 3B blocco 354). La descrizione contempla che il modello generativo possa essere un modello di linguaggio autoregressivo (rivendicazione 12). La descrizione contempla che gli snippet possano essere forniti in un&#39;interfaccia di risultati di ricerca insieme a una risposta generata dal modello e risultati di ricerca web (rivendicazione 16, paragrafi relativi a FIG. 3B blocco 360). La descrizione contempla ricerche proattive basate sui raggruppamenti determinati, con risultati che possono essere ottenuti, memorizzati e forniti come elementi di contenuto suggeriti (paragrafo relativo a FIG. 3A blocco 340). Per la SEO, questo brevetto potrebbe indicare direzioni di sviluppo in cui Google (o altri motori) potrebbero integrare snippet di contenuto generati dall&#39;utente e raggruppati semanticamente in esperienze di ricerca. Se implementato in Search, il sistema potrebbe utilizzare snippet salvati dall&#39;utente (con dati di origine e contesto) per personalizzare risultati, suggerire query proattive o fornire contenuti in base a interessi determinati dai raggruppamenti semantici. I raggruppamenti basati su modelli generativi potrebbero informare la comprensione degli interessi utente per ranking personalizzato o per determinare quando riemergere contenuti salvati. Tuttavia, l&#39;ambito descritto è un&#39;interfaccia overlay a livello OS che opera su più applicazioni (social media, email, galleria, browser), non specificamente la ricerca web di Google. Il brevetto contempla che gli snippet possano apparire in interfacce di risultati di ricerca, ma non specifica se si tratti di Google Search o di funzionalità di ricerca interne al sistema operativo o ad altre applicazioni. La descrizione di ricerche proattive e suggerimenti di contenuto basati su raggruppamenti semantici potrebbe suggerire un utilizzo per personalizzazione, ma il testo non afferma che questi segnali influenzino il ranking organico di pagine web in Search. La menzione di memorizzazione con cronologia di ricerca e sintonizzazione di modelli di personalizzazione potrebbe indicare un uso per comprendere intent e contesto utente, ma resta al livello di snippet generati dall&#39;utente, non di segnali di ranking di documenti web. L&#39;uso di modelli generativi (LLM, vision language models) per categorizzare e raggruppare snippet potrebbe riflettere capacità tecniche applicabili anche ad altri contesti (es. comprensione di query, raggruppamento di risultati), ma il brevetto non dimostra applicazione diretta a ranking di ricerca web.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto non dimostra che il sistema sia implementato in Google Search o che gli snippet di contenuto generati dall&#39;utente influenzino il ranking di pagine web nei risultati di ricerca organici.</li>
+      <li>L&#39;ambito è un&#39;interfaccia overlay a livello di sistema operativo per generare e gestire snippet attraverso più applicazioni (social, email, galleria), non specificamente la ricerca web; la menzione di interfacce di risultati di ricerca non specifica se si tratti di Google Search o di altre funzionalità di ricerca.</li>
+      <li>La descrizione contempla raggruppamenti semantici e suggerimenti di contenuto basati su snippet salvati dall&#39;utente, ma non specifica come o se questi dati vengano utilizzati per informare il ranking di documenti web o la selezione di fonti per risposte generative in Search.</li>
+      <li>Il brevetto descrive capacità tecniche (modelli generativi per categorizzazione, raggruppamenti semantici, ricerche proattive) che potrebbero essere applicate in vari contesti, ma non fornisce evidenza che queste tecniche siano utilizzate per ranking o selezione di fonti nella ricerca web pubblica.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Assicurarsi che i contenuti pubblicati siano facilmente segmentabili e che sotto-porzioni significative (immagini di prodotti, sezioni di testo, elementi visivi distintivi) siano semanticamente coerenti e associabili a entità o argomenti chiari, poiché sistemi di questo tipo potrebbero isolare e categorizzare porzioni di contenuto.</li>
+      <li class="pl-2">Fornire metadati di origine chiari e strutturati (URL canonici, dati strutturati su autore ed editore, markup di entità) per facilitare l&#39;associazione corretta di snippet di contenuto alla fonte originale, indipendentemente da come gli utenti salvino o condividano porzioni di contenuto.</li>
+      <li class="pl-2">Mantenere coerenza tematica e semantica nei contenuti per facilitare il raggruppamento automatico basato su argomenti condivisi o entità, poiché modelli generativi potrebbero identificare relazioni semantiche tra contenuti salvati dagli utenti e contenuti pubblicati sul web.</li>
+      <li class="pl-2">Considerare che esperienze utente che facilitano il salvataggio, la condivisione e la riscoperta di contenuti (anche tramite snippet parziali) potrebbero influenzare indirettamente la visibilità, indipendentemente dall&#39;implementazione specifica di questo brevetto, rendendo utile ottimizzare per contesto e riconoscibilità di sotto-porzioni di contenuto.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">content snippet</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Dataset generato dall&#39;utente che include dati visivi (immagine o bitmap) di una sotto-porzione selezionata di contenuto visualizzato e dati di origine (URL, applicazione, autore), memorizzato con metadati di contesto.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">content grouping</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Raggruppamento di snippet di contenuto determinato da un modello generativo in base a relazioni semantiche, argomenti condivisi, entità condivise o task condivisi tra gli snippet.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">overlay interface</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Interfaccia implementata a livello di sistema operativo del dispositivo utente, configurata per ottenere e processare contenuto visualizzato attraverso più applicazioni diverse (social media, browser, galleria, ecc.).</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">generative model</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Modello machine-learned (esplicitamente menzionato come large language model o vision language model) utilizzato per processare snippet di contenuto, determinare raggruppamenti semantici, generare tag e decidere quando suggerire snippet all&#39;utente.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">proactive candidate search intent</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Intento di ricerca suggerito determinato dal modello generativo basato su dati contestuali, descritto come una ricerca prevista come rilevante per l&#39;utente, utilizzato per ricerche proattive e suggerimenti di contenuto.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">gesture input</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Input utente sotto forma di gesto (lasso, scribble, tap) utilizzato per selezionare una sotto-porzione di contenuto visualizzato, processato per determinare le caratteristiche visive di interesse.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">segmentation model</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Modello machine-learned utilizzato per processare il contenuto visualizzato e generare dati di immagine segmentata descrittivi della sotto-porzione di contenuto selezionata dall&#39;utente.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">source data</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Dati descrittivi della fonte del contenuto, che possono includere URL, informazioni sull&#39;applicazione di origine, API call, autore, editore o altre informazioni di origine.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; FAMIGLIA BREVETTUALE</h2>
+    <p class="text-sm text-on-surface-variant mb-4">Pubblicazioni collegate per priorità. Una continuation estende la tutela dello stesso trovato: non è una prova indipendente.</p>
+    <div class="flex flex-col divide-y divide-outline-variant border-t border-b border-outline-variant">
+      <a href="https://patents.google.com/patent/CN122826560A/en" rel="nofollow noopener" target="_blank" class="py-3 flex items-baseline gap-4 group hover:bg-surface-container-lowest transition-colors">
+        <span class="text-sm font-mono text-white shrink-0 w-44">CN122826560A</span>
+        <span class="flex-1 text-sm text-on-surface-variant group-hover:text-primary-container">Content segment generation and storage using generative model content groupings</span>
+        <span class="text-[10px] font-mono uppercase text-outline shrink-0">Google Patents</span>
+      </a>
+      <a href="https://patents.google.com/patent/WO2025183818A1/en" rel="nofollow noopener" target="_blank" class="py-3 flex items-baseline gap-4 group hover:bg-surface-container-lowest transition-colors">
+        <span class="text-sm font-mono text-white shrink-0 w-44">WO2025183818A1</span>
+        <span class="flex-1 text-sm text-on-surface-variant group-hover:text-primary-container">Content snippet generation and storage with generative model content grouping</span>
+        <span class="text-[10px] font-mono uppercase text-outline shrink-0">Google Patents</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US12730848B2/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 05 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>
