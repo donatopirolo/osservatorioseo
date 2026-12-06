@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US20260244940A1: Modello insegnante specificity-aware per ranking query-landing page — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un metodo per addestrare modelli che valutano il grado di corrispondenza tra la specificità di una query e quella di una landing page. Utilizza un LLM per generare dati di training etichettati (specificity drift), poi addestra un modello insegnante che a sua volta genera dati pe" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us20260244940a1/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US20260244940A1: Modello insegnante specificity-aware per ranking query-landing page — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un metodo per addestrare modelli che valutano il grado di corrispondenza tra la specificità di una query e quella di una landing page. Utilizza un LLM per generare dati di training etichettati (specificity drift), poi addestra un modello insegnante che a sua volta genera dati pe" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us20260244940a1/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US20260244940A1",
+      "item": "https://www.osservatorioseo.com/brevetti/us20260244940a1/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US20260244940A1: Modello insegnante specificity-aware per ranking query-landing page",
+  "description": "Il brevetto descrive un metodo per addestrare modelli che valutano il grado di corrispondenza tra la specificit\u00e0 di una query e quella di una landing page. Utilizza un LLM per generare dati di training etichettati (specificity drift), poi addestra un modello insegnante che a sua volta genera dati per un modello studente, riducendo il consumo di risorse computazionali in pi\u00f9 stadi.",
+  "articleBody": "Il brevetto descrive un metodo per addestrare modelli che valutano il grado di corrispondenza tra la specificit\u00e0 di una query e quella di una landing page. Utilizza un LLM per generare dati di training etichettati (specificity drift), poi addestra un modello insegnante che a sua volta genera dati per un modello studente, riducendo il consumo di risorse computazionali in pi\u00f9 stadi.\n\nLe rivendicazioni indipendenti (1, 9, 17) descrivono un metodo in tre fasi. Prima fase: per coppie query-landing page, si ottiene un sottoinsieme proprio dei risultati di ricerca (i pi\u00f9 alti in ranking), si generano probabilit\u00e0 di etichetta tramite LLM per ogni coppia documento-documento (landing page vs. pagina di risultato), si calcola un documento-to-documento score che quantifica la specificit\u00e0 relativa, quindi un query-to-document score aggregando questi valori (rivendicazione 8: tramite valore di tendenza centrale, es. media). Seconda fase (rivendicazioni 2, 10, 18): il modello insegnante addestrato processa coppie query-landing page senza richiedere risultati di ricerca, generando query-to-document scores per un training set dello studente. Terza fase (rivendicazioni 3, 11, 19): ensemble training del modello studente usando il training set specificity-labeled e altri dataset (IQ, LQ) che non quantificano lo specificity drift. Le rivendicazioni dipendenti aggiungono dettagli architetturali: il modello insegnante \u00e8 un cross-attention model con transformer layers che ricevono embeddings combinati da due o pi\u00f9 dimensioni query e documento (rivendicazione 6, 14); il modello studente \u00e8 un dual encoder con query encoder e document encoder (rivendicazioni 4, 5, 12, 13). La rivendicazione 7 e 15 descrivono l\u0027ensemble training: promozione della loss quando sia IQ che LQ superano soglie alte, demoting quando entrambe non raggiungono soglie basse. La descrizione contempla che le dimensioni query includono text, salient terms, location, entities (knowledge graph); le dimensioni documento includono URL, title, salient terms, entities.\n\nLa descrizione contempla un workflow completo per affrontare il problema del \u0027specificity drift\u0027 tra query e landing page. Secondo il testo, una query generica abbinata a una landing page specifica (es. query \u0027horse\u0027 vs. landing page \u0027Horse Fencing: Wooden and Electric\u0027) tende a degradare le performance, mentre modelli di relevance tradizionali non catturano questa asimmetria. Il brevetto propone di misurare il specificity drift usando un LLM per confrontare ogni landing page con i risultati di ricerca top-ranked per la query (workflow descritto in Fig. 4: per una query si ottengono i top 5 risultati, si calcolano document-to-document scores tra landing page e ogni search result page, poi si aggregano tramite media o altra tendenza centrale). La descrizione contempla che il modello insegnante riceve solo query e landing page, eliminando la necessit\u00e0 di fetching di risultati di ricerca, riducendo cos\u00ec inferences e risorse. Il modello studente \u00e8 addestrato in ensemble con altri segnali (click quality, information quality, landing page quality) ma con logica di ponderazione: quando IQ e LQ sono indeterminate (n\u00e9 entrambe alte n\u00e9 entrambe basse), il segnale specificity-labeled pesa di pi\u00f9. Questo potrebbe significare che il sistema intende usare lo specificity drift come segnale di ranking quando altri indicatori di qualit\u00e0 sono ambigui. Tuttavia, il brevetto non dimostra che questo sia applicato in Search; descrive un sistema di selezione di \u0027componenti digitali\u0027 (advertising, contenuti) per electronic documents, non il ranking organico di risultati di ricerca.",
+  "wordCount": 526,
+  "datePublished": "2026-12-06T18:50:32.349910+00:00",
+  "dateModified": "2026-12-06T18:50:32.349910+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us20260244940a1/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Specificity aware teacher model and student model based on large language model",
+    "identifier": "US20260244940A1",
+    "url": "https://patents.google.com/patent/US20260244940A1/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US20260244940A1</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; DOMANDA DI BREVETTO · US20260244940A1</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Modello insegnante specificity-aware per ranking query-landing page</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Specificity aware teacher model and student model based on large language model</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un metodo per addestrare modelli che valutano il grado di corrispondenza tra la specificità di una query e quella di una landing page. Utilizza un LLM per generare dati di training etichettati (specificity drift), poi addestra un modello insegnante che a sua volta genera dati per un modello studente, riducendo il consumo di risorse computazionali in più stadi.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Selezione di componenti digitali e landing page per query, non Search web diretto</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">20 Agosto 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2023-08-17</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Pending</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Qualità e fiducia dei siti</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">19</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>Le rivendicazioni indipendenti (1, 9, 17) descrivono un metodo in tre fasi. Prima fase: per coppie query-landing page, si ottiene un sottoinsieme proprio dei risultati di ricerca (i più alti in ranking), si generano probabilità di etichetta tramite LLM per ogni coppia documento-documento (landing page vs. pagina di risultato), si calcola un documento-to-documento score che quantifica la specificità relativa, quindi un query-to-document score aggregando questi valori (rivendicazione 8: tramite valore di tendenza centrale, es. media). Seconda fase (rivendicazioni 2, 10, 18): il modello insegnante addestrato processa coppie query-landing page senza richiedere risultati di ricerca, generando query-to-document scores per un training set dello studente. Terza fase (rivendicazioni 3, 11, 19): ensemble training del modello studente usando il training set specificity-labeled e altri dataset (IQ, LQ) che non quantificano lo specificity drift. Le rivendicazioni dipendenti aggiungono dettagli architetturali: il modello insegnante è un cross-attention model con transformer layers che ricevono embeddings combinati da due o più dimensioni query e documento (rivendicazione 6, 14); il modello studente è un dual encoder con query encoder e document encoder (rivendicazioni 4, 5, 12, 13). La rivendicazione 7 e 15 descrivono l&#39;ensemble training: promozione della loss quando sia IQ che LQ superano soglie alte, demoting quando entrambe non raggiungono soglie basse. La descrizione contempla che le dimensioni query includono text, salient terms, location, entities (knowledge graph); le dimensioni documento includono URL, title, salient terms, entities.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla un workflow completo per affrontare il problema del &#39;specificity drift&#39; tra query e landing page. Secondo il testo, una query generica abbinata a una landing page specifica (es. query &#39;horse&#39; vs. landing page &#39;Horse Fencing: Wooden and Electric&#39;) tende a degradare le performance, mentre modelli di relevance tradizionali non catturano questa asimmetria. Il brevetto propone di misurare il specificity drift usando un LLM per confrontare ogni landing page con i risultati di ricerca top-ranked per la query (workflow descritto in Fig. 4: per una query si ottengono i top 5 risultati, si calcolano document-to-document scores tra landing page e ogni search result page, poi si aggregano tramite media o altra tendenza centrale). La descrizione contempla che il modello insegnante riceve solo query e landing page, eliminando la necessità di fetching di risultati di ricerca, riducendo così inferences e risorse. Il modello studente è addestrato in ensemble con altri segnali (click quality, information quality, landing page quality) ma con logica di ponderazione: quando IQ e LQ sono indeterminate (né entrambe alte né entrambe basse), il segnale specificity-labeled pesa di più. Questo potrebbe significare che il sistema intende usare lo specificity drift come segnale di ranking quando altri indicatori di qualità sono ambigui. Tuttavia, il brevetto non dimostra che questo sia applicato in Search; descrive un sistema di selezione di &#39;componenti digitali&#39; (advertising, contenuti) per electronic documents, non il ranking organico di risultati di ricerca.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto è una domanda (A1) non ancora concessa; non è prova che il metodo sia implementato in produzione.</li>
+      <li>L&#39;ambito è la selezione di componenti digitali (advertising, contenuti) per pagine web, non il ranking dei risultati di ricerca organici di Google Search.</li>
+      <li>Il brevetto non dimostra che il &#39;specificity drift&#39; sia un segnale attualmente usato in Search ranking; descrive un sistema di training per modelli di matching query-landing page in un contesto di distribuzione di contenuti.</li>
+      <li>La descrizione non specifica se il modello studente finale è usato per ranking, recommendation, o altri scopi; il workflow è generico rispetto all&#39;applicazione finale.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Se il metodo fosse applicato a ranking, una landing page molto specifica potrebbe essere penalizzata per query generiche, indipendentemente dalla rilevanza semantica; verificare che i contenuti rispondano al livello di specificità della query, non solo al suo significato.</li>
+      <li class="pl-2">L&#39;uso di knowledge graph entities come dimensione di input suggerisce che entità disambiguate potrebbero influenzare il matching; assicurarsi che le entità principali della pagina siano chiaramente rappresentate e rilevanti.</li>
+      <li class="pl-2">Il modello ensemble pesa il specificity drift quando IQ e LQ sono indeterminate; mantenere segnali di qualità forti (engagement, soddisfazione) riduce il peso relativo dello specificity drift, quindi focus su user satisfaction rimane prioritario.</li>
+      <li class="pl-2">L&#39;architettura dual-encoder del modello studente suggerisce un approccio di similarity embedding; ottimizzare per similarità semantica tra query e landing page (tramite testo, termini salenti, entità) rimane rilevante indipendentemente dall&#39;uso dello specificity drift.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">query-to-document score</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Valore numerico che quantifica il &#39;specificity drift&#39;, cioè il grado di corrispondenza tra la specificità della query e quella della landing page.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">document-to-document score</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Valore che misura la specificità relativa di un documento rispetto a un altro (es. landing page vs. search result page), calcolato tramite LLM.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">specificity drift</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Differenza nel livello di specificità tra una query e una landing page; quando la query è più generica della landing page, il drift è negativo e tende a degradare le performance.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">ensemble training</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Addestramento di un modello usando più dataset etichettati contemporaneamente (specificity, IQ, LQ, CQ) con logiche di ponderazione differenziate.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">dual encoder</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Architettura di modello con due encoder separati: uno per query e uno per documenti, che generano embeddings indipendenti poi confrontati per scoring.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">cross-attention model</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Modello con transformer layers che elabora embeddings combinati di query e documento insieme, permettendo interazione diretta tra le due sequenze.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">proper subset of search results</dt>
+        <dd class="text-on-surface-variant leading-relaxed">I risultati di ricerca classificati più in alto (es. top 5) per una query, usati come riferimento per calcolare il specificity drift della landing page.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">central tendency value</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Aggregazione dei document-to-document scores (es. media, mediana) per ottenere un singolo query-to-document score.</dd>
+      </div>
+    </dl>
+  </section>
+
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US20260244940A1/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 06 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>

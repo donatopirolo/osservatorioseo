@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US12724784B2",
+    "title": "Distance based search ranking demotion",
+    "abstract": "Methods, systems, and apparatus, including computer programs encoded on a computer storage medium, for processing local search results. In one aspect, a method determines a first local document in a set of local documents for search results is eligible for a demotion operation. The determination is based at least in part on a proximity measure based on the location of the user device and a location specified for the first local document. In response to the determination, for each other local documents in the set of local documents, a proximity measure location of the user device and the location specified for the other local document is determined. The first local document is demoted in its ranking when at least one of the proximity measures indicates a respective other local document has a specified location that is within a threshold distance of the location of the user device.",
+    "claims": [
+      "1 . A method performed by data processing apparatus, the method comprising: receiving data specifying a search query, and a location of a user device from which the search query was received; receiving data specifying a set of documents determined to be relevant to the search query, wherein a subset of the documents are local documents having local significance to a geographic location; determining that a first local document of the subset of the documents is eligible for a demotion operation that adjusts a search score of the first local document to demote a rank of the first local document, the determination based at least in part on the geographic location of the user device and the geographic location to which the first local document has local significance, and in response to the determination: determining that at least one document in the set of documents that is not a local document has a search score that meets a distant document demotion threshold; and in response adjusting the search score of the first local document to demote the first local document's ranking so that the rank of the first local document relative to the rank of the at least one document is decreased.",
+      "2 . The method of claim 1 , wherein adjusting the search score of the first local document comprises: adjusting the search score of the first local document to demote the first local document's ranking so that the rank of the at least one document is greater than the rank of the first local document.",
+      "3 . The method of claim 1 , wherein determining that the first local document of the subset of the documents is eligible for the demotion operation is based on a proximity measure based on the geographic location of the user device and the geographic location to which the first local document has local significance.",
+      "4 . The method of claim 3 , wherein determining that the first local document of the subset of the documents is eligible for the demotion operation comprises: determining that the proximity measure indicates a distance between the geographic location of the user device and the geographic location to which the first local document has local significance exceeds a maximum distance.",
+      "5 . The method of claim 3 , wherein determining that the first local document of the subset of the documents is eligible for the demotion operation comprises: determining that the proximity measure indicates the geographic location of the user device and the geographic location to which the first local document has local significance are not within a same region defined by a political boundary.",
+      "6 . The method of claim 1 , wherein the search query does not include a location phrase that explicitly specifies a geographic location.",
+      "7 . The method of claim 6 , wherein determining that the first local document of the subset of the documents is eligible for a demotion operation further comprises: determining that the first local document is eligible for demotion based, in part, on a local intent measure of a query meeting a threshold value.",
+      "8 . The method of claim 1 , wherein the data specifying the set of documents further comprises, for each of the documents, a respective search score indicative of the relevance of the document to the query and a ranking of the documents according to a first order based on the search scores.",
+      "9 . A system, comprising: a data processing apparatus; and one or more computer-readable storage media storing instructions executable by the data processing apparatus and that upon such execution cause the data processing apparatus to perform operations comprising: receiving data specifying a search query, and a location of a user device from which the search query was received; receiving data specifying a set of documents determined to be relevant to the search query, wherein a subset of the documents are local documents having local significance to a geographic location; determining that a first local document of the subset of the documents is eligible for a demotion operation that adjusts a search score of the first local document to demote a rank of the first local document, the determination based at least in part on the geographic location of the user device and the geographic location to which the first local document has local significance, and in response to the determination: determining that at least one document in the set of documents that is not a local document has a search score that meets a distant document demotion threshold; and in response adjusting the search score of the first local document to demote the first local document's ranking so that the rank of the first local document relative to the rank of the at least one document is decreased.",
+      "10 . The system of claim 9 , wherein adjusting the search score of the first local document comprises: adjusting the search score of the first local document to demote the first local document's ranking so that the rank of the at least one document is greater than the rank of the first local document.",
+      "11 . The system of claim 9 , wherein determining that the first local document of the subset of the documents is eligible for the demotion operation is based on a proximity measure based on the geographic location of the user device and the geographic location to which the first local document has local significance.",
+      "12 . The system of claim 11 , wherein determining that the first local document of the subset of the documents is eligible for the demotion operation comprises: determining that the proximity measure indicates a distance between the geographic location of the user device and the geographic location to which the first local document has local significance exceeds a maximum distance.",
+      "13 . The system of claim 11 , wherein determining that the first local document of the subset of the documents is eligible for the demotion operation comprises: determining that the proximity measure indicates the geographic location of the user device and the geographic location to which the first local document has local significance are not within a same region defined by a political boundary.",
+      "14 . The system of claim 11 , wherein the search query does not include a location phrase that explicitly specifies a geographic location.",
+      "15 . The method of claim 14 , wherein determining that the first local document of the subset of the documents is eligible for a demotion operation further comprises: determining that the first local document is eligible for demotion based, in part, on a local intent measure of a query meeting a threshold value.",
+      "16 . The method of claim 9 , wherein the data specifying the set of documents further comprises, for each of the documents, a respective search score indicative of the relevance of the document to the query and a ranking of the documents according to a first order based on the search scores.",
+      "17 . A computer-readable storage device comprising one or more non-transitory computer readable storage media medium storing instructions executable by a data processing apparatus and that upon such execution cause the data processing apparatus to perform operations comprising: receiving data specifying a search query, and a location of a user device from which the search query was received; receiving data specifying a set of documents determined to be relevant to the search query, wherein a subset of the documents are local documents having local significance to a geographic location; determining that a first local document of the subset of the documents is eligible for a demotion operation that adjusts a search score of the first local document to demote a rank of the first local document, the determination based at least in part on the geographic location of the user device and the geographic location to which the first local document has local significance, and in response to the determination: determining that at least one document in the set of documents that is not a local document has a search score that meets a distant document demotion threshold; and in response adjusting the search score of the first local document to demote the first local document's ranking so that the rank of the first local document relative to the rank of the at least one document is decreased.",
+      "18 . The one or more computer-readable media medium of claim 17 , adjusting the search score of the first local document comprises: adjusting the search score of the first local document to demote the first local document's ranking so that the rank of the at least one document is greater than the rank of the first local document.",
+      "19 . The one or more computer-readable media medium of claim 17 , determining that the first local document of the subset of the documents is eligible for the demotion operation is based on a proximity measure based on the geographic location of the user device and the geographic location to which the first local document has local significance.",
+      "20 . The one or more computer-readable media medium of claim 17 , determining that the first local document of the subset of the documents is eligible for the demotion operation comprises: determining that the proximity measure indicates a distance between the geographic location of the user device and the geographic location to which the first local document has local significance exceeds a maximum distance."
+    ],
+    "independent_claims": [
+      "1 . A method performed by data processing apparatus, the method comprising: receiving data specifying a search query, and a location of a user device from which the search query was received; receiving data specifying a set of documents determined to be relevant to the search query, wherein a subset of the documents are local documents having local significance to a geographic location; determining that a first local document of the subset of the documents is eligible for a demotion operation that adjusts a search score of the first local document to demote a rank of the first local document, the determination based at least in part on the geographic location of the user device and the geographic location to which the first local document has local significance, and in response to the determination: determining that at least one document in the set of documents that is not a local document has a search score that meets a distant document demotion threshold; and in response adjusting the search score of the first local document to demote the first local document's ranking so that the rank of the first local document relative to the rank of the at least one document is decreased.",
+      "9 . A system, comprising: a data processing apparatus; and one or more computer-readable storage media storing instructions executable by the data processing apparatus and that upon such execution cause the data processing apparatus to perform operations comprising: receiving data specifying a search query, and a location of a user device from which the search query was received; receiving data specifying a set of documents determined to be relevant to the search query, wherein a subset of the documents are local documents having local significance to a geographic location; determining that a first local document of the subset of the documents is eligible for a demotion operation that adjusts a search score of the first local document to demote a rank of the first local document, the determination based at least in part on the geographic location of the user device and the geographic location to which the first local document has local significance, and in response to the determination: determining that at least one document in the set of documents that is not a local document has a search score that meets a distant document demotion threshold; and in response adjusting the search score of the first local document to demote the first local document's ranking so that the rank of the first local document relative to the rank of the at least one document is decreased.",
+      "17 . A computer-readable storage device comprising one or more non-transitory computer readable storage media medium storing instructions executable by a data processing apparatus and that upon such execution cause the data processing apparatus to perform operations comprising: receiving data specifying a search query, and a location of a user device from which the search query was received; receiving data specifying a set of documents determined to be relevant to the search query, wherein a subset of the documents are local documents having local significance to a geographic location; determining that a first local document of the subset of the documents is eligible for a demotion operation that adjusts a search score of the first local document to demote a rank of the first local document, the determination based at least in part on the geographic location of the user device and the geographic location to which the first local document has local significance, and in response to the determination: determining that at least one document in the set of documents that is not a local document has a search score that meets a distant document demotion threshold; and in response adjusting the search score of the first local document to demote the first local document's ranking so that the rank of the first local document relative to the rank of the at least one document is decreased."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Neha Arora"
+    ],
+    "priority_date": "2013-10-18",
+    "filing_date": "2023-12-20",
+    "publication_date": "2026-09-01",
+    "status": "Active",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/20",
+      "G06F16/24",
+      "G06F16/245",
+      "G06F16/2457",
+      "G06F16/24578",
+      "G06F16/248",
+      "G06F16/29",
+      "G06F16/90",
+      "G06F16/95",
+      "G06F16/953",
+      "G06F16/9537",
+      "G06F16/9535",
+      "H04L2101/00",
+      "H04L2101/60",
+      "H04L2101/69"
+    ],
+    "family": [
+      {
+        "number": "US11893034B2",
+        "relation": "Continuation",
+        "direction": "parent",
+        "title": "Distance based search ranking demotion"
+      }
+    ],
+    "cited_by_count": 16
+  },
+  "analysis": {
+    "title_it": "Retrocessione di documenti locali basata sulla distanza",
+    "summary": "Il brevetto descrive un metodo per retrocedere documenti locali quando la loro posizione geografica è distante dall'utente. Se un documento locale supera una soglia di distanza, può essere retrocesso solo se esistono altri documenti locali più vicini o documenti non locali con punteggio elevato, preservando però documenti con alto punteggio indipendente dalla località.",
+    "theme": "local",
+    "seo_relevance": 4,
+    "scope": "Google Search, risultati locali per query implicite",
+    "what_it_claims": "La rivendicazione indipendente 1 protegge un metodo che riceve una query di ricerca e la posizione del dispositivo utente, riceve un set di documenti rilevanti per la query (di cui un sottoinsieme sono documenti locali con significato locale per una posizione geografica), e determina se un primo documento locale è eleggibile per una operazione di retrocessione basandosi sulla posizione geografica del dispositivo utente e sulla posizione geografica a cui il documento locale ha significato locale. In risposta a questa determinazione, il metodo verifica se almeno un documento nel set che non è locale ha un punteggio di ricerca che soddisfa una soglia di retrocessione per documenti distanti (distant document demotion threshold), e in tal caso regola il punteggio del primo documento locale per retrocederlo in modo che il suo ranking relativo rispetto al documento non locale diminuisca.\n\nLa rivendicazione 2 specifica che la regolazione può portare il documento non locale a posizionarsi sopra il documento locale retrocesso. La rivendicazione 3 chiarisce che la determinazione di eleggibilità si basa su una misura di prossimità (proximity measure) tra la posizione del dispositivo utente e la posizione del documento locale. La rivendicazione 4 specifica che l'eleggibilità può essere determinata quando la misura di prossimità indica che la distanza supera una distanza massima. La rivendicazione 5 contempla che l'eleggibilità possa basarsi sul fatto che le due posizioni non siano nella stessa regione definita da un confine politico.\n\nLa rivendicazione 6 specifica che la query non include una frase di località che specifica esplicitamente una posizione geografica. La rivendicazione 7 aggiunge che la determinazione di eleggibilità può basarsi anche su una misura di intento locale (local intent measure) della query che soddisfa un valore soglia. Le rivendicazioni 9-16 e 17-20 replicano il metodo per un sistema e per un dispositivo di archiviazione leggibile da computer, rispettivamente.",
+    "seo_reading": "La descrizione contempla che un documento locale sia un documento classificato come avente significato locale per particolari posizioni di dispositivi utente, e che possa ricevere un incremento (boost) del punteggio di ricerca per query se la posizione associata al documento locale è vicina alla posizione del dispositivo utente. Il brevetto distingue tra query con intento locale esplicito (che includono una frase di località come \"Coffee shops Mountain View\") e query con intento locale implicito (come \"coffee shops\"), dove il comportamento osservato degli utenti indica interesse per risultati vicini alla loro posizione corrente.\n\nLa descrizione spiega che alcuni documenti locali possono avere punteggi molto alti indipendenti dal boost locale (location independent score), ad esempio perché il documento è di interesse per persone al di fuori della regione del risultato locale. Vengono forniti due esempi: un ristorante con nome unico che è famoso a livello nazionale, e una compagnia elettrica intitolata a Thomas Edison che ha traffico elevato in un grande stato ma potrebbe essere di scarso interesse per un utente che cerca informazioni su Thomas Edison stesso.\n\nIl processo di regolazione della distanza (distance adjustment process 122) opera quando la query ha intento locale implicito ma non è esplicitamente locale. La descrizione contempla che la misura di prossimità possa essere basata sulla distanza o sulla regione. Per misure basate sulla distanza, se la distanza supera una distanza massima di località (maximum locality distance), il documento locale potrebbe essere eleggibile per retrocessione. La descrizione specifica che questa distanza massima può essere la stessa per tutti i documenti locali o dipendere dal tipo di documento locale (ad esempio, la distanza per ristoranti potrebbe essere inferiore a quella per cliniche mediche).\n\nLa descrizione contempla anche una soglia di preservazione (preservation threshold): se il punteggio del documento locale (basato sulla componente indipendente dalla località) soddisfa questa soglia, il documento non è eleggibile per retrocessione nonostante sia distante. La formula (1) nella descrizione mostra che la retrocessione può essere proporzionale alla misura di intento locale della query, utilizzando una funzione sigmoide (FIG. 3) dove per un intento di località molto debole ci sarà poca o nessuna retrocessione, mentre all'emergere del segnale locale la retrocessione aumenterà rapidamente.\n\nPer la SEO, questo potrebbe significare che documenti locali con forte autorità generale potrebbero non essere penalizzati anche se distanti, mentre documenti locali con rilevanza principalmente locale potrebbero essere retrocessi quando l'utente è lontano. Tuttavia, la retrocessione avverrebbe solo se esistono alternative migliori (altri documenti locali vicini o documenti non locali con alto punteggio), suggerendo un approccio conservativo che evita di retrocedere se non ci sono opzioni migliori disponibili.",
+    "limits": [
+      "Il brevetto non dimostra che questo sistema sia attivo in Google Search, né fornisce evidenza di quali soglie di distanza, punteggio o intento locale siano effettivamente utilizzate in produzione.",
+      "Non specifica come viene calcolata la misura di intento locale di una query né quali segnali comportamentali degli utenti vengano utilizzati per determinarla.",
+      "Non chiarisce se e come questo sistema interagisca con altri fattori di ranking locale o con il Local Pack, limitandosi a descrivere la retrocessione di documenti locali nei risultati organici.",
+      "La data di priorità del 2013 e le multiple continuation suggeriscono che l'implementazione originale potrebbe essere stata modificata o sostituita da sistemi più recenti non descritti in questo brevetto."
+    ],
+    "implications": [
+      "Per siti con rilevanza principalmente locale, concentrarsi su segnali di autorità e rilevanza che vanno oltre la semplice località geografica potrebbe aiutare a mantenere visibilità anche per utenti distanti.",
+      "Documenti che servono sia un pubblico locale che uno più ampio dovrebbero bilanciare segnali di località con contenuti di interesse generale per evitare di essere percepiti come puramente locali.",
+      "Per business locali che vogliono attrarre utenti da aree più ampie, costruire autorità tematica indipendente dalla località rimane una strategia solida.",
+      "Monitorare le performance di ranking per query con intento locale implicito da diverse posizioni geografiche può rivelare pattern di visibilità dipendenti dalla distanza."
+    ],
+    "key_terms": [
+      {
+        "term": "local document",
+        "explanation": "Documento classificato come avente significato locale per una particolare posizione geografica, che può ricevere un boost di punteggio quando la posizione associata è vicina all'utente"
+      },
+      {
+        "term": "proximity measure",
+        "explanation": "Misura basata sulla posizione geografica del dispositivo utente e sulla posizione specificata per il documento locale, che può essere basata sulla distanza o sulla regione"
+      },
+      {
+        "term": "local intent measure",
+        "explanation": "Misura dell'intento locale di una query, determinata dal comportamento osservato degli utenti che indica interesse per risultati vicini alla loro posizione"
+      },
+      {
+        "term": "location independent score",
+        "explanation": "Componente del punteggio di ricerca di un documento che misura la rilevanza senza considerare la località, utilizzato per determinare se preservare un documento distante dalla retrocessione"
+      },
+      {
+        "term": "distant document demotion threshold",
+        "explanation": "Soglia di punteggio che un documento non locale deve soddisfare affinché un documento locale distante possa essere retrocesso rispetto ad esso"
+      },
+      {
+        "term": "preservation threshold",
+        "explanation": "Soglia di punteggio indipendente dalla località che, se soddisfatta da un documento locale, impedisce la sua retrocessione nonostante la distanza dall'utente"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-06T18:49:57.082631Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.0636594
+}
