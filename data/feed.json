@@ -1,41 +1,39 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T06:02:04.998981Z",
-  "generated_at_local": "2026-12-06T07:02:04.998981+01:00",
+  "generated_at": "2026-12-07T06:02:09.269016Z",
+  "generated_at_local": "2026-12-07T07:02:09.269016+01:00",
   "timezone": "Europe/Rome",
-  "run_id": "2026-12-06-0702",
+  "run_id": "2026-12-07-0702",
   "stats": {
     "sources_checked": 15,
     "sources_failed": 0,
     "sources_empty": 0,
     "items_collected": 2625,
-    "items_after_dedup": 42,
+    "items_after_dedup": 24,
     "doc_changes_detected": 0,
-    "ai_cost_eur": 0.0071,
-    "summarize_attempted": 3,
+    "ai_cost_eur": 0.0057,
+    "summarize_attempted": 2,
     "summarize_failed": 0
   },
   "top10": [
-    "item_2026-12-06_003",
-    "item_2026-12-06_002",
-    "item_2026-12-06_001"
+    "item_2026-12-07_001",
+    "item_2026-12-07_002"
   ],
   "categories": {
-    "google_updates": [
-      "item_2026-12-06_003"
-    ],
     "industry_news": [
-      "item_2026-12-06_002",
-      "item_2026-12-06_001"
+      "item_2026-12-07_001"
+    ],
+    "tools_platforms": [
+      "item_2026-12-07_002"
     ]
   },
   "items": [
     {
-      "id": "item_2026-12-06_001",
-      "title_original": "Daily Search Forum Recap: December 4, 2026",
-      "title_it": "Riepilogo Daily Search Forum — 4 dicembre 2026",
-      "summary_it": "Durante il Google Search Central Live e nei forum sono emersi diversi aggiornamenti e test su prodotti di ricerca e annunci. Tra le segnalazioni: voci su un possibile cambiamento della visualizzazione delle Google Shopping Ads in Europa, con i Comparison Shopping Services che competerebbero per interi carousel; Google AI Mode ora integra Gemini 4 Neon per gli abbonati Pro e Ultra, e sono state aggiornate le documentazioni e le funzionalità (Favorites, aggregator/supplier) relative a AI Mode e AI Overviews. Altre novità comprendono test di interazioni (pollice su) nelle risposte AI, funzioni AI nel Merchant Center per generare policy di spedizione e sperimentazioni di Microsoft su targeting annunci e mappa del local pack in Bing.",
-      "url": "https://www.seroundtable.com/recap-12-04-2026-42684.html",
+      "id": "item_2026-12-07_001",
+      "title_original": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
+      "title_it": "Intervista al team di Google Search: priorità per il 2027, rilasci di Search Console e agenti IA",
+      "summary_it": "Rappresentanti di Google affermano che l'ottimizzazione per i motori non scomparirà con l'IA, ma richiederà un approccio più strategico basato su contenuti di qualità, competenza e comprensione del pubblico. Hanno ribadito che non conta se un testo è generato da IA o da persone, quanto il valore unico e le intuizioni non facilmente reperibili; hanno inoltre sconsigliato di seguire ciecamente le mode dell'IA. Sui rilasci dello strumento per webmaster, le priorità nascono da leadership, team interni e feedback della community, e l'insistenza di alcuni non accelera necessariamente lo sviluppo delle funzionalità.",
+      "url": "https://www.seroundtable.com/google-search-interview-2027-42695.html",
       "source": {
         "id": "search_engine_roundtable",
         "name": "Search Engine Roundtable",
@@ -50,64 +48,28 @@
       },
       "category": "industry_news",
       "tags": [
-        "google_ai_mode",
-        "gemini_4_neon",
-        "google_shopping_css",
-        "merchant_center"
+        "seo_strategy",
+        "search_console",
+        "google_search",
+        "ai_and_seo"
       ],
-      "importance": 4,
-      "published_at": "2026-12-04T15:00:00Z",
-      "fetched_at": "2026-12-06T06:05:38.984498Z",
+      "importance": 3,
+      "published_at": "2026-12-06T15:55:00Z",
+      "fetched_at": "2026-12-07T06:04:51.764871Z",
       "is_doc_change": false,
       "doc_change": null,
       "language_original": "en",
       "summarizer_model": "openai/gpt-5-mini",
-      "raw_hash": "sha256:284914b2cdcbaf68",
+      "raw_hash": "sha256:be56dcdae7aadacf",
       "deep_analysis": null,
       "also_in": []
     },
     {
-      "id": "item_2026-12-06_002",
-      "title_original": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "title_it": "OpenAI e Anthropic: dichiarazione congiunta sulle scoperte recenti nella crittografia",
-      "summary_it": "Durante i test su modelli non rilasciati, ricercatori di OpenAI e Anthropic hanno individuato debolezze matematiche in alcuni schemi crittografici usati su Internet; tali vulnerabilità esistevano già e non rappresentano una minaccia immediata né compromettono gli standard post-quantum NIST. Le aziende hanno segnalato le scoperte al governo USA e sostengono l'accelerazione della migrazione verso la crittografia post-quantistica, anticipando la transizione dei propri sistemi alla prima metà del 2027. Hanno inoltre limitato l'accesso alle risultanze, rafforzato la sicurezza dei modelli più potenti e dichiarano di non pubblicare metodi o tempistiche dettagliate.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": {
-        "id": "openai_blog",
-        "name": "OpenAI Blog",
-        "authority": 10,
-        "type": "official",
-        "fetcher": "rss",
-        "feed_url": "https://openai.com/blog/rss.xml",
-        "target_url": null,
-        "selectors": null,
-        "category_hint": "ai_models",
-        "enabled": true
-      },
-      "category": "industry_news",
-      "tags": [
-        "post_quantum_crypto",
-        "cryptography_vulnerabilitie",
-        "model_security",
-        "openai_anthropic"
-      ],
-      "importance": 4,
-      "published_at": "2026-12-05T09:00:00Z",
-      "fetched_at": "2026-12-06T06:05:53.518494Z",
-      "is_doc_change": false,
-      "doc_change": null,
-      "language_original": "en",
-      "summarizer_model": "openai/gpt-5-mini",
-      "raw_hash": "sha256:6a9fbe2deab9ce3f",
-      "deep_analysis": null,
-      "also_in": []
-    },
-    {
-      "id": "item_2026-12-06_003",
-      "title_original": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse",
-      "title_it": "Google svela i dati sui click delle funzionalità AI e come seleziona le fonti",
-      "summary_it": "Search Console mostra ora click e CTR separati per AI Overviews e AI Mode, inclusi dati per Discover, con card che indicano click, impression e CTR. Google dichiara che per il 50% dei siti con impression giornaliere le feature AI hanno un CTR superiore alla ricerca tradizionale, mentre un controllo su 10 siti ha rilevato un CTR combinato AI inferiore rispetto alla ricerca web (2,7% vs 7,1%). Vengono inoltre introdotti gruppi di query AI, e preferenze come Preferred Sources e Discover follows saranno trasferite su Favorites; la documentazione spiega anche il comportamento delle citazioni AI e il trattamento delle pagine rimosse.",
-      "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184",
+      "id": "item_2026-12-07_002",
+      "title_original": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month",
+      "title_it": "Marvin: Smart Bidding può apprendere anche con solo 10 vendite chiuse al mese",
+      "summary_it": "Ginny Marvin ha indicato che Google Ads può sfruttare le vendite chiuse importate come conversioni secondarie per addestrare Smart Bidding anche con circa 10 chiusure mensili. Google raccomanda di scegliere come obiettivo primario azioni con almeno 15 conversioni negli ultimi 30 giorni e idealmente entro sette giorni dal clic; per cicli di vendita lunghi è consigliabile ottimizzare verso un passo precedente più rapido (es. appuntamento prenotato). Viene sconsigliato impostare più azioni primarie simili nella stessa campagna perché gli algoritmi le considerano equivalenti, mentre Search Journey Awareness può usare le vendite importate senza un volume minimo e si applica a Search e Performance Max.",
+      "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389",
       "source": {
         "id": "search_engine_journal",
         "name": "Search Engine Journal",
@@ -120,20 +82,21 @@
         "category_hint": "industry_news",
         "enabled": true
       },
-      "category": "google_updates",
+      "category": "tools_platforms",
       "tags": [
-        "search_console",
-        "generative_ai",
-        "ai_citation"
+        "smart_bidding",
+        "google_ad",
+        "secondary_conversion",
+        "low_volume_lead"
       ],
-      "importance": 4,
-      "published_at": "2026-12-05T13:00:00Z",
-      "fetched_at": "2026-12-06T06:06:07.188873Z",
+      "importance": 3,
+      "published_at": "2026-12-06T21:33:11Z",
+      "fetched_at": "2026-12-07T06:05:03.621591Z",
       "is_doc_change": false,
       "doc_change": null,
       "language_original": "en",
       "summarizer_model": "openai/gpt-5-mini",
-      "raw_hash": "sha256:6468b80af6f96c0f",
+      "raw_hash": "sha256:4204b049ddac5160",
       "deep_analysis": null,
       "also_in": []
     }
@@ -141,462 +104,467 @@
   "doc_watcher_status": [
     {
       "page_id": "google_search_docs_changelog",
-      "last_checked": "2026-12-06T06:02:06.606311Z",
+      "last_checked": "2026-12-07T06:02:10.861620Z",
       "changed": false
     },
     {
       "page_id": "google_spam_policies",
-      "last_checked": "2026-12-06T06:02:07.125028Z",
+      "last_checked": "2026-12-07T06:02:11.433197Z",
       "changed": false
     },
     {
       "page_id": "google_helpful_content",
-      "last_checked": "2026-12-06T06:02:08.444155Z",
+      "last_checked": "2026-12-07T06:02:13.084983Z",
       "changed": false
     },
     {
       "page_id": "google_quality_rater_overview",
-      "last_checked": "2026-12-06T06:02:11.686465Z",
+      "last_checked": "2026-12-07T06:02:15.603699Z",
       "changed": false
     },
     {
       "page_id": "google_ai_features_guidance",
-      "last_checked": "2026-12-06T06:02:13.356948Z",
+      "last_checked": "2026-12-07T06:02:17.283872Z",
       "changed": false
     },
     {
       "page_id": "googlebot_docs",
-      "last_checked": "2026-12-06T06:02:14.434974Z",
+      "last_checked": "2026-12-07T06:02:17.777947Z",
       "changed": false
     },
     {
       "page_id": "google_crawlers_overview",
-      "last_checked": "2026-12-06T06:02:15.086754Z",
+      "last_checked": "2026-12-07T06:02:18.697810Z",
       "changed": false
     },
     {
       "page_id": "google_structured_data_gallery",
-      "last_checked": "2026-12-06T06:02:16.059884Z",
+      "last_checked": "2026-12-07T06:02:19.756266Z",
       "changed": false
     },
     {
       "page_id": "openai_usage_policies",
-      "last_checked": "2026-12-06T06:02:17.423109Z",
+      "last_checked": "2026-12-07T06:02:21.594501Z",
       "changed": false
     },
     {
       "page_id": "anthropic_usage_policies",
-      "last_checked": "2026-12-06T06:02:17.679503Z",
+      "last_checked": "2026-12-07T06:02:21.838406Z",
       "changed": false
     },
     {
       "page_id": "google_robots_txt",
-      "last_checked": "2026-12-06T06:02:23.894583Z",
+      "last_checked": "2026-12-07T06:02:28.051381Z",
       "changed": false
     },
     {
       "page_id": "google_robots_meta",
-      "last_checked": "2026-12-06T06:02:26.576965Z",
+      "last_checked": "2026-12-07T06:02:30.849111Z",
       "changed": false
     },
     {
       "page_id": "google_sitemaps_overview",
-      "last_checked": "2026-12-06T06:02:26.881049Z",
+      "last_checked": "2026-12-07T06:02:31.128819Z",
       "changed": false
     },
     {
       "page_id": "google_featured_snippets",
-      "last_checked": "2026-12-06T06:02:27.998889Z",
+      "last_checked": "2026-12-07T06:02:33.185197Z",
       "changed": false
     },
     {
       "page_id": "google_title_link",
-      "last_checked": "2026-12-06T06:02:29.444694Z",
+      "last_checked": "2026-12-07T06:02:34.069443Z",
       "changed": false
     },
     {
       "page_id": "google_snippet",
-      "last_checked": "2026-12-06T06:02:30.852587Z",
+      "last_checked": "2026-12-07T06:02:35.595448Z",
       "changed": false
     },
     {
       "page_id": "google_quality_rater_guidelines_en",
-      "last_checked": "2026-12-06T06:02:32.006379Z",
+      "last_checked": "2026-12-07T06:02:36.858143Z",
       "changed": false
     },
     {
       "page_id": "schema_org_releases",
-      "last_checked": "2026-12-06T06:02:45.217027Z",
+      "last_checked": "2026-12-07T06:02:49.913637Z",
       "changed": false
     },
     {
       "page_id": "google_search_essentials",
-      "last_checked": "2026-12-06T06:02:45.434653Z",
+      "last_checked": "2026-12-07T06:02:50.076257Z",
       "changed": false
     },
     {
       "page_id": "google_ranking_systems_guide",
-      "last_checked": "2026-12-06T06:02:45.732730Z",
+      "last_checked": "2026-12-07T06:02:50.430662Z",
       "changed": false
     },
     {
       "page_id": "google_gen_ai_content",
-      "last_checked": "2026-12-06T06:02:47.756341Z",
+      "last_checked": "2026-12-07T06:02:52.265346Z",
       "changed": false
     },
     {
       "page_id": "google_common_crawlers",
-      "last_checked": "2026-12-06T06:02:48.784897Z",
+      "last_checked": "2026-12-07T06:02:53.221917Z",
       "changed": false
     },
     {
       "page_id": "google_user_triggered_fetchers",
-      "last_checked": "2026-12-06T06:02:49.779794Z",
+      "last_checked": "2026-12-07T06:02:55.189291Z",
       "changed": false
     },
     {
       "page_id": "google_structured_data_policies",
-      "last_checked": "2026-12-06T06:02:51.546833Z",
+      "last_checked": "2026-12-07T06:02:56.939607Z",
       "changed": false
     },
     {
       "page_id": "google_page_experience",
-      "last_checked": "2026-12-06T06:02:52.259757Z",
+      "last_checked": "2026-12-07T06:02:58.768702Z",
       "changed": false
     },
     {
       "page_id": "google_core_web_vitals",
-      "last_checked": "2026-12-06T06:02:53.686201Z",
+      "last_checked": "2026-12-07T06:02:59.841612Z",
       "changed": false
     },
     {
       "page_id": "google_discover",
-      "last_checked": "2026-12-06T06:02:55.110949Z",
+      "last_checked": "2026-12-07T06:03:01.046932Z",
       "changed": false
     },
     {
       "page_id": "google_canonicalization",
-      "last_checked": "2026-12-06T06:02:56.529656Z",
+      "last_checked": "2026-12-07T06:03:02.146331Z",
       "changed": false
     },
     {
       "page_id": "google_technical_requirements",
-      "last_checked": "2026-12-06T06:02:57.939284Z",
+      "last_checked": "2026-12-07T06:03:03.535406Z",
       "changed": false
     },
     {
       "page_id": "google_site_names",
-      "last_checked": "2026-12-06T06:02:59.275282Z",
+      "last_checked": "2026-12-07T06:03:04.568491Z",
       "changed": false
     },
     {
       "page_id": "google_crawl_budget",
-      "last_checked": "2026-12-06T06:03:00.575033Z",
+      "last_checked": "2026-12-07T06:03:05.883351Z",
       "changed": false
     },
     {
       "page_id": "google_crawling_changelog",
-      "last_checked": "2026-12-06T06:03:02.422474Z",
+      "last_checked": "2026-12-07T06:03:07.237061Z",
       "changed": false
     },
     {
       "page_id": "google_ai_optimization_guide",
-      "last_checked": "2026-12-06T06:03:03.300419Z",
+      "last_checked": "2026-12-07T06:03:08.571394Z",
       "changed": false
     },
     {
       "page_id": "google_core_updates",
-      "last_checked": "2026-12-06T06:03:05.403312Z",
+      "last_checked": "2026-12-07T06:03:10.351072Z",
       "changed": false
     },
     {
       "page_id": "google_spam_updates",
-      "last_checked": "2026-12-06T06:03:07.362769Z",
+      "last_checked": "2026-12-07T06:03:11.694772Z",
       "changed": false
     },
     {
       "page_id": "google_reviews_system",
-      "last_checked": "2026-12-06T06:03:09.181938Z",
+      "last_checked": "2026-12-07T06:03:13.445936Z",
       "changed": false
     },
     {
       "page_id": "google_preferred_sources",
-      "last_checked": "2026-12-06T06:03:10.528823Z",
+      "last_checked": "2026-12-07T06:03:15.289659Z",
       "changed": false
     },
     {
       "page_id": "google_publication_dates",
-      "last_checked": "2026-12-06T06:03:11.731530Z",
+      "last_checked": "2026-12-07T06:03:17.232469Z",
       "changed": false
     },
     {
       "page_id": "google_special_case_crawlers",
-      "last_checked": "2026-12-06T06:03:13.617965Z",
+      "last_checked": "2026-12-07T06:03:18.209173Z",
       "changed": false
     },
     {
       "page_id": "google_verify_requests",
-      "last_checked": "2026-12-06T06:03:14.652704Z",
+      "last_checked": "2026-12-07T06:03:19.954417Z",
       "changed": false
     },
     {
       "page_id": "google_web_bot_auth",
-      "last_checked": "2026-12-06T06:03:16.481260Z",
+      "last_checked": "2026-12-07T06:03:21.400404Z",
       "changed": false
     },
     {
       "page_id": "google_http_status_codes",
-      "last_checked": "2026-12-06T06:03:17.747092Z",
+      "last_checked": "2026-12-07T06:03:22.360033Z",
       "changed": false
     },
     {
       "page_id": "google_dns_network_errors",
-      "last_checked": "2026-12-06T06:03:19.651523Z",
+      "last_checked": "2026-12-07T06:03:23.464385Z",
       "changed": false
     },
     {
       "page_id": "google_robots_meta_tag",
-      "last_checked": "2026-12-06T06:03:20.740563Z",
+      "last_checked": "2026-12-07T06:03:25.103139Z",
       "changed": false
     },
     {
       "page_id": "google_canonicalization_how",
-      "last_checked": "2026-12-06T06:03:22.294262Z",
+      "last_checked": "2026-12-07T06:03:26.424738Z",
       "changed": false
     },
     {
       "page_id": "google_links_crawlable",
-      "last_checked": "2026-12-06T06:03:24.349693Z",
+      "last_checked": "2026-12-07T06:03:28.313204Z",
       "changed": false
     },
     {
       "page_id": "google_qualify_outbound_links",
-      "last_checked": "2026-12-06T06:03:25.310397Z",
+      "last_checked": "2026-12-07T06:03:29.472742Z",
       "changed": false
     },
     {
       "page_id": "google_mobile_first_indexing",
-      "last_checked": "2026-12-06T06:03:27.221558Z",
+      "last_checked": "2026-12-07T06:03:30.693993Z",
       "changed": false
     },
     {
       "page_id": "google_javascript_seo",
-      "last_checked": "2026-12-06T06:03:29.142963Z",
+      "last_checked": "2026-12-07T06:03:31.998965Z",
       "changed": false
     },
     {
       "page_id": "google_how_search_works",
-      "last_checked": "2026-12-06T06:03:30.410531Z",
+      "last_checked": "2026-12-07T06:03:32.746352Z",
       "changed": false
     },
     {
       "page_id": "google_seo_starter_guide",
-      "last_checked": "2026-12-06T06:03:31.247203Z",
+      "last_checked": "2026-12-07T06:03:34.006221Z",
       "changed": false
     },
     {
       "page_id": "google_sd_article",
-      "last_checked": "2026-12-06T06:03:32.624507Z",
+      "last_checked": "2026-12-07T06:03:35.394231Z",
       "changed": false
     },
     {
       "page_id": "google_sd_product",
-      "last_checked": "2026-12-06T06:03:33.800227Z",
+      "last_checked": "2026-12-07T06:03:37.173401Z",
       "changed": false
     },
     {
       "page_id": "google_sd_merchant_listing",
-      "last_checked": "2026-12-06T06:03:35.141029Z",
+      "last_checked": "2026-12-07T06:03:38.939586Z",
       "changed": false
     },
     {
       "page_id": "google_sd_review_snippet",
-      "last_checked": "2026-12-06T06:03:37.300983Z",
+      "last_checked": "2026-12-07T06:03:40.375509Z",
       "changed": false
     },
     {
       "page_id": "google_sd_organization",
-      "last_checked": "2026-12-06T06:03:38.873965Z",
+      "last_checked": "2026-12-07T06:03:41.321585Z",
       "changed": false
     },
     {
       "page_id": "google_sd_local_business",
-      "last_checked": "2026-12-06T06:03:40.559557Z",
+      "last_checked": "2026-12-07T06:03:43.276238Z",
       "changed": false
     },
     {
       "page_id": "google_sd_breadcrumb",
-      "last_checked": "2026-12-06T06:03:41.691985Z",
+      "last_checked": "2026-12-07T06:03:44.583746Z",
       "changed": false
     },
     {
       "page_id": "google_sd_discussion_forum",
-      "last_checked": "2026-12-06T06:03:43.702397Z",
+      "last_checked": "2026-12-07T06:03:46.457058Z",
       "changed": false
     },
     {
       "page_id": "google_sitelinks",
-      "last_checked": "2026-12-06T06:03:45.523896Z",
+      "last_checked": "2026-12-07T06:03:47.917563Z",
       "changed": false
     },
     {
       "page_id": "google_favicon",
-      "last_checked": "2026-12-06T06:03:47.265757Z",
+      "last_checked": "2026-12-07T06:03:48.866029Z",
       "changed": false
     },
     {
       "page_id": "google_intrusive_interstitials",
-      "last_checked": "2026-12-06T06:03:48.533310Z",
+      "last_checked": "2026-12-07T06:03:50.850599Z",
       "changed": false
     },
     {
       "page_id": "google_images",
-      "last_checked": "2026-12-06T06:03:51.024754Z",
+      "last_checked": "2026-12-07T06:03:52.333650Z",
       "changed": false
     },
     {
       "page_id": "google_video",
-      "last_checked": "2026-12-06T06:03:52.662728Z",
+      "last_checked": "2026-12-07T06:03:53.434243Z",
       "changed": false
     },
     {
       "page_id": "google_search_profiles",
-      "last_checked": "2026-12-06T06:03:54.779177Z",
+      "last_checked": "2026-12-07T06:03:55.046834Z",
       "changed": false
     },
     {
       "page_id": "google_business_details",
-      "last_checked": "2026-12-06T06:03:55.888738Z",
+      "last_checked": "2026-12-07T06:03:56.748311Z",
       "changed": false
     },
     {
       "page_id": "google_site_move_url_changes",
-      "last_checked": "2026-12-06T06:03:56.927061Z",
+      "last_checked": "2026-12-07T06:03:58.273887Z",
       "changed": false
     },
     {
       "page_id": "google_site_move_no_url_changes",
-      "last_checked": "2026-12-06T06:03:58.692852Z",
+      "last_checked": "2026-12-07T06:03:59.801669Z",
       "changed": false
     },
     {
       "page_id": "google_redirects",
-      "last_checked": "2026-12-06T06:04:00.003176Z",
+      "last_checked": "2026-12-07T06:04:00.985125Z",
       "changed": false
     },
     {
       "page_id": "google_faceted_navigation",
-      "last_checked": "2026-12-06T06:04:01.560306Z",
+      "last_checked": "2026-12-07T06:04:02.959109Z",
       "changed": false
     },
     {
       "page_id": "google_crawling_myths",
-      "last_checked": "2026-12-06T06:04:03.352104Z",
+      "last_checked": "2026-12-07T06:04:04.343076Z",
       "changed": false
     },
     {
       "page_id": "google_traffic_drops",
-      "last_checked": "2026-12-06T06:04:04.674228Z",
+      "last_checked": "2026-12-07T06:04:05.671811Z",
       "changed": false
     },
     {
       "page_id": "google_identify_search_traffic",
-      "last_checked": "2026-12-06T06:04:06.240399Z",
+      "last_checked": "2026-12-07T06:04:06.706148Z",
       "changed": false
     },
     {
       "page_id": "google_ecommerce",
-      "last_checked": "2026-12-06T06:04:07.692374Z",
+      "last_checked": "2026-12-07T06:04:08.247270Z",
       "changed": false
     },
     {
       "page_id": "google_localized_versions",
-      "last_checked": "2026-12-06T06:04:08.206425Z",
+      "last_checked": "2026-12-07T06:04:09.879122Z",
       "changed": false
     },
     {
       "page_id": "google_multi_regional",
-      "last_checked": "2026-12-06T06:04:09.725192Z",
+      "last_checked": "2026-12-07T06:04:11.742808Z",
       "changed": false
     },
     {
       "page_id": "google_agent",
-      "last_checked": "2026-12-06T06:04:11.792345Z",
+      "last_checked": "2026-12-07T06:04:12.998790Z",
       "changed": false
     },
     {
       "page_id": "google_help_ai_overviews",
-      "last_checked": "2026-12-06T06:04:12.468840Z",
+      "last_checked": "2026-12-07T06:04:14.262027Z",
       "changed": false
     },
     {
       "page_id": "google_help_ai_mode",
-      "last_checked": "2026-12-06T06:04:12.820446Z",
+      "last_checked": "2026-12-07T06:04:14.560280Z",
       "changed": false
     },
     {
       "page_id": "google_apis_user_agent",
-      "last_checked": "2026-12-06T06:04:14.375726Z",
+      "last_checked": "2026-12-07T06:04:15.895454Z",
       "changed": false
     },
     {
       "page_id": "google_read_aloud_user_agent",
-      "last_checked": "2026-12-06T06:04:14.631221Z",
+      "last_checked": "2026-12-07T06:04:16.138456Z",
       "changed": false
     },
     {
       "page_id": "openai_crawlers",
-      "last_checked": "2026-12-06T06:04:16.292081Z",
+      "last_checked": "2026-12-07T06:04:17.274577Z",
       "changed": false
     },
     {
       "page_id": "anthropic_crawlers",
-      "last_checked": "2026-12-06T06:04:16.412021Z",
+      "last_checked": "2026-12-07T06:04:17.404798Z",
       "changed": false
     },
     {
       "page_id": "perplexity_crawlers",
-      "last_checked": "2026-12-06T06:04:16.967883Z",
+      "last_checked": "2026-12-07T06:04:17.741066Z",
       "changed": false
     },
     {
       "page_id": "mistral_crawlers",
-      "last_checked": "2026-12-06T06:04:17.442592Z",
+      "last_checked": "2026-12-07T06:04:18.136387Z",
       "changed": false
     },
     {
       "page_id": "apple_applebot",
-      "last_checked": "2026-12-06T06:04:17.850508Z",
+      "last_checked": "2026-12-07T06:04:18.438028Z",
       "changed": false
     },
     {
       "page_id": "amazon_amazonbot",
-      "last_checked": "2026-12-06T06:04:18.020413Z",
+      "last_checked": "2026-12-07T06:04:18.516426Z",
+      "changed": false
+    },
+    {
+      "page_id": "duckduckgo_duckassistbot",
+      "last_checked": "2026-12-07T06:04:19.536138Z",
       "changed": false
     },
     {
       "page_id": "commoncrawl_ccbot",
-      "last_checked": "2026-12-06T06:05:07.445544Z",
+      "last_checked": "2026-12-07T06:04:19.993626Z",
       "changed": false
     },
     {
       "page_id": "cloudflare_ai_crawl_control",
-      "last_checked": "2026-12-06T06:05:07.511193Z",
+      "last_checked": "2026-12-07T06:04:20.077371Z",
       "changed": false
     },
     {
       "page_id": "cloudflare_verified_bots",
-      "last_checked": "2026-12-06T06:05:07.574217Z",
+      "last_checked": "2026-12-07T06:04:20.173506Z",
       "changed": false
     },
     {
       "page_id": "llms_txt_spec",
-      "last_checked": "2026-12-06T06:05:09.179870Z",
+      "last_checked": "2026-12-07T06:04:22.020651Z",
       "changed": false
     },
     {
       "page_id": "bing_webmaster_guidelines",
-      "last_checked": "2026-12-06T06:05:09.369351Z",
+      "last_checked": "2026-12-07T06:04:22.197062Z",
       "changed": false
     }
   ],
