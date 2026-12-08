@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US20260277895A1",
+    "title": "Utilizing large language model (llm) in responding to multifaceted queries",
+    "abstract": "Implementations leverage a generative model (e.g., a large language model (LLM)) to generate a plurality of candidate subqueries for multifaceted natural language (NL) based input, where each of the candidate subqueries is potentially directed to a facet or problem of the multifaceted NL based input. Those implementations further select, from the plurality of candidate subqueries and using one or more evaluation metrics, a subset of the candidate queries. Those implementations further, in response to selecting the subset of the candidate queries, obtain, for each of the candidate subqueries of the selected subset, at least one corresponding search result. Those implementations further generate a response to the NL based input based on the corresponding search results for the candidate subqueries of the subset, and cause the response to be rendered responsive to the NL based input.",
+    "claims": [
+      "1 . A method implemented by one or more processors, the method comprising: receiving natural language (NL) based input associated with a client device; in response to receiving the NL based input: generating a plurality of candidate subqueries for the NL based input based on processing, using a generative model, a subquery generation prompt that is based on the NL based input; selecting, from the plurality of candidate subqueries and using one or more evaluation metrics, a subset of the candidate subqueries generated using the generative model, wherein the one or more evaluation metrics that are utilized in selecting the subset of the candidate subqueries evaluate diversity among the candidate subqueries and/or evaluate relevance of each of the candidate subqueries to the NL based input; obtaining, for each of the candidate subqueries of the subset, at least one corresponding search result; and processing the corresponding search results for the candidate subqueries of the subset, using the generative model or an additional generative model, to generate a response to the NL based input ; and causing the response to be rendered at the client device responsive to the NL based input.",
+      "2 . The method of claim 1 , wherein one or more of the evaluation metrics that are utilized in selecting the subset of the candidate subqueries evaluate diversity among the candidate subqueries.",
+      "3 . The method of claim 2 , wherein an evaluation metric, of one or more of the evaluation metrics that evaluate diversity among the candidate subqueries, evaluates diversity of a first subquery of the candidate subqueries to a second subquery, of the candidate subqueries, that is already selected for inclusion in the subset.",
+      "4 . The method of claim 3 , further comprising: generating, using an encoding neural network model, a first encoding of the first subquery; and generating, using the encoding neural network model, a second encoding of the second subquery; wherein generating the evaluation metric is based at least in part on a distance measure between the second encoding and the first encoding; and wherein the encoding neural network model is more computationally efficient than is the generative model.",
+      "5 . The method of claim 1 , wherein one or more of the evaluation metrics that are utilized in selecting the subset of the candidate subqueries evaluate relevance of each of the candidate subqueries to the NL based input.",
+      "6 . The method of claim 1 , wherein the response to the NL based input includes a shortened summary of the search results.",
+      "7 . The method of claim 1 , further comprising: in response to receiving the NL based input: determining, based on one or more criteria, whether to generate and execute multiple subqueries based on the NL based input; wherein generating the plurality of candidate subqueries, selecting the subset of the candidate subqueries, obtaining the corresponding search results, generating the response to the NL based input, and/or causing the response to be rendered at the client device responsive to the NL based input are only performed in response to determining to generate and execute the multiple subqueries based on the NL based input.",
+      "8 . The method of claim 7 , wherein the one or more criteria include a length criterion that is based on a quantity of tokens of the NL based input.",
+      "9 . The method of claim 7 , wherein the one or more criteria include one or more search result quality criteria.",
+      "10 . The method of claim 7 , wherein the one or more criteria include a current server load criterion.",
+      "11 . A system comprising: one or more hardware processors; and memory storing instructions that, when executed by the one or more hardware processors, cause the one or more hardware processors to: receive natural language (NL) based input associated with a client device; determine, based on one or more criteria, whether to generate multiple subqueries for the NL based input; in response to determining to generate the multiple subqueries for the NL based input: generate a plurality of candidate subqueries for the NL based input based on processing a subquery generation prompt using a generative model; select, from the plurality of candidate subqueries and using one or more evaluation metrics, a subset of the candidate subqueries generated using the generative model, obtain, for each of the candidate subqueries of the subset, at least one corresponding search result; and process, using a generative model, the corresponding search results for the candidate subqueries of the subset to generate a response to the NL based input; and cause the response to be rendered at the client device responsive to the NL based input.",
+      "12 . The system of claim 11 , wherein the response includes a shortened summary, of the search results, that is generated based on processing the corresponding search results using the generative model.",
+      "13 . The system of claim 12 , wherein the response visually indicates the candidate subqueries of the subset.",
+      "14 . The system of claim 11 , wherein the response visually indicates a corresponding correlation between at least one of the corresponding search results and a corresponding one of the candidate subqueries of the subset.",
+      "15 . The system of claim 11 , wherein the one or more criteria include a length criterion that is based on a quantity of tokens of the NL based input.",
+      "16 . The system of claim 11 , wherein the one or more criteria include one or more search result quality criteria.",
+      "17 . The system of claim 11 , wherein the one or more criteria include a current server load criterion.",
+      "18 . The system of claim 11 , wherein in processing, using the generative model, the corresponding search results for the candidate subqueries of the subset to generate the response to the NL based input one or more of the processors are to process, along with the corresponding search results, a prompt requesting summarization."
+    ],
+    "independent_claims": [
+      "1 . A method implemented by one or more processors, the method comprising: receiving natural language (NL) based input associated with a client device; in response to receiving the NL based input: generating a plurality of candidate subqueries for the NL based input based on processing, using a generative model, a subquery generation prompt that is based on the NL based input; selecting, from the plurality of candidate subqueries and using one or more evaluation metrics, a subset of the candidate subqueries generated using the generative model, wherein the one or more evaluation metrics that are utilized in selecting the subset of the candidate subqueries evaluate diversity among the candidate subqueries and/or evaluate relevance of each of the candidate subqueries to the NL based input; obtaining, for each of the candidate subqueries of the subset, at least one corresponding search result; and processing the corresponding search results for the candidate subqueries of the subset, using the generative model or an additional generative model, to generate a response to the NL based input ; and causing the response to be rendered at the client device responsive to the NL based input.",
+      "11 . A system comprising: one or more hardware processors; and memory storing instructions that, when executed by the one or more hardware processors, cause the one or more hardware processors to: receive natural language (NL) based input associated with a client device; determine, based on one or more criteria, whether to generate multiple subqueries for the NL based input; in response to determining to generate the multiple subqueries for the NL based input: generate a plurality of candidate subqueries for the NL based input based on processing a subquery generation prompt using a generative model; select, from the plurality of candidate subqueries and using one or more evaluation metrics, a subset of the candidate subqueries generated using the generative model, obtain, for each of the candidate subqueries of the subset, at least one corresponding search result; and process, using a generative model, the corresponding search results for the candidate subqueries of the subset to generate a response to the NL based input; and cause the response to be rendered at the client device responsive to the NL based input."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Asaf Revach",
+      "Hongrae Lee",
+      "Zhengzhong Liang"
+    ],
+    "priority_date": "2023-10-10",
+    "filing_date": "2026-05-21",
+    "publication_date": "2026-09-17",
+    "status": "Pending",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/30",
+      "G06F16/33",
+      "G06F16/332",
+      "G06F16/3329",
+      "G06F16/20",
+      "G06F16/24",
+      "G06F16/245",
+      "G06F16/2453",
+      "G06F16/24534",
+      "G06F16/24535",
+      "G06F16/24542",
+      "G06F16/3331",
+      "G06F16/334",
+      "G06F16/3344",
+      "G06F40/00",
+      "G06F40/40",
+      "G06N3/00",
+      "G06N3/02",
+      "G06N3/04"
+    ],
+    "family": [
+      {
+        "number": "US12639300B2",
+        "relation": "Continuation",
+        "direction": "parent",
+        "title": "Utilizing large language model (LLM) in responding to multifaceted queries"
+      }
+    ],
+    "cited_by_count": 0
+  },
+  "analysis": {
+    "title_it": "Generazione di sotto-query con LLM per input multisfaccettati",
+    "summary": "Il brevetto affronta il problema di query complesse che toccano più argomenti (multifaceted) o contengono parti non essenziali (noisy). Propone di usare un LLM per generare più sotto-query candidate, selezionarne un sottoinsieme con metriche di rilevanza e diversità, ottenere risultati di ricerca solo per quelle selezionate e generare una risposta aggregata.",
+    "theme": "selezione_fonti_ai",
+    "seo_relevance": 3,
+    "scope": "Google Search, risposte generative a query complesse",
+    "what_it_claims": "La rivendicazione indipendente 1 descrive un metodo che riceve input in linguaggio naturale (NL) associato a un client device e, in risposta, genera un prompt di generazione sotto-query basato sull'input NL. Questo prompt viene processato usando un modello generativo per produrre una pluralità di candidate subqueries. Dal set di candidate viene selezionato un sottoinsieme usando una o più metriche di valutazione che valutano la diversità tra le candidate e/o la rilevanza di ciascuna rispetto all'input NL. Per ciascuna sotto-query del sottoinsieme selezionato si ottiene almeno un risultato di ricerca corrispondente. Questi risultati vengono processati usando il modello generativo (o un modello generativo aggiuntivo) per generare una risposta all'input NL, che viene poi resa sul client device.\n\nLe rivendicazioni dipendenti aggiungono dettagli rilevanti. La rivendicazione 2 specifica che le metriche possono valutare la diversità tra candidate subqueries. La rivendicazione 3 precisa che una metrica di diversità può valutare la diversità di una prima sotto-query rispetto a una seconda già selezionata per il sottoinsieme. La rivendicazione 4 introduce l'uso di un encoding neural network model per generare encoding delle sotto-query e calcolare una misura di distanza tra encoding, specificando che questo modello è computazionalmente più efficiente del modello generativo. La rivendicazione 5 indica che le metriche possono valutare la rilevanza di ciascuna candidate rispetto all'input NL. La rivendicazione 6 specifica che la risposta può includere un shortened summary dei risultati di ricerca.\n\nLe rivendicazioni 7-10 introducono criteri per decidere se generare ed eseguire sotto-query multiple. La rivendicazione 7 stabilisce che il metodo può determinare, in base a uno o più criteri, se generare sotto-query multiple, e che i passaggi successivi vengono eseguiti solo se questa determinazione è positiva. La rivendicazione 8 specifica un criterio di lunghezza basato sulla quantità di token dell'input NL. La rivendicazione 9 menziona criteri di qualità dei risultati di ricerca. La rivendicazione 10 introduce un criterio di carico server corrente.\n\nLa rivendicazione indipendente 11 descrive un sistema con processori e memoria che implementa funzionalità analoghe. Le rivendicazioni 13 e 14 specificano che la risposta può indicare visivamente le candidate subqueries del sottoinsieme e/o la correlazione tra risultati e sotto-query corrispondenti. La rivendicazione 18 precisa che nel processare i risultati per generare la risposta si può includere un prompt che richiede summarization.",
+    "seo_reading": "La descrizione contempla l'uso di few shot examples nel prompt di generazione sotto-query, dove ciascun esempio include un input NL precedente abbinato a sotto-query precedentemente determinate (paragrafi relativi al subquery prompt engine 124 e examples database 158). La descrizione contempla la generazione di più prompt diversi per lo stesso input NL, ciascuno con few shot examples differenti, per ottenere un gruppo diversificato di candidate subqueries (FIG. 2, prompts 202A, 202B, 202C). Questo approccio mira a garantire che le sotto-query generate includano almeno una sotto-query per ciascuna facet dell'input multisfaccettato.\n\nLa descrizione contempla l'uso di un encoding neural network model (citato come Word2Vec o altri sentence encoder) per generare encoding dell'input NL e delle candidate subqueries (blocco 366A1, 366A3 in FIG. 4). Questi encoding vengono utilizzati per calcolare relatedness metrics (basate su distanza tra encoding della sotto-query e encoding dell'input NL, blocco 366A4) e diversity metrics (basate su distanza tra encoding di sotto-query diverse, blocco 366B1). La descrizione specifica che l'encoding neural network model è computazionalmente più efficiente dell'LLM, ad esempio includendo il 10% in meno di parametri o altre percentuali inferiori.\n\nLa descrizione contempla criteri per decidere se attivare il processo di generazione sotto-query multiple, inclusi: lunghezza dell'input (quantità di token superiore a una soglia, rivendicazione 8 e claim 15), frequenza di sottomissione dell'input o sue porzioni (paragrafo BACKGROUND e SUMMARY), qualità dei risultati di ricerca per l'input nella sua interezza (rivendicazione 9 e claim 16), e carico server corrente (rivendicazione 10 e claim 17). La descrizione fornisce l'esempio di una query complessa su router wireless, termostato smart e aspirapolvere, che un search system tradizionale farebbe fatica a gestire efficacemente.\n\nPer la SEO, questo brevetto potrebbe indicare che Google stia esplorando modalità per decomporre query complesse in sotto-query più semplici prima di recuperare risultati. Se implementato, potrebbe significare che contenuti ottimizzati per rispondere a singole facet specifiche di query complesse potrebbero essere favoriti rispetto a contenuti che tentano di coprire superficialmente più argomenti. La selezione basata su metriche di diversità e rilevanza suggerirebbe che Google potrebbe privilegiare risultati che coprono aspetti distinti e chiaramente correlati alla query. Tuttavia, la descrizione non afferma che questo sistema sia in produzione in Search e non specifica quali segnali di ranking vengano applicati ai risultati recuperati per le sotto-query.",
+    "limits": [
+      "Il brevetto è una domanda (US20260277895A1) non ancora concessa e fa parte di una famiglia con continuation (US12639300B2), quindi non rappresenta una validazione indipendente.",
+      "Non dimostra che Google utilizzi questo sistema in produzione in Search: descrive cosa l'azienda vuole proteggere come possibile implementazione.",
+      "Non specifica come i risultati ottenuti per le sotto-query selezionate vengano eventualmente rankati o integrati con altri segnali di ranking esistenti.",
+      "I criteri per attivare la generazione di sotto-query multiple (lunghezza, qualità risultati, carico server) sono descritti come opzioni implementative, non come regole fisse applicate."
+    ],
+    "implications": [
+      "Strutturare contenuti in modo che rispondano chiaramente a domande specifiche e ben definite, facilitando il recupero per sotto-query mirate anche quando parte di query più complesse.",
+      "Evitare contenuti che tentano di coprire superficialmente troppi argomenti non correlati: la profondità su singole facet potrebbe essere preferibile all'ampiezza dispersiva.",
+      "Mantenere chiarezza tematica e coerenza interna delle pagine, in modo che encoding semantici delle pagine risultino distintamente correlati a specifici intenti di ricerca.",
+      "Considerare che query lunghe e complesse potrebbero essere processate in modo diverso: ottimizzare per rispondere a componenti atomiche di tali query resta una buona pratica indipendentemente dall'implementazione del brevetto."
+    ],
+    "key_terms": [
+      {
+        "term": "multifaceted query",
+        "explanation": "Query che si riferisce a due o più facet (argomenti o problemi) distinti"
+      },
+      {
+        "term": "noisy query",
+        "explanation": "Query che include porzioni estranee alle facet e che non caratterizzano gli argomenti principali"
+      },
+      {
+        "term": "candidate subqueries",
+        "explanation": "Sotto-query generate dall'LLM, ciascuna potenzialmente diretta a una facet dell'input multisfaccettato"
+      },
+      {
+        "term": "subquery generation prompt",
+        "explanation": "Prompt che include l'input NL e contenuto aggiuntivo (es. few shot examples) per promuovere la generazione di sotto-query"
+      },
+      {
+        "term": "relatedness metric",
+        "explanation": "Metrica che indica il grado di correlazione di una candidate subquery rispetto all'input NL originale"
+      },
+      {
+        "term": "diversity metric",
+        "explanation": "Metrica che indica il grado di diversità tra una candidate subquery e altre sotto-query già selezionate per il sottoinsieme"
+      },
+      {
+        "term": "encoding neural network model",
+        "explanation": "Modello di rete neurale (es. Word2Vec, sentence encoder) usato per generare encoding di input e sotto-query, computazionalmente più efficiente dell'LLM"
+      },
+      {
+        "term": "few shot examples",
+        "explanation": "Esempi inclusi nel prompt che mostrano input NL precedenti abbinati a sotto-query ground truth corrispondenti"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-08T22:01:55.814869Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.08185332
+}

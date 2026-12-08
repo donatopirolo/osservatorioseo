@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US12737419B2: Sessioni di risposta live con query multimodali — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un sistema per condurre sessioni di risposta live in cui un modello di orchestrazione analizza query multimodali (testo, audio, video), determina se servono informazioni aggiuntive, pone domande di chiarimento all&#39;utente in tempo reale e genera risposte multimodali sincronizzate" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us12737419b2/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US12737419B2: Sessioni di risposta live con query multimodali — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un sistema per condurre sessioni di risposta live in cui un modello di orchestrazione analizza query multimodali (testo, audio, video), determina se servono informazioni aggiuntive, pone domande di chiarimento all&#39;utente in tempo reale e genera risposte multimodali sincronizzate" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us12737419b2/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US12737419B2",
+      "item": "https://www.osservatorioseo.com/brevetti/us12737419b2/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US12737419B2: Sessioni di risposta live con query multimodali",
+  "description": "Il brevetto descrive un sistema per condurre sessioni di risposta live in cui un modello di orchestrazione analizza query multimodali (testo, audio, video), determina se servono informazioni aggiuntive, pone domande di chiarimento all\u0027utente in tempo reale e genera risposte multimodali sincronizzate (audio e video con contenuti diversi ma correlati). Il sistema monitora continuamente l\u0027input dell\u0027utente per consentire interruzioni conversazionali.",
+  "articleBody": "Il brevetto descrive un sistema per condurre sessioni di risposta live in cui un modello di orchestrazione analizza query multimodali (testo, audio, video), determina se servono informazioni aggiuntive, pone domande di chiarimento all\u0027utente in tempo reale e genera risposte multimodali sincronizzate (audio e video con contenuti diversi ma correlati). Il sistema monitora continuamente l\u0027input dell\u0027utente per consentire interruzioni conversazionali.\n\nLa rivendicazione indipendente 1 copre un metodo per fornire una sessione di risposta live che inizia con l\u0027avvio di una sessione tra sistema e dispositivo utente. Durante la sessione, il sistema riceve una query multimodale che include contenuto video. Un modello di orchestrazione determina uno o pi\u00f9 passaggi di recupero informazioni per acquisire informazioni aggiuntive associate alla query, dove questi passaggi includono una domanda di chiarimento che richiede informazioni aggiuntive dall\u0027utente. Il sistema fornisce la domanda di chiarimento al dispositivo utente, riceve la risposta dell\u0027utente in tempo reale, genera un input per il modello basato sulla query multimodale e sulla risposta dell\u0027utente, elabora questo input con un modello di risposta per generare un output, trasmette l\u0027output al dispositivo utente, riceve contenuto audio dal dispositivo e determina che l\u0027audio contiene feedback dell\u0027utente rispetto alla query multimodale.\n\nLa rivendicazione 2 specifica che determinare i passaggi di recupero informazioni comprende determinare uno o pi\u00f9 pezzi di dati mancanti dalla query multimodale necessari per generare un output del modello. La rivendicazione 3 definisce i tipi di dati come user specific data, query specific data e web query data. La rivendicazione 4 stabilisce che quando un pezzo di dati ha tipo web query data, il sistema genera ed esegue una search query per recuperare il dato da un database di ricerca web. La rivendicazione 5 indica che quando un dato ha tipo user specific o query specific, il sistema genera una clarification query e la trasmette al dispositivo utente.\n\nLe rivendicazioni 6-8 riguardano l\u0027analisi del contenuto video: il sistema analizza i dati video per determinare caratteristiche delle immagini associate a ciascun frame (rivendicazione 6), dove le caratteristiche includono clarity e focus del frame (rivendicazione 7) e informazioni su posizione e orientamento della camera al momento della cattura (rivendicazione 8). La rivendicazione 9 specifica che la query multimodale pu\u00f2 includere contenuto testuale o vocale. Le rivendicazioni 10-12 descrivono che il sistema determina una pluralit\u00e0 di passaggi di elaborazione usando il modello di orchestrazione, dove ogni passaggio \u00e8 rappresentato come istruzione computazionale (rivendicazione 11), e il sistema traccia e aggiorna lo stato corrente del processo di risposta dopo ogni passaggio completato (rivendicazione 12).\n\nLe rivendicazioni 13-14 specificano che l\u0027output del modello comprende visual imagery e audio content, formattato per far s\u00ec che il dispositivo utente visualizzi le immagini mentre presenta l\u0027audio, dove il contenuto visivo contiene contenuto diverso da quello presentato nell\u0027audio. Le rivendicazioni 15-17 coprono il monitoraggio continuo: mentre presenta l\u0027output, il sistema riceve dati audio catturati dal sensore audio del dispositivo utente, analizza se l\u0027audio rappresenta input vocale rilevante per la query multimodale (rivendicazione 15), e se determina che \u00e8 rilevante, aggiorna l\u0027input del modello per includere il feedback ulteriore (rivendicazione 16) e pu\u00f2 interrompere la presentazione dell\u0027output in risposta alla ricezione di audio (rivendicazione 17). Le rivendicazioni 18 e 19 sono rivendicazioni di sistema e supporto leggibile che coprono le stesse funzionalit\u00e0.\n\nLa descrizione contempla un\u0027applicazione di query response che pu\u00f2 catturare video o immagini con la camera del dispositivo utente e visualizzare il contenuto catturato sullo schermo mentre l\u0027utente interagisce (blocchi relativi a FIG. 6A-6E). L\u0027orchestration system pu\u00f2 includere un large language model che abilita interazioni conversazionali in tempo reale. La descrizione contempla che un classification model possa generare un confidence score per la query multimodale, rappresentando il grado in cui l\u0027orchestration system pu\u00f2 fornire una risposta utile e accurata. Se il confidence score scende sotto un valore di soglia o uno o pi\u00f9 argomenti non possono essere generati, l\u0027orchestration system determina che servono informazioni aggiuntive.\n\nLa descrizione contempla che un planning model determini i passaggi necessari per ricevere ulteriori informazioni. I tipi di dati mancanti possono essere user-specific data (associati o unici all\u0027utente specifico, come preferenze, esperienze, storia), query-specific data (specifici al contesto della query corrente, come tempo, modo, luogo della query, o informazioni su una cosa particolare referenziata o raffigurata), o web query data (meglio recuperabili da una ricerca web). La descrizione fornisce l\u0027esempio di una query su scarpe fotografate: se le scarpe non sono abbastanza chiare nell\u0027immagine per essere identificate, il planning system pu\u00f2 determinare che la query manca di informazioni identificative.\n\nLa descrizione contempla che un audio processing system determini se l\u0027audio catturato \u00e8 rumore o \u00e8 irrilevante alla domanda di chiarimento, e se rilevante, fornisca il contenuto della risposta audio all\u0027orchestration model. L\u0027utente pu\u00f2 fornire contenuto audio senza rispondere a una domanda specifica di chiarimento, ad esempio interrompendo l\u0027audio in riproduzione per fornire informazioni o chiedere chiarimenti. La descrizione contempla che i dati immagine possano essere valutati per qualit\u00e0 basata su fattori come clarity, darkness, focus. Informazioni su posizione, orientamento e direzione del dispositivo utente possono essere ricevute con i dati immagine e usate per stimare se i dati immagine sono stati catturati intenzionalmente.\n\nLa descrizione contempla che l\u0027output del modello possa essere multimodale con componenti visive e testuali, dove le componenti testuali possono essere convertite in audio parlato. Il contenuto audio e il contenuto video possono essere diversi ma correlati: le immagini possono includere figure o esempi raffigurati, e il contenuto audio pu\u00f2 spiegare quelle figure o esempi. I dati audio e i dati immagine possono avere dati di sincronizzazione associati per garantire che il dispositivo utente possa sincronizzare appropriatamente i due pezzi di contenuto, cos\u00ec che qualsiasi spiegazione inclusa nel contenuto audio sia presentata al momento appropriato rispetto al contenuto visivo.\n\nPer la SEO, questo brevetto potrebbe indicare sviluppi futuri in interfacce di ricerca conversazionali multimodali dove l\u0027interazione non \u00e8 pi\u00f9 basata su query discrete ma su sessioni continue con chiarimenti bidirezionali. Se implementato, potrebbe premiare contenuti che forniscono informazioni strutturate e facilmente recuperabili per rispondere a sotto-domande specifiche generate dinamicamente dal sistema. Potrebbe valorizzare contenuti che coprono argomenti in modo completo con diversi livelli di profondit\u00e0, dato che il sistema sembra progettato per adattare le risposte al livello di conoscenza dell\u0027utente. La distinzione tra user-specific, query-specific e web query data suggerisce che il sistema potrebbe differenziare tra informazioni generali (recuperabili da fonti web) e contesto specifico (da chiedere all\u0027utente), il che potrebbe influenzare come i contenuti vengono selezionati e presentati.",
+  "wordCount": 1064,
+  "datePublished": "2026-12-08T22:02:41.526032+00:00",
+  "dateModified": "2026-12-08T22:02:41.526032+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us12737419b2/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "System and methods for providing a live query response session",
+    "identifier": "US12737419B2",
+    "url": "https://patents.google.com/patent/US12737419B2/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US12737419B2</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; BREVETTO CONCESSO · US12737419B2</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Sessioni di risposta live con query multimodali</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">System and methods for providing a live query response session</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un sistema per condurre sessioni di risposta live in cui un modello di orchestrazione analizza query multimodali (testo, audio, video), determina se servono informazioni aggiuntive, pone domande di chiarimento all&#39;utente in tempo reale e genera risposte multimodali sincronizzate (audio e video con contenuti diversi ma correlati). Il sistema monitora continuamente l&#39;input dell&#39;utente per consentire interruzioni conversazionali.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Assistente conversazionale multimodale, non Search web tradizionale</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">15 Settembre 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2024-12-27</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Active</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Ricerca conversazionale e contesto</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">19</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La rivendicazione indipendente 1 copre un metodo per fornire una sessione di risposta live che inizia con l&#39;avvio di una sessione tra sistema e dispositivo utente. Durante la sessione, il sistema riceve una query multimodale che include contenuto video. Un modello di orchestrazione determina uno o più passaggi di recupero informazioni per acquisire informazioni aggiuntive associate alla query, dove questi passaggi includono una domanda di chiarimento che richiede informazioni aggiuntive dall&#39;utente. Il sistema fornisce la domanda di chiarimento al dispositivo utente, riceve la risposta dell&#39;utente in tempo reale, genera un input per il modello basato sulla query multimodale e sulla risposta dell&#39;utente, elabora questo input con un modello di risposta per generare un output, trasmette l&#39;output al dispositivo utente, riceve contenuto audio dal dispositivo e determina che l&#39;audio contiene feedback dell&#39;utente rispetto alla query multimodale.</p>
+      <p>La rivendicazione 2 specifica che determinare i passaggi di recupero informazioni comprende determinare uno o più pezzi di dati mancanti dalla query multimodale necessari per generare un output del modello. La rivendicazione 3 definisce i tipi di dati come user specific data, query specific data e web query data. La rivendicazione 4 stabilisce che quando un pezzo di dati ha tipo web query data, il sistema genera ed esegue una search query per recuperare il dato da un database di ricerca web. La rivendicazione 5 indica che quando un dato ha tipo user specific o query specific, il sistema genera una clarification query e la trasmette al dispositivo utente.</p>
+      <p>Le rivendicazioni 6-8 riguardano l&#39;analisi del contenuto video: il sistema analizza i dati video per determinare caratteristiche delle immagini associate a ciascun frame (rivendicazione 6), dove le caratteristiche includono clarity e focus del frame (rivendicazione 7) e informazioni su posizione e orientamento della camera al momento della cattura (rivendicazione 8). La rivendicazione 9 specifica che la query multimodale può includere contenuto testuale o vocale. Le rivendicazioni 10-12 descrivono che il sistema determina una pluralità di passaggi di elaborazione usando il modello di orchestrazione, dove ogni passaggio è rappresentato come istruzione computazionale (rivendicazione 11), e il sistema traccia e aggiorna lo stato corrente del processo di risposta dopo ogni passaggio completato (rivendicazione 12).</p>
+      <p>Le rivendicazioni 13-14 specificano che l&#39;output del modello comprende visual imagery e audio content, formattato per far sì che il dispositivo utente visualizzi le immagini mentre presenta l&#39;audio, dove il contenuto visivo contiene contenuto diverso da quello presentato nell&#39;audio. Le rivendicazioni 15-17 coprono il monitoraggio continuo: mentre presenta l&#39;output, il sistema riceve dati audio catturati dal sensore audio del dispositivo utente, analizza se l&#39;audio rappresenta input vocale rilevante per la query multimodale (rivendicazione 15), e se determina che è rilevante, aggiorna l&#39;input del modello per includere il feedback ulteriore (rivendicazione 16) e può interrompere la presentazione dell&#39;output in risposta alla ricezione di audio (rivendicazione 17). Le rivendicazioni 18 e 19 sono rivendicazioni di sistema e supporto leggibile che coprono le stesse funzionalità.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla un&#39;applicazione di query response che può catturare video o immagini con la camera del dispositivo utente e visualizzare il contenuto catturato sullo schermo mentre l&#39;utente interagisce (blocchi relativi a FIG. 6A-6E). L&#39;orchestration system può includere un large language model che abilita interazioni conversazionali in tempo reale. La descrizione contempla che un classification model possa generare un confidence score per la query multimodale, rappresentando il grado in cui l&#39;orchestration system può fornire una risposta utile e accurata. Se il confidence score scende sotto un valore di soglia o uno o più argomenti non possono essere generati, l&#39;orchestration system determina che servono informazioni aggiuntive.</p>
+      <p>La descrizione contempla che un planning model determini i passaggi necessari per ricevere ulteriori informazioni. I tipi di dati mancanti possono essere user-specific data (associati o unici all&#39;utente specifico, come preferenze, esperienze, storia), query-specific data (specifici al contesto della query corrente, come tempo, modo, luogo della query, o informazioni su una cosa particolare referenziata o raffigurata), o web query data (meglio recuperabili da una ricerca web). La descrizione fornisce l&#39;esempio di una query su scarpe fotografate: se le scarpe non sono abbastanza chiare nell&#39;immagine per essere identificate, il planning system può determinare che la query manca di informazioni identificative.</p>
+      <p>La descrizione contempla che un audio processing system determini se l&#39;audio catturato è rumore o è irrilevante alla domanda di chiarimento, e se rilevante, fornisca il contenuto della risposta audio all&#39;orchestration model. L&#39;utente può fornire contenuto audio senza rispondere a una domanda specifica di chiarimento, ad esempio interrompendo l&#39;audio in riproduzione per fornire informazioni o chiedere chiarimenti. La descrizione contempla che i dati immagine possano essere valutati per qualità basata su fattori come clarity, darkness, focus. Informazioni su posizione, orientamento e direzione del dispositivo utente possono essere ricevute con i dati immagine e usate per stimare se i dati immagine sono stati catturati intenzionalmente.</p>
+      <p>La descrizione contempla che l&#39;output del modello possa essere multimodale con componenti visive e testuali, dove le componenti testuali possono essere convertite in audio parlato. Il contenuto audio e il contenuto video possono essere diversi ma correlati: le immagini possono includere figure o esempi raffigurati, e il contenuto audio può spiegare quelle figure o esempi. I dati audio e i dati immagine possono avere dati di sincronizzazione associati per garantire che il dispositivo utente possa sincronizzare appropriatamente i due pezzi di contenuto, così che qualsiasi spiegazione inclusa nel contenuto audio sia presentata al momento appropriato rispetto al contenuto visivo.</p>
+      <p>Per la SEO, questo brevetto potrebbe indicare sviluppi futuri in interfacce di ricerca conversazionali multimodali dove l&#39;interazione non è più basata su query discrete ma su sessioni continue con chiarimenti bidirezionali. Se implementato, potrebbe premiare contenuti che forniscono informazioni strutturate e facilmente recuperabili per rispondere a sotto-domande specifiche generate dinamicamente dal sistema. Potrebbe valorizzare contenuti che coprono argomenti in modo completo con diversi livelli di profondità, dato che il sistema sembra progettato per adattare le risposte al livello di conoscenza dell&#39;utente. La distinzione tra user-specific, query-specific e web query data suggerisce che il sistema potrebbe differenziare tra informazioni generali (recuperabili da fonti web) e contesto specifico (da chiedere all&#39;utente), il che potrebbe influenzare come i contenuti vengono selezionati e presentati.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto non dimostra che questo sistema sia implementato in Google Search tradizionale. L&#39;ambito descritto riguarda sessioni di risposta live con un assistente conversazionale, non la ricerca web organica.</li>
+      <li>Il brevetto non specifica quali segnali o metriche determinino se un contenuto web è adatto per rispondere a una clarification query o a una web query generata dal sistema.</li>
+      <li>Non viene dimostrato come i contenuti web vengano selezionati, classificati o citati quando il sistema esegue ricerche supplementari nel data store, né quali fattori di ranking si applichino in questo contesto.</li>
+      <li>Il brevetto non fornisce evidenza che le tecniche descritte influenzino il posizionamento nei risultati di ricerca tradizionali o che i segnali di interazione in queste sessioni live vengano usati per il ranking.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Strutturare i contenuti in modo che rispondano a domande specifiche e discrete facilita il recupero di informazioni in sistemi che potrebbero decomporre query complesse in sotto-domande, indipendentemente dall&#39;implementazione di questo brevetto.</li>
+      <li class="pl-2">Fornire contenuti a diversi livelli di profondità e complessità può essere utile se i sistemi futuri adatteranno le risposte al livello di conoscenza dell&#39;utente, pratica comunque valida per l&#39;usabilità generale.</li>
+      <li class="pl-2">Garantire che le informazioni fattuali siano verificabili e provenienti da fonti chiare resta importante se i sistemi conversazionali dovessero citare o attribuire informazioni, principio valido anche per la credibilità attuale dei contenuti.</li>
+      <li class="pl-2">Considerare che le interfacce conversazionali multimodali potrebbero richiedere formati di contenuto diversi (testo, immagini, video sincronizzati) può informare strategie di content design a lungo termine, anche se questo specifico sistema non fosse mai lanciato.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">live query response session</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Sessione interattiva in tempo reale in cui l&#39;utente può sottoporre query multimodali e ricevere risposte, con possibilità di interruzioni e chiarimenti bidirezionali continui</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">orchestration model</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Modello machine-learned che analizza la query multimodale, determina quali informazioni mancano, decide se chiedere chiarimenti all&#39;utente o eseguire ricerche web, e coordina i passaggi per generare una risposta</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">clarifying question</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Domanda generata dal sistema e posta all&#39;utente in tempo reale per ottenere informazioni aggiuntive necessarie a generare una risposta adeguata alla query multimodale</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">user specific data</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Tipo di dato mancante associato o unico all&#39;utente specifico, come preferenze, esperienze, storia o livello di conoscenza, meglio ottenibile chiedendo direttamente all&#39;utente</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">query specific data</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Tipo di dato mancante specifico al contesto della query corrente, come tempo, modo, luogo della query o informazioni su un oggetto particolare referenziato o raffigurato nella query</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">web query data</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Tipo di dato mancante di natura generale, non specifico all&#39;utente, che può essere recuperato tramite una ricerca web o da database di conoscenza specializzati</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">multimodal input query</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Query che include almeno due tipi di contenuto, come testo o audio fornito dall&#39;utente insieme a dati immagine o video catturati o visualizzati dal dispositivo utente</dd>
+      </div>
+    </dl>
+  </section>
+
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US12737419B2/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 08 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>
