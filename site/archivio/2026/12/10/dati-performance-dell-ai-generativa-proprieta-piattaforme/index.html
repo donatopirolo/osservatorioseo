@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>Dati di performance dell&#39;AI generativa e proprietà delle piattaforme nell&#39;API Search Console — Osservatorio SEO</title>
+<meta name="description" content="Google ha esteso l&#39;API di Search Console per includere metriche di performance specifiche per i contenuti generati da AI e proprietà delle piattaforme…" />
+<link rel="canonical" href="https://www.osservatorioseo.com/archivio/2026/12/10/dati-performance-dell-ai-generativa-proprieta-piattaforme/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="Dati di performance dell&#39;AI generativa e proprietà delle piattaforme nell&#39;API Search Console — Osservatorio SEO" />
+<meta property="og:description" content="Google ha esteso l&#39;API di Search Console per includere metriche di performance specifiche per i contenuti generati da AI e proprietà delle piattaforme…" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/archivio/2026/12/10/dati-performance-dell-ai-generativa-proprieta-piattaforme/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Dati di performance dell\u0027AI generativa e propriet\u00e0 delle piattaforme nell\u0027API Search Console",
+  "description": "Google ha esteso l\u0027API di Search Console per includere metriche di performance specifiche per i contenuti generati da AI e propriet\u00e0 delle piattaforme. L\u0027aggiornamento consente ai developer di monitorare come i contenuti AI vengono indicizzati e performano nei risultati di ricerca, facilitando l\u0027ottimizzazione secondo le linee guida di Google per l\u0027AI generativa.",
+  "articleBody": "Google ha reso disponibili nell\u0027API di Search Console due nuove funzionalit\u00e0: i dati di performance per i contenuti mostrati nelle feature di AI generativa (AI Overviews, AI Mode, Discover AI) e il supporto per le platform properties (Instagram, TikTok, X, YouTube). L\u0027aggiornamento risponde a due richieste ricorrenti dell\u0027ecosistema SEO e porta a livello programmatico capacit\u00e0 gi\u00e0 presenti nell\u0027interfaccia web di GSC.\n\nIl nuovo parametro opzionale `scope=generativeAi` nella Search Analytics API restituisce click, impression e CTR provenienti dalle feature AI per i search type Web (text e multimodal) e Discover. I dati storici partono dal 18 maggio 2026. Le limitazioni sono le stesse dei report UI: niente posizione media, niente breakdown per query. Le dimensioni supportate sono page, country, device e date. Le integrazioni API esistenti continuano a funzionare senza modifiche: il parametro \u00e8 opzionale.\n\nLe platform properties, introdotte a luglio 2026 per misurare le performance dei contenuti social su Search, entrano ora nella Sites API e nella Search Analytics API. Il metodo `sites.list` restituisce tutte le propriet\u00e0 verificate (web, dominio e piattaforme social) con un nuovo oggetto `platformProperty` che include platform e handle dell\u0027account. Per interrogare una platform property si passa il `siteUrl` con prefisso `sc-creator-profile:` a `searchanalytics.query`, esattamente come per una propriet\u00e0 web.\n\nI dati delle platform properties includono Search, Discover, News e, da subito, anche le metriche di AI generativa. Lo storico parte dalla data di verifica della propriet\u00e0 in Search Console. Le platform properties sono incluse anche nell\u0027export bulk verso BigQuery, abilitabile dalle impostazioni di GSC. L\u0027aggiunta e la cancellazione di propriet\u00e0 tramite API non sono ancora supportate per le piattaforme social.\n\nL\u0027implementazione \u00e8 coerente con l\u0027architettura API esistente: nessun endpoint nuovo, solo parametri e oggetti aggiuntivi. La retrocompatibilit\u00e0 \u00e8 garantita. Google fornisce esempi di request/response per entrambe le funzionalit\u00e0 nella documentazione aggiornata. Il caso d\u0027uso pi\u00f9 immediato \u00e8 l\u0027automazione di report cross-property che combinano metriche web e social, con o senza breakdown per AI generativa, in dashboard interne o tool di terze parti.\n\nLa finestra temporale dei dati AI (da maggio 2026) \u00e8 relativamente breve ma sufficiente per analisi stagionali o confronti pre/post ottimizzazione. L\u0027assenza di dati a livello query nelle metriche AI generativa limita l\u0027analisi intent-based ma \u00e8 una scelta progettuale gi\u00e0 nota dai report UI. Per chi gestisce decine o centinaia di propriet\u00e0 (agenzie, publisher multi-brand, creator network), l\u0027automazione via API diventa l\u0027unico modo scalabile di monitorare l\u0027impatto delle feature AI.",
+  "wordCount": 397,
+  "datePublished": "2026-12-10T06:01:26.600938+00:00",
+  "dateModified": "2026-12-10T06:01:26.600938+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "jobTitle": "SEO tecnico",
+    "url": "https://donatopirolo.dev/chi-sono/",
+    "sameAs": [
+      "https://donatopirolo.dev/",
+      "https://www.linkedin.com/in/donatopirolo",
+      "https://www.instagram.com/donatopirolo",
+      "https://github.com/donatopirolo"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/archivio/2026/12/10/dati-performance-dell-ai-generativa-proprieta-piattaforme/"
+  },
+  "articleSection": "Tools \u0026 Platforms",
+  "inLanguage": "it-IT",
+  "isBasedOn": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": ["h1", "article > section.prose p"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Archivio",
+      "item": "https://www.osservatorioseo.com/archivio/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "2026",
+      "item": "https://www.osservatorioseo.com/archivio/2026/"
+    },    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Dicembre",
+      "item": "https://www.osservatorioseo.com/archivio/2026/12/"
+    },    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "10 dicembre",
+      "item": "https://www.osservatorioseo.com/archivio/2026/12/10/"
+    },    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Dati di performance dell\u0027AI generativa e propriet\u00e0 delle piattaforme nell\u0027API Search Console",
+      "item": "https://www.osservatorioseo.com/archivio/2026/12/10/dati-performance-dell-ai-generativa-proprieta-piattaforme/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [    {
+      "@type": "Question",
+      "name": "I dati AI generativa nell\u0027API includono la posizione media come nei report Search standard?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Come nei report UI di Search Console, le metriche AI generativa (click, impression, CTR) non includono la posizione media. Google non fornisce questo dato per le feature di AI generativa, n\u00e9 tramite interfaccia n\u00e9 tramite API. Le dimensioni supportate sono page, country, device e date."
+      }
+    },    {
+      "@type": "Question",
+      "name": "Posso aggiungere o rimuovere platform properties tramite API?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. L\u0027aggiornamento supporta solo la lettura (list, get) e l\u0027interrogazione (searchanalytics.query) delle platform properties. L\u0027aggiunta, la verifica e la rimozione di propriet\u00e0 social vanno ancora fatte manualmente dall\u0027interfaccia di Search Console."
+      }
+    },    {
+      "@type": "Question",
+      "name": "I dati storici delle platform properties partono da quando?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "I dati storici di una platform property partono dalla data in cui \u00e8 stata verificata in Search Console. Non c\u0027\u00e8 uno storico retroattivo. Se verifichi un canale YouTube oggi, i dati API saranno disponibili da oggi in avanti. Per i dati AI generativa, lo storico parte comunque dal 18 maggio 2026, indipendentemente dalla data di verifica."
+      }
+    },    {
+      "@type": "Question",
+      "name": "Le integrazioni API esistenti smettono di funzionare con questo aggiornamento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Il parametro `scope` \u00e8 opzionale. Se non lo specifichi, l\u0027API restituisce i dati Search standard come sempre. Le platform properties appaiono in `sites.list` con un nuovo campo opzionale, ma le propriet\u00e0 web/dominio restano invariate. Zero breaking changes."
+      }
+    },    {
+      "@type": "Question",
+      "name": "Posso filtrare i dati AI generativa per query o vedere quali query attivano AI Overviews per una pagina?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Il breakdown per query non \u00e8 disponibile nei dati AI generativa, n\u00e9 in Search Console UI n\u00e9 nell\u0027API. Puoi aggregare per page, country, device, date, ma non per query. Questo limita l\u0027analisi intent-based e l\u0027ottimizzazione keyword-level per le feature AI."
+      }
+    }  ]
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+    <a href="/" class="hover:text-primary-container">Home</a>
+    <span class="text-outline-variant">/</span>
+    <a href="/archivio/" class="hover:text-primary-container">Archivio</a>
+    <span class="text-outline-variant">/</span>
+    <a href="/archivio/2026/" class="hover:text-primary-container">2026</a>
+    <span class="text-outline-variant">/</span>
+    <a href="/archivio/2026/12/" class="hover:text-primary-container">Dicembre</a>
+    <span class="text-outline-variant">/</span>
+    <a href="/archivio/2026/12/10/" class="hover:text-primary-container">10 dicembre</a>
+    <span class="text-outline-variant">/</span>
+    <span class="text-primary-container">Dati di performance dell&#39;AI generativa e proprietà delle piattaforme nell&#39;API Search Console</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-8">
+    <p class="text-[10px] text-outline uppercase font-mono mb-2">
+      <a href="/categoria/tools-platforms/" class="text-primary-container hover:underline">Tools &amp; Platforms</a>
+      · <span class="text-[#f5a623]">★★★★★</span>
+      · <time datetime="2026-12-09T00:00:00Z">Mercoledì 9 Dicembre 2026, 01:00</time>
+    </p>
+    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Dati di performance dell&#39;AI generativa e proprietà delle piattaforme nell&#39;API Search Console</h1>
+    <p class="text-sm text-outline font-mono uppercase">Fonte: <a class="text-primary-container hover:underline" href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms" target="_blank" rel="noopener">Google Search Central Blog</a></p>  </header>
+
+  <section class="prose prose-invert mb-10">
+    <p class="text-lg leading-relaxed text-on-surface">Google ha esteso l&#39;API di Search Console per includere metriche di performance specifiche per i contenuti generati da AI e proprietà delle piattaforme. L&#39;aggiornamento consente ai developer di monitorare come i contenuti AI vengono indicizzati e performano nei risultati di ricerca, facilitando l&#39;ottimizzazione secondo le linee guida di Google per l&#39;AI generativa.</p>
+  </section>
+
+  <section class="mb-10">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; ANALISI APPROFONDITA</h2>
+    <div class="prose prose-invert max-w-none text-on-surface leading-relaxed space-y-4">
+      <p>Google ha reso disponibili nell&#39;API di Search Console due nuove funzionalità: i dati di performance per i contenuti mostrati nelle feature di AI generativa (AI Overviews, AI Mode, Discover AI) e il supporto per le platform properties (Instagram, TikTok, X, YouTube). L&#39;aggiornamento risponde a due richieste ricorrenti dell&#39;ecosistema SEO e porta a livello programmatico capacità già presenti nell&#39;interfaccia web di GSC.</p>
+      <p>Il nuovo parametro opzionale `scope=generativeAi` nella Search Analytics API restituisce click, impression e CTR provenienti dalle feature AI per i search type Web (text e multimodal) e Discover. I dati storici partono dal 18 maggio 2026. Le limitazioni sono le stesse dei report UI: niente posizione media, niente breakdown per query. Le dimensioni supportate sono page, country, device e date. Le integrazioni API esistenti continuano a funzionare senza modifiche: il parametro è opzionale.</p>
+      <p>Le platform properties, introdotte a luglio 2026 per misurare le performance dei contenuti social su Search, entrano ora nella Sites API e nella Search Analytics API. Il metodo `sites.list` restituisce tutte le proprietà verificate (web, dominio e piattaforme social) con un nuovo oggetto `platformProperty` che include platform e handle dell&#39;account. Per interrogare una platform property si passa il `siteUrl` con prefisso `sc-creator-profile:` a `searchanalytics.query`, esattamente come per una proprietà web.</p>
+      <p>I dati delle platform properties includono Search, Discover, News e, da subito, anche le metriche di AI generativa. Lo storico parte dalla data di verifica della proprietà in Search Console. Le platform properties sono incluse anche nell&#39;export bulk verso BigQuery, abilitabile dalle impostazioni di GSC. L&#39;aggiunta e la cancellazione di proprietà tramite API non sono ancora supportate per le piattaforme social.</p>
+      <p>L&#39;implementazione è coerente con l&#39;architettura API esistente: nessun endpoint nuovo, solo parametri e oggetti aggiuntivi. La retrocompatibilità è garantita. Google fornisce esempi di request/response per entrambe le funzionalità nella documentazione aggiornata. Il caso d&#39;uso più immediato è l&#39;automazione di report cross-property che combinano metriche web e social, con o senza breakdown per AI generativa, in dashboard interne o tool di terze parti.</p>
+      <p>La finestra temporale dei dati AI (da maggio 2026) è relativamente breve ma sufficiente per analisi stagionali o confronti pre/post ottimizzazione. L&#39;assenza di dati a livello query nelle metriche AI generativa limita l&#39;analisi intent-based ma è una scelta progettuale già nota dai report UI. Per chi gestisce decine o centinaia di proprietà (agenzie, publisher multi-brand, creator network), l&#39;automazione via API diventa l&#39;unico modo scalabile di monitorare l&#39;impatto delle feature AI.</p>
+    </div>
+  </section>
+
+  <section class="mb-10">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA CAMBIA PER TE</h2>
+    <ul class="space-y-3">
+      <li class="flex gap-3 text-on-surface leading-relaxed">
+        <span class="text-primary-container font-mono shrink-0">▸</span>
+        <span>Chi costruisce tool SEO o dashboard per clienti può ora integrare metriche AI generativa senza scraping o export manuali, automatizzando alert su cali/picchi di traffico AI per singole pagine o sezioni di sito.</span>
+      </li>
+      <li class="flex gap-3 text-on-surface leading-relaxed">
+        <span class="text-primary-container font-mono shrink-0">▸</span>
+        <span>Le agenzie che gestiscono brand con presenza web e social possono unificare in un unico flusso dati le performance Search di sito, canale YouTube, profilo Instagram/TikTok/X, misurando il footprint complessivo su Google.</span>
+      </li>
+      <li class="flex gap-3 text-on-surface leading-relaxed">
+        <span class="text-primary-container font-mono shrink-0">▸</span>
+        <span>L&#39;export BigQuery delle platform properties abilita join con dati di pubblicazione, CMS, campagne paid: diventa possibile correlare performance Search di un video YouTube con budget, topic, durata, senza passare per YouTube Analytics.</span>
+      </li>
+      <li class="flex gap-3 text-on-surface leading-relaxed">
+        <span class="text-primary-container font-mono shrink-0">▸</span>
+        <span>L&#39;assenza di posizione media e query nei dati AI generativa conferma che Google non intende (ancora) fornire visibilità granulare sulle logiche di ranking delle feature AI, limitando l&#39;ottimizzazione a livello page/country/device.</span>
+      </li>
+      <li class="flex gap-3 text-on-surface leading-relaxed">
+        <span class="text-primary-container font-mono shrink-0">▸</span>
+        <span>La retrocompatibilità API significa zero breaking changes: chi ha già integrazioni attive non deve modificare codice, ma può estendere progressivamente le chiamate con i nuovi parametri quando serve.</span>
+      </li>
+    </ul>
+  </section>
+
+<section class="mb-10">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; ESEMPI CONCRETI</h2>
+    <div class="space-y-4">
+<div class="p-5 border-l-4 bg-[#0e0e0e] border-primary-container">
+        <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">COSA FARE</p>
+        <p class="text-on-surface leading-relaxed">Un&#39;agenzia con 50 clienti e-commerce può schedulare una query API giornaliera con `scope=generativeAi`, `dimensions=[&#34;page&#34;,&#34;country&#34;]` per ogni proprietà, aggregare i dati in un database interno e inviare alert automatici quando una categoria prodotto perde &gt;20% di impression AI in una settimana, attivando un check editoriale sulle pagine coinvolte.</p>
+      </div>
+<div class="p-5 border-l-4 bg-[#1b1b1b] border-[#f5a623]">
+        <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">COSA EVITARE</p>
+        <p class="text-on-surface leading-relaxed">Un publisher che gestisce sia un sito editoriale sia un canale YouTube verificato può chiamare `sites.list` per ottenere entrambe le proprietà, poi eseguire due `searchanalytics.query` (una per il sito, una per la platform property YouTube) con gli stessi filtri temporali e dimensioni, unendo i risultati in un unico report che mostra quali topic performano meglio in Search come articolo vs come video.</p>
+      </div>
+<div class="p-5 border-l-4 bg-[#1f1f1f] border-[#919191]">
+        <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">SCENARIO</p>
+        <p class="text-on-surface leading-relaxed">Evitare di fare affidamento sui dati AI generativa per ottimizzazioni intent-based: senza breakdown per query, non è possibile sapere quali search intent attivano AI Overviews che linkano una pagina specifica. L&#39;analisi resta limitata a pattern geografici, device, temporali e performance per URL, utile per content audit ma non per keyword strategy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-10">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COME TESTARE L'IMPATTO</h2>
+    <ol class="space-y-2 list-decimal list-inside text-on-surface leading-relaxed marker:text-primary-container marker:font-mono">
+      <li class="pl-2">Verifica che la tua proprietà abbia dati AI generativa: esegui una chiamata `searchanalytics.query` con `scope=generativeAi`, `startDate` e `endDate` negli ultimi 30 giorni, `type=web`. Se la risposta è vuota, la proprietà non ha impression AI nel periodo.</li>
+      <li class="pl-2">Testa il recupero delle platform properties: chiama `sites.list` per l&#39;account GSC e verifica la presenza di oggetti con `siteUrl` che inizia per `sc-creator-profile:` e campo `platformProperty` popolato con platform e handle.</li>
+      <li class="pl-2">Confronta i dati AI con i dati Search standard: esegui due query identiche (stesse date, dimensioni, filtri) cambiando solo `scope` (una senza, una con `generativeAi`) e calcola il rapporto click AI / click totali per le tue top 20 pagine.</li>
+      <li class="pl-2">Automatizza un report settimanale: scrivi uno script che chiama `sites.list`, itera su tutte le proprietà (web + platform), esegue `searchanalytics.query` con `scope=generativeAi` e `dimensions=[&#34;page&#34;]` per ciascuna, e salva i risultati in un CSV o database.</li>
+      <li class="pl-2">Se usi BigQuery export, abilita l&#39;export per una platform property dalle impostazioni GSC, attendi 24-48 ore e verifica che la tabella BigQuery contenga righe con il prefisso `sc-creator-profile:` nel campo property.</li>
+      <li class="pl-2">Testa i limiti: prova a richiedere `dimensions=[&#34;query&#34;]` con `scope=generativeAi`. L&#39;API dovrebbe restituire un errore o dati vuoti, confermando che il breakdown per query non è supportato per le metriche AI.</li>
+    </ol>
+  </section>
+
+  <section class="mb-10">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; DOMANDE FREQUENTI</h2>
+    <div class="divide-y divide-outline-variant border-t border-b border-outline-variant">
+      <details class="group faq-item">
+        <summary class="flex items-start justify-between gap-4 py-4 cursor-pointer list-none hover:text-primary-container transition-colors">
+          <h3 class="text-base font-bold text-white group-hover:text-primary-container flex-1">I dati AI generativa nell&#39;API includono la posizione media come nei report Search standard?</h3>
+          <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
+        </summary>
+        <div class="pb-5 pr-8">
+          <p class="text-on-surface-variant leading-relaxed">No. Come nei report UI di Search Console, le metriche AI generativa (click, impression, CTR) non includono la posizione media. Google non fornisce questo dato per le feature di AI generativa, né tramite interfaccia né tramite API. Le dimensioni supportate sono page, country, device e date.</p>
+        </div>
+      </details>
+      <details class="group faq-item">
+        <summary class="flex items-start justify-between gap-4 py-4 cursor-pointer list-none hover:text-primary-container transition-colors">
+          <h3 class="text-base font-bold text-white group-hover:text-primary-container flex-1">Posso aggiungere o rimuovere platform properties tramite API?</h3>
+          <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
+        </summary>
+        <div class="pb-5 pr-8">
+          <p class="text-on-surface-variant leading-relaxed">No. L&#39;aggiornamento supporta solo la lettura (list, get) e l&#39;interrogazione (searchanalytics.query) delle platform properties. L&#39;aggiunta, la verifica e la rimozione di proprietà social vanno ancora fatte manualmente dall&#39;interfaccia di Search Console.</p>
+        </div>
+      </details>
+      <details class="group faq-item">
+        <summary class="flex items-start justify-between gap-4 py-4 cursor-pointer list-none hover:text-primary-container transition-colors">
+          <h3 class="text-base font-bold text-white group-hover:text-primary-container flex-1">I dati storici delle platform properties partono da quando?</h3>
+          <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
+        </summary>
+        <div class="pb-5 pr-8">
+          <p class="text-on-surface-variant leading-relaxed">I dati storici di una platform property partono dalla data in cui è stata verificata in Search Console. Non c&#39;è uno storico retroattivo. Se verifichi un canale YouTube oggi, i dati API saranno disponibili da oggi in avanti. Per i dati AI generativa, lo storico parte comunque dal 18 maggio 2026, indipendentemente dalla data di verifica.</p>
+        </div>
+      </details>
+      <details class="group faq-item">
+        <summary class="flex items-start justify-between gap-4 py-4 cursor-pointer list-none hover:text-primary-container transition-colors">
+          <h3 class="text-base font-bold text-white group-hover:text-primary-container flex-1">Le integrazioni API esistenti smettono di funzionare con questo aggiornamento?</h3>
+          <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
+        </summary>
+        <div class="pb-5 pr-8">
+          <p class="text-on-surface-variant leading-relaxed">No. Il parametro `scope` è opzionale. Se non lo specifichi, l&#39;API restituisce i dati Search standard come sempre. Le platform properties appaiono in `sites.list` con un nuovo campo opzionale, ma le proprietà web/dominio restano invariate. Zero breaking changes.</p>
+        </div>
+      </details>
+      <details class="group faq-item">
+        <summary class="flex items-start justify-between gap-4 py-4 cursor-pointer list-none hover:text-primary-container transition-colors">
+          <h3 class="text-base font-bold text-white group-hover:text-primary-container flex-1">Posso filtrare i dati AI generativa per query o vedere quali query attivano AI Overviews per una pagina?</h3>
+          <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
+        </summary>
+        <div class="pb-5 pr-8">
+          <p class="text-on-surface-variant leading-relaxed">No. Il breakdown per query non è disponibile nei dati AI generativa, né in Search Console UI né nell&#39;API. Puoi aggregare per page, country, device, date, ma non per query. Questo limita l&#39;analisi intent-based e l&#39;ottimizzazione keyword-level per le feature AI.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="mb-10 p-6 bg-surface-container-low border-l-2 border-primary-container">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; IL PUNTO DELLA REDAZIONE</h2>
+    <p class="text-on-surface leading-relaxed italic">L&#39;aggiornamento è tecnicamente solido e risponde a esigenze reali di automazione, ma la scelta di non fornire dati query-level per le metriche AI generativa resta un limite strutturale. Senza visibilità sulle query che attivano AI Overviews per una pagina, l&#39;ottimizzazione si riduce a pattern macro (geo, device, temporali) e content audit per URL. Per chi lavora su intent e keyword strategy, i dati AI restano una black box.
+
+Le platform properties nell&#39;API sono utili soprattutto per creator e brand multicanale, ma l&#39;impossibilità di aggiungere/rimuovere proprietà via API costringe ancora a passaggi manuali in UI per la gestione iniziale. L&#39;export BigQuery è il vero valore aggiunto: permette join con dati esterni (CMS, analytics, paid) e analisi custom che l&#39;API standard non consente per limiti di aggregazione.
+
+Se gestisci decine di proprietà o costruisci tool per terzi, l&#39;integrazione è prioritaria. Se lavori su poche proprietà con accesso diretto a GSC, l&#39;API aggiunge poco rispetto ai report UI, salvo scenari di alert automatici o dashboard unificate. La finestra storica corta (da maggio 2026) per i dati AI limita analisi di lungo periodo: chi vuole capire trend annuali o stagionali dovrà aspettare.</p>
+  </section>
+
+
+  <section class="mb-8">
+    <h2 class="text-sm text-outline uppercase font-mono mb-3">&gt; TAGS</h2>
+    <div class="flex flex-wrap gap-2">
+      <span class="text-xs uppercase tracking-wider px-3 py-1 border border-outline-variant text-outline font-mono">#search_console_api</span>
+      <span class="text-xs uppercase tracking-wider px-3 py-1 border border-outline-variant text-outline font-mono">#generative_ai</span>
+      <span class="text-xs uppercase tracking-wider px-3 py-1 border border-outline-variant text-outline font-mono">#performance_data</span>
+      <span class="text-xs uppercase tracking-wider px-3 py-1 border border-outline-variant text-outline font-mono">#developer_tool</span>
+    </div>
+  </section>
+
+  <section class="mb-8">
+    <h2 class="text-sm text-outline uppercase font-mono mb-3">&gt; CORRELATI</h2>
+    <div class="flex flex-col gap-2">
+      <a href="/archivio/2026/12/10/google-rilascia-api-dati-performance-dell-ai-search-console/" class="text-sm text-on-surface-variant hover:text-primary-container transition-colors">→ Google rilascia API per i dati di performance dell&#39;AI in Search Console</a>
+      <a href="/archivio/2026/12/06/google-svela-dati-sui-click-funzionalita-ai-come-seleziona/" class="text-sm text-on-surface-variant hover:text-primary-container transition-colors">→ Google svela i dati sui click delle funzionalità AI e come seleziona le fonti</a>
+      <a href="/archivio/2026/12/05/report-sui-clic-ai-generativa-google-search-console-come/" class="text-sm text-on-surface-variant hover:text-primary-container transition-colors">→ I report sui clic da AI generativa in Google Search Console: come utilizzare questi dati</a>
+      <a href="/archivio/2026/12/02/google-search-console-aggiunge-dati-click-impression-share/" class="text-sm text-on-surface-variant hover:text-primary-container transition-colors">→ Google Search Console aggiunge dati di click, impression share e query groups per le funzioni AI generative</a>
+      <a href="/archivio/2026/12/02/google-separa-clic-ai-overviews-ai-mode-search-console/" class="text-sm text-on-surface-variant hover:text-primary-container transition-colors">→ Google separa i clic da AI Overviews e AI Mode in Search Console</a>
+    </div>
+  </section>
+
+  <section class="mb-8 p-6 bg-surface-container-low border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Questo articolo include un <strong class="text-white">riassunto</strong> della notizia originale e, per gli item critici (5/5), una <strong class="text-white">analisi editoriale</strong> prodotta da Osservatorio SEO.
+      Sintesi assistita da AI, fonte in calce.
+      Per il testo completo e l'attribuzione della notizia, consulta la fonte originale.
+    </p>
+    <a class="inline-block mt-4 text-xs border border-outline px-3 py-1 hover:border-primary-container hover:text-primary-container transition-all uppercase tracking-wider" href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms" target="_blank" rel="noopener">LEGGI L'ORIGINALE →</a>
+  </section>
+
+  <section class="mb-8">
+    <h2 class="text-sm text-outline uppercase font-mono mb-3">&gt; ALTRI DAL GIORNO</h2>
+    <p class="text-xs text-outline font-mono uppercase">
+      <a href="/archivio/2026/12/10/" class="text-primary-container hover:underline">Vedi tutti gli articoli del Giovedì 10 Dicembre 2026</a>
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>
