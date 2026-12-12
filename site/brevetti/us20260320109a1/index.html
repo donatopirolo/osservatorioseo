@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US20260320109A1: Ricerca visuale con query multi-immagine — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un sistema per eseguire ricerche basate su due o più immagini fornite dall&#39;utente. Il sistema può determinare attributi condivisi tra le immagini, generare embedding per ciascuna immagine in uno spazio vettoriale, e utilizzare queste informazioni per identificare risultati di ri" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us20260320109a1/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US20260320109A1: Ricerca visuale con query multi-immagine — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un sistema per eseguire ricerche basate su due o più immagini fornite dall&#39;utente. Il sistema può determinare attributi condivisi tra le immagini, generare embedding per ciascuna immagine in uno spazio vettoriale, e utilizzare queste informazioni per identificare risultati di ri" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us20260320109a1/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US20260320109A1",
+      "item": "https://www.osservatorioseo.com/brevetti/us20260320109a1/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US20260320109A1: Ricerca visuale con query multi-immagine",
+  "description": "Il brevetto descrive un sistema per eseguire ricerche basate su due o pi\u00f9 immagini fornite dall\u0027utente. Il sistema pu\u00f2 determinare attributi condivisi tra le immagini, generare embedding per ciascuna immagine in uno spazio vettoriale, e utilizzare queste informazioni per identificare risultati di ricerca che riflettono l\u0027intento combinato delle immagini fornite, superando i limiti della ricerca con singola immagine.",
+  "articleBody": "Il brevetto descrive un sistema per eseguire ricerche basate su due o pi\u00f9 immagini fornite dall\u0027utente. Il sistema pu\u00f2 determinare attributi condivisi tra le immagini, generare embedding per ciascuna immagine in uno spazio vettoriale, e utilizzare queste informazioni per identificare risultati di ricerca che riflettono l\u0027intento combinato delle immagini fornite, superando i limiti della ricerca con singola immagine.\n\nLe rivendicazioni indipendenti (1, 11, 17) coprono un sistema e un metodo per la ricerca multi-immagine che opera in due modalit\u00e0 principali. La prima modalit\u00e0, descritta nella rivendicazione 1, riguarda una ricerca sequenziale: il sistema ottiene una prima query immagine con primi dati immagine, determina un primo set di risultati di ricerca, li fornisce in un\u0027interfaccia, ottiene la selezione di un particolare risultato (associato a secondi dati immagine diversi dai primi), processa entrambe le immagini con un embedding model per generare un primo e un secondo embedding in uno spazio condiviso, determina un terzo embedding basato su una projection prediction associata al cambiamento dal primo al secondo embedding, determina un secondo set di risultati basato sul terzo embedding e li fornisce nell\u0027interfaccia.\n\nLa rivendicazione 2 specifica che la selezione pu\u00f2 essere associata a una richiesta di assenza di uno o pi\u00f9 dettagli particolari presenti nella seconda immagine, e i risultati includeranno oggetti associati alla prima immagine senza quei dettagli. La rivendicazione 3 indica che i risultati possono essere determinati in base a un attributo particolare condiviso tra prima e seconda immagine. La rivendicazione 4 precisa che l\u0027attributo particolare pu\u00f2 comprendere feature visive. La rivendicazione 5 stabilisce che il terzo embedding pu\u00f2 essere associato a una continuazione di una proiezione determinata. La rivendicazione 6 aggiunge che il sistema pu\u00f2 processare le due immagini per determinare attributi condivisi. La rivendicazione 7 specifica che determinare il terzo embedding include determinare valori vettoriali descrittivi della differenza tra primo e secondo embedding. La rivendicazione 8 chiarisce che il delta dei valori vettoriali \u00e8 la magnitudine e la direzione \u00e8 il percorso traslazionale dal primo al secondo embedding. La rivendicazione 9 indica che il terzo embedding pu\u00f2 comprendere un projection embedding con proiezione direzionale dal secondo embedding simile alla proiezione dal primo al secondo. La rivendicazione 10 aggiunge che la magnitudine della proiezione dal secondo embedding pu\u00f2 avere proporzione differente basata su context data o trend data.\n\nLe rivendicazioni 12-14 specificano che il terzo embedding pu\u00f2 essere determinato in base a pesi derivati da context data associati alle immagini, inclusi time data relativi ai tempi rispettivi delle immagini. Le rivendicazioni 15-16 coprono la possibilit\u00e0 di generare immagini augmented tramite segmentazione con maschere o cropping basato su input utente, con i risultati determinati in parte su queste immagini augmented. Le rivendicazioni 18-20 aggiungono che pu\u00f2 essere fornita un\u0027interfaccia di cropping opzionale, che la selezione pu\u00f2 essere associata a richiesta di assenza di dettagli particolari, e che i risultati possono essere raffinati o potati in base a tale richiesta.\n\nLa descrizione contempla diverse implementazioni per la ricerca multi-immagine. Nel blocco 208 di FIG. 2 viene descritto un attribute determination che pu\u00f2 identificare shared attributes tra immagini, inclusi text labels ottenuti da web resource o metadata, visual features, object classifications e shared entity association. La descrizione indica che i text labels possono essere ottenuti da risorse web associate alle immagini o determinati da metadata, e che l\u0027interfaccia risultati pu\u00f2 includere user interface elements con parole descrittive dei text labels, selezionabili per raffinare la ricerca (paragrafo [0050]).\n\nPer l\u0027approccio basato su embedding, la descrizione contempla (FIG. 2, blocchi 214-220) che le immagini vengano processate con un embedding model 214 per generare embeddings in uno spazio condiviso, e che i risultati possano essere determinati tramite aggregated similarity score tra candidate search result embeddings e gli embeddings delle query (paragrafo [0051]). La descrizione menziona che il terzo embedding pu\u00f2 essere un embedding average, potenzialmente weighted in base a context data 222 che include text data, selection data, user data, image metadata. Alternativamente, il terzo embedding pu\u00f2 essere una projection prediction basata su un trend predetto dal primo al secondo embedding (paragrafo [0051]).\n\nLa FIG. 9 e i paragrafi associati descrivono lo spazio embedding con learned distributions associate a regioni che condividono propriet\u00e0 (pattern, object type, color). La descrizione contempla che i risultati possano essere determinati in base a embeddings associati alla stessa learned distribution delle query images (paragrafo [0109]). Per la projection prediction, la descrizione specifica che pu\u00f2 essere determinato un projection embedding 916 seguendo il trend dalla prima alla seconda immagine, con magnitudine simile al delta tra i due embeddings o con proporzione differente basata su context o trend data (paragrafo [0111]).\n\nLa descrizione contempla anche scenari di ricerca sequenziale (FIG. 10) dove una prima ricerca genera risultati, uno viene selezionato, e una seconda ricerca viene eseguita sulla prima immagine pi\u00f9 il risultato selezionato. Il secondo set di risultati potrebbe dare peso maggiore all\u0027associazione con l\u0027immagine selezionata rispetto alla prima query (paragrafo [0113]). La descrizione menziona che la selezione pu\u00f2 essere una richiesta di assenza di dettagli particolari, con risultati che includono contenuti associati alla prima immagine ma senza quel dettaglio (paragrafo [0113]).\n\nPer la SEO, questo potrebbe significare che Google stia esplorando modalit\u00e0 per comprendere l\u0027intento di ricerca visuale attraverso combinazioni di immagini anzich\u00e9 singole query. Se implementato, un sistema del genere potrebbe utilizzare le immagini che gli utenti selezionano sequenzialmente nei risultati per raffinare la comprensione di cosa cercano, identificando pattern comuni o proiezioni direzionali nello spazio delle feature visive. Questo suggerirebbe che le immagini associate a contenuti web potrebbero essere valutate non solo per le loro caratteristiche intrinseche, ma anche per come si relazionano ad altre immagini in termini di attributi condivisi e posizionamento in spazi embedding. Tuttavia, la descrizione non fornisce evidenza che questo sistema sia attivo in Google Search per il web pubblico.",
+  "wordCount": 955,
+  "datePublished": "2026-12-12T03:40:23.825948+00:00",
+  "dateModified": "2026-12-12T03:40:23.825948+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us20260320109a1/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Multi-Image Search",
+    "identifier": "US20260320109A1",
+    "url": "https://patents.google.com/patent/US20260320109A1/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US20260320109A1</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; DOMANDA DI BREVETTO · US20260320109A1</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Ricerca visuale con query multi-immagine</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Multi-Image Search</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un sistema per eseguire ricerche basate su due o più immagini fornite dall&#39;utente. Il sistema può determinare attributi condivisi tra le immagini, generare embedding per ciascuna immagine in uno spazio vettoriale, e utilizzare queste informazioni per identificare risultati di ricerca che riflettono l&#39;intento combinato delle immagini fornite, superando i limiti della ricerca con singola immagine.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Google Search, ricerca visuale multi-immagine</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">15 Ottobre 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2023-04-24</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Pending</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Passaggi, risposte dirette e snippet</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">20</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>Le rivendicazioni indipendenti (1, 11, 17) coprono un sistema e un metodo per la ricerca multi-immagine che opera in due modalità principali. La prima modalità, descritta nella rivendicazione 1, riguarda una ricerca sequenziale: il sistema ottiene una prima query immagine con primi dati immagine, determina un primo set di risultati di ricerca, li fornisce in un&#39;interfaccia, ottiene la selezione di un particolare risultato (associato a secondi dati immagine diversi dai primi), processa entrambe le immagini con un embedding model per generare un primo e un secondo embedding in uno spazio condiviso, determina un terzo embedding basato su una projection prediction associata al cambiamento dal primo al secondo embedding, determina un secondo set di risultati basato sul terzo embedding e li fornisce nell&#39;interfaccia.</p>
+      <p>La rivendicazione 2 specifica che la selezione può essere associata a una richiesta di assenza di uno o più dettagli particolari presenti nella seconda immagine, e i risultati includeranno oggetti associati alla prima immagine senza quei dettagli. La rivendicazione 3 indica che i risultati possono essere determinati in base a un attributo particolare condiviso tra prima e seconda immagine. La rivendicazione 4 precisa che l&#39;attributo particolare può comprendere feature visive. La rivendicazione 5 stabilisce che il terzo embedding può essere associato a una continuazione di una proiezione determinata. La rivendicazione 6 aggiunge che il sistema può processare le due immagini per determinare attributi condivisi. La rivendicazione 7 specifica che determinare il terzo embedding include determinare valori vettoriali descrittivi della differenza tra primo e secondo embedding. La rivendicazione 8 chiarisce che il delta dei valori vettoriali è la magnitudine e la direzione è il percorso traslazionale dal primo al secondo embedding. La rivendicazione 9 indica che il terzo embedding può comprendere un projection embedding con proiezione direzionale dal secondo embedding simile alla proiezione dal primo al secondo. La rivendicazione 10 aggiunge che la magnitudine della proiezione dal secondo embedding può avere proporzione differente basata su context data o trend data.</p>
+      <p>Le rivendicazioni 12-14 specificano che il terzo embedding può essere determinato in base a pesi derivati da context data associati alle immagini, inclusi time data relativi ai tempi rispettivi delle immagini. Le rivendicazioni 15-16 coprono la possibilità di generare immagini augmented tramite segmentazione con maschere o cropping basato su input utente, con i risultati determinati in parte su queste immagini augmented. Le rivendicazioni 18-20 aggiungono che può essere fornita un&#39;interfaccia di cropping opzionale, che la selezione può essere associata a richiesta di assenza di dettagli particolari, e che i risultati possono essere raffinati o potati in base a tale richiesta.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla diverse implementazioni per la ricerca multi-immagine. Nel blocco 208 di FIG. 2 viene descritto un attribute determination che può identificare shared attributes tra immagini, inclusi text labels ottenuti da web resource o metadata, visual features, object classifications e shared entity association. La descrizione indica che i text labels possono essere ottenuti da risorse web associate alle immagini o determinati da metadata, e che l&#39;interfaccia risultati può includere user interface elements con parole descrittive dei text labels, selezionabili per raffinare la ricerca (paragrafo [0050]).</p>
+      <p>Per l&#39;approccio basato su embedding, la descrizione contempla (FIG. 2, blocchi 214-220) che le immagini vengano processate con un embedding model 214 per generare embeddings in uno spazio condiviso, e che i risultati possano essere determinati tramite aggregated similarity score tra candidate search result embeddings e gli embeddings delle query (paragrafo [0051]). La descrizione menziona che il terzo embedding può essere un embedding average, potenzialmente weighted in base a context data 222 che include text data, selection data, user data, image metadata. Alternativamente, il terzo embedding può essere una projection prediction basata su un trend predetto dal primo al secondo embedding (paragrafo [0051]).</p>
+      <p>La FIG. 9 e i paragrafi associati descrivono lo spazio embedding con learned distributions associate a regioni che condividono proprietà (pattern, object type, color). La descrizione contempla che i risultati possano essere determinati in base a embeddings associati alla stessa learned distribution delle query images (paragrafo [0109]). Per la projection prediction, la descrizione specifica che può essere determinato un projection embedding 916 seguendo il trend dalla prima alla seconda immagine, con magnitudine simile al delta tra i due embeddings o con proporzione differente basata su context o trend data (paragrafo [0111]).</p>
+      <p>La descrizione contempla anche scenari di ricerca sequenziale (FIG. 10) dove una prima ricerca genera risultati, uno viene selezionato, e una seconda ricerca viene eseguita sulla prima immagine più il risultato selezionato. Il secondo set di risultati potrebbe dare peso maggiore all&#39;associazione con l&#39;immagine selezionata rispetto alla prima query (paragrafo [0113]). La descrizione menziona che la selezione può essere una richiesta di assenza di dettagli particolari, con risultati che includono contenuti associati alla prima immagine ma senza quel dettaglio (paragrafo [0113]).</p>
+      <p>Per la SEO, questo potrebbe significare che Google stia esplorando modalità per comprendere l&#39;intento di ricerca visuale attraverso combinazioni di immagini anziché singole query. Se implementato, un sistema del genere potrebbe utilizzare le immagini che gli utenti selezionano sequenzialmente nei risultati per raffinare la comprensione di cosa cercano, identificando pattern comuni o proiezioni direzionali nello spazio delle feature visive. Questo suggerirebbe che le immagini associate a contenuti web potrebbero essere valutate non solo per le loro caratteristiche intrinseche, ma anche per come si relazionano ad altre immagini in termini di attributi condivisi e posizionamento in spazi embedding. Tuttavia, la descrizione non fornisce evidenza che questo sistema sia attivo in Google Search per il web pubblico.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto è una domanda pendente (US20260320109A1), non un brevetto concesso, e fa parte di una famiglia con continuation, quindi non rappresenta validazione indipendente della tecnologia.</li>
+      <li>La descrizione non specifica se il sistema sia destinato alla ricerca web pubblica o ad altri contesti (ricerca in cloud storage personale, gallery fotografiche, shopping). I riferimenti a collections interface e user-stored images suggeriscono possibili applicazioni al di fuori della ricerca web tradizionale.</li>
+      <li>Non viene fornita alcuna evidenza che questo sistema di ricerca multi-immagine sia attualmente implementato in Google Search o in quale forma. La descrizione parla di &#39;web resources&#39; ma anche di &#39;local storage&#39; e &#39;collections&#39;, lasciando ambiguo lo scope.</li>
+      <li>Il brevetto descrive capacità tecniche (embedding spaces, projection predictions, attribute determination) ma non specifica quali segnali di ranking per la ricerca web tradizionale potrebbero essere influenzati da questa tecnologia, né come si integrerebbe con i sistemi di ranking esistenti.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Assicurarsi che le immagini associate ai contenuti abbiano metadata descrittivi accurati e text labels pertinenti, poiché la descrizione contempla l&#39;uso di questi elementi per determinare attributi condivisi tra immagini.</li>
+      <li class="pl-2">Considerare la coerenza visiva tra le immagini utilizzate in un contenuto o sito, dato che il brevetto contempla l&#39;identificazione di visual features e attributi condivisi che potrebbero essere utilizzati per raggruppare o associare contenuti correlati.</li>
+      <li class="pl-2">Mantenere immagini di alta qualità con feature visive chiare e riconoscibili, indipendentemente da come Google implementi la ricerca visuale, poiché questo resta un principio di usabilità fondamentale.</li>
+      <li class="pl-2">Prestare attenzione alla struttura semantica delle immagini nei contenuti, assicurandosi che oggetti, pattern e dettagli visivi siano coerenti con il topic della pagina, dato che il brevetto contempla classificazioni di oggetti e feature matching.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">embedding space</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Spazio vettoriale in cui le immagini sono rappresentate come embeddings, con immagini simili posizionate vicine e associate a learned distributions che condividono proprietà comuni</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">projection prediction</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Tecnica per determinare un terzo embedding basato sul trend direzionale osservato dal primo al secondo embedding, continuando la traiettoria nello spazio vettoriale</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">shared attributes</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Attributi comuni tra due o più immagini, che possono includere text labels, metadata, visual features, object classifications o entity associations</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">aggregated similarity score</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Punteggio combinato che valuta la similarità di un risultato candidato rispetto a multiple query images, potenzialmente pesato in base a context data</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">learned distribution</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Regione nello spazio embedding associata a proprietà condivise (object type, pattern, style) apprese durante il training del modello</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; FAMIGLIA BREVETTUALE</h2>
+    <p class="text-sm text-on-surface-variant mb-4">Pubblicazioni collegate per priorità. Una continuation estende la tutela dello stesso trovato: non è una prova indipendente.</p>
+    <div class="flex flex-col divide-y divide-outline-variant border-t border-b border-outline-variant">
+      <a href="https://patents.google.com/patent/US12694053B2/en" rel="nofollow noopener" target="_blank" class="py-3 flex items-baseline gap-4 group hover:bg-surface-container-lowest transition-colors">
+        <span class="text-sm font-mono text-white shrink-0 w-44">US12694053B2</span>
+        <span class="flex-1 text-sm text-on-surface-variant group-hover:text-primary-container">Multi-image search</span>
+        <span class="text-[10px] font-mono uppercase text-outline shrink-0">Continuation</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US20260320109A1/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 12 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>

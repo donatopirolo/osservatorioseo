@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US20260339967A1: Retrocessione di documenti locali distanti nei risultati di ricerca — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un metodo per retrocedere documenti locali quando la loro posizione geografica è troppo distante dall&#39;utente che effettua la ricerca. La retrocessione avviene solo per query con intento locale implicito, quando esistono alternative più vicine o documenti non locali con punteggio" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us20260339967a1/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US20260339967A1: Retrocessione di documenti locali distanti nei risultati di ricerca — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un metodo per retrocedere documenti locali quando la loro posizione geografica è troppo distante dall&#39;utente che effettua la ricerca. La retrocessione avviene solo per query con intento locale implicito, quando esistono alternative più vicine o documenti non locali con punteggio" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us20260339967a1/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US20260339967A1",
+      "item": "https://www.osservatorioseo.com/brevetti/us20260339967a1/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US20260339967A1: Retrocessione di documenti locali distanti nei risultati di ricerca",
+  "description": "Il brevetto descrive un metodo per retrocedere documenti locali quando la loro posizione geografica \u00e8 troppo distante dall\u0027utente che effettua la ricerca. La retrocessione avviene solo per query con intento locale implicito, quando esistono alternative pi\u00f9 vicine o documenti non locali con punteggio elevato, e il documento distante non ha un punteggio indipendente dalla posizione sufficientemente alto da giustificarne la conservazione in posizione elevata.",
+  "articleBody": "Il brevetto descrive un metodo per retrocedere documenti locali quando la loro posizione geografica \u00e8 troppo distante dall\u0027utente che effettua la ricerca. La retrocessione avviene solo per query con intento locale implicito, quando esistono alternative pi\u00f9 vicine o documenti non locali con punteggio elevato, e il documento distante non ha un punteggio indipendente dalla posizione sufficientemente alto da giustificarne la conservazione in posizione elevata.\n\nLa rivendicazione indipendente 1 copre un metodo che riceve una query e la posizione geografica del dispositivo mobile da cui proviene. Il sistema determina, sulla base di dati di selezione per la query, se una misura di intento locale per la query raggiunge una soglia che indica una specifica implicita di localit\u00e0. Riceve un insieme di documenti rilevanti per la query, che include un primo documento locale classificato come avente significato locale per una posizione geografica specificata, e un secondo documento con un punteggio di ricerca che soddisfa una soglia di retrocessione per documenti distanti. Il metodo determina se il primo documento locale \u00e8 idoneo per un\u0027operazione di retrocessione basandosi su una misura di prossimit\u00e0 tra la posizione geografica del dispositivo mobile e la posizione geografica specificata per il documento locale. Quando la misura di intento locale raggiunge la soglia e la misura di prossimit\u00e0 raggiunge una soglia di prossimit\u00e0, il sistema regola il punteggio di ricerca del primo documento locale per retrocederlo rispetto al secondo documento.\n\nLe rivendicazioni dipendenti aggiungono dettagli rilevanti. La rivendicazione 2 specifica che i dati di selezione si basano sui risultati di ricerca per l\u0027insieme di documenti. La rivendicazione 3 indica che la misura di intento locale \u00e8 memorizzata in un log di query che mappa le query inviate da dispositivi mobili alle azioni eseguite quando vengono presentati i risultati di ricerca. Le rivendicazioni 4 e 5 specificano che la regolazione del punteggio pu\u00f2 avvenire scalando un valore di retrocessione in proporzione inversa alla misura di intento locale per la query, utilizzando una funzione sigmoide applicata alla misura di intento locale. La rivendicazione 6 introduce un punteggio di ricerca indipendente dalla posizione per il documento locale e una soglia di conservazione: il documento \u00e8 idoneo alla retrocessione solo se il punteggio indipendente dalla posizione non raggiunge la soglia di conservazione. La rivendicazione 7 specifica che la soglia di prossimit\u00e0 pu\u00f2 basarsi sul tipo di documento locale. La rivendicazione 8 chiarisce che il raggiungimento della soglia di prossimit\u00e0 comprende una distanza tra la posizione geografica specificata del documento locale e quella del dispositivo mobile che supera una distanza soglia. La rivendicazione 9 indica che i dati di selezione mostrano che i risultati di ricerca che riferiscono documenti con posizioni in stretta prossimit\u00e0 alle posizioni dei dispositivi utente sono stati selezionati pi\u00f9 spesso di quelli riferiti a documenti con posizioni pi\u00f9 distanti.\n\nLa descrizione contempla diversi elementi che chiariscono il funzionamento del sistema. Un documento locale \u00e8 definito come un documento classificato come avente significato locale per posizioni geografiche particolari, determinato attraverso vari metodi: se il documento include un indirizzo, se i risultati di ricerca per il documento hanno un alto tasso di selezione da dispositivi utente in una determinata posizione rispetto a dispositivi esterni, o se il publisher ha specificato il documento come locale per una particolare posizione. L\u0027intento locale di una query pu\u00f2 essere esplicito, quando la query include una frase di posizione o altro identificatore geografico, o implicito, quando il comportamento osservato degli utenti indica un interesse locale: per esempio, per la query \"coffee shops\", il comportamento osservato potrebbe indicare che i risultati di ricerca che riferiscono documenti con posizioni in stretta prossimit\u00e0 alla posizione del dispositivo utente sono selezionati pi\u00f9 spesso di quelli che riferiscono documenti con posizioni pi\u00f9 distanti.\n\nLa descrizione contempla che la retrocessione di un documento locale distante dipende da condizioni multiple. Un documento locale \u00e8 considerato \"distante\" quando la posizione associata non soddisfa una soglia di prossimit\u00e0, che pu\u00f2 essere soddisfatta quando la posizione del documento locale e quella del dispositivo utente sono nella stessa regione geografica (ad esempio, lo stesso stato) o entro una distanza soglia (ad esempio, 100 miglia). La distanza massima di localit\u00e0 pu\u00f2 essere la stessa per tutti i documenti locali o dipendere dal tipo di documento locale: ad esempio, una distanza massima di localit\u00e0 per documenti locali appartenenti alla categoria ristoranti potrebbe essere inferiore a quella per documenti appartenenti alla categoria cliniche mediche.\n\nLa descrizione contempla che un documento distante pu\u00f2 essere retrocesso solo se esiste almeno uno tra: a) un altro documento locale con posizione entro una distanza soglia dalla posizione del dispositivo utente; b) un documento non locale con un punteggio di ricerca sufficientemente alto che soddisfa una soglia di retrocessione per documenti distanti. La formula di retrocessione contemplata nella descrizione \u00e8 Ss_demoted = Ss * DC * DCS, dove SS \u00e8 il punteggio di ricerca del documento locale idoneo alla retrocessione, DC \u00e8 il componente di retrocessione (valore inferiore a 1.0), e DCS \u00e8 il componente di scalatura della retrocessione basato su una funzione sigmoide dell\u0027intento locale. Secondo il grafico della Figura 3, per un intento di localit\u00e0 molto debole ci sar\u00e0 poca o nessuna retrocessione, ma man mano che il segnale di intento locale emerge, la retrocessione aumenter\u00e0 rapidamente.\n\nPer la SEO, questo potrebbe significare che documenti locali con posizioni distanti dall\u0027utente potrebbero essere penalizzati per query con intento locale implicito, anche se hanno punteggi elevati dovuti a traffico di ricerca e dati di log delle query. L\u0027esempio citato nella descrizione \u00e8 quello di una compagnia elettrica che prende il nome da Thomas Edison e ha traffico locale pesante in un grande stato: il suo sito web potrebbe essere classificato molto in alto a causa del volume di traffico dei suoi molti clienti, ma potrebbe essere di scarso interesse per un utente in altri stati che cerca informazioni su Thomas Edison la persona. Tuttavia, la protezione attraverso il punteggio indipendente dalla posizione suggerirebbe che documenti con rilevanza intrinseca elevata non verrebbero retrocessi anche se distanti.",
+  "wordCount": 989,
+  "datePublished": "2026-12-12T03:39:45.889351+00:00",
+  "dateModified": "2026-12-12T03:39:45.889351+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us20260339967a1/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Distance Based Search Ranking Demotion",
+    "identifier": "US20260339967A1",
+    "url": "https://patents.google.com/patent/US20260339967A1/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US20260339967A1</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; DOMANDA DI BREVETTO · US20260339967A1</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Retrocessione di documenti locali distanti nei risultati di ricerca</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Distance Based Search Ranking Demotion</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un metodo per retrocedere documenti locali quando la loro posizione geografica è troppo distante dall&#39;utente che effettua la ricerca. La retrocessione avviene solo per query con intento locale implicito, quando esistono alternative più vicine o documenti non locali con punteggio elevato, e il documento distante non ha un punteggio indipendente dalla posizione sufficientemente alto da giustificarne la conservazione in posizione elevata.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Google Search, risultati di ricerca locale</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">29 Ottobre 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2013-10-18</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Pending</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Ricerca locale</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★★☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">20</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La rivendicazione indipendente 1 copre un metodo che riceve una query e la posizione geografica del dispositivo mobile da cui proviene. Il sistema determina, sulla base di dati di selezione per la query, se una misura di intento locale per la query raggiunge una soglia che indica una specifica implicita di località. Riceve un insieme di documenti rilevanti per la query, che include un primo documento locale classificato come avente significato locale per una posizione geografica specificata, e un secondo documento con un punteggio di ricerca che soddisfa una soglia di retrocessione per documenti distanti. Il metodo determina se il primo documento locale è idoneo per un&#39;operazione di retrocessione basandosi su una misura di prossimità tra la posizione geografica del dispositivo mobile e la posizione geografica specificata per il documento locale. Quando la misura di intento locale raggiunge la soglia e la misura di prossimità raggiunge una soglia di prossimità, il sistema regola il punteggio di ricerca del primo documento locale per retrocederlo rispetto al secondo documento.</p>
+      <p>Le rivendicazioni dipendenti aggiungono dettagli rilevanti. La rivendicazione 2 specifica che i dati di selezione si basano sui risultati di ricerca per l&#39;insieme di documenti. La rivendicazione 3 indica che la misura di intento locale è memorizzata in un log di query che mappa le query inviate da dispositivi mobili alle azioni eseguite quando vengono presentati i risultati di ricerca. Le rivendicazioni 4 e 5 specificano che la regolazione del punteggio può avvenire scalando un valore di retrocessione in proporzione inversa alla misura di intento locale per la query, utilizzando una funzione sigmoide applicata alla misura di intento locale. La rivendicazione 6 introduce un punteggio di ricerca indipendente dalla posizione per il documento locale e una soglia di conservazione: il documento è idoneo alla retrocessione solo se il punteggio indipendente dalla posizione non raggiunge la soglia di conservazione. La rivendicazione 7 specifica che la soglia di prossimità può basarsi sul tipo di documento locale. La rivendicazione 8 chiarisce che il raggiungimento della soglia di prossimità comprende una distanza tra la posizione geografica specificata del documento locale e quella del dispositivo mobile che supera una distanza soglia. La rivendicazione 9 indica che i dati di selezione mostrano che i risultati di ricerca che riferiscono documenti con posizioni in stretta prossimità alle posizioni dei dispositivi utente sono stati selezionati più spesso di quelli riferiti a documenti con posizioni più distanti.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla diversi elementi che chiariscono il funzionamento del sistema. Un documento locale è definito come un documento classificato come avente significato locale per posizioni geografiche particolari, determinato attraverso vari metodi: se il documento include un indirizzo, se i risultati di ricerca per il documento hanno un alto tasso di selezione da dispositivi utente in una determinata posizione rispetto a dispositivi esterni, o se il publisher ha specificato il documento come locale per una particolare posizione. L&#39;intento locale di una query può essere esplicito, quando la query include una frase di posizione o altro identificatore geografico, o implicito, quando il comportamento osservato degli utenti indica un interesse locale: per esempio, per la query &#34;coffee shops&#34;, il comportamento osservato potrebbe indicare che i risultati di ricerca che riferiscono documenti con posizioni in stretta prossimità alla posizione del dispositivo utente sono selezionati più spesso di quelli che riferiscono documenti con posizioni più distanti.</p>
+      <p>La descrizione contempla che la retrocessione di un documento locale distante dipende da condizioni multiple. Un documento locale è considerato &#34;distante&#34; quando la posizione associata non soddisfa una soglia di prossimità, che può essere soddisfatta quando la posizione del documento locale e quella del dispositivo utente sono nella stessa regione geografica (ad esempio, lo stesso stato) o entro una distanza soglia (ad esempio, 100 miglia). La distanza massima di località può essere la stessa per tutti i documenti locali o dipendere dal tipo di documento locale: ad esempio, una distanza massima di località per documenti locali appartenenti alla categoria ristoranti potrebbe essere inferiore a quella per documenti appartenenti alla categoria cliniche mediche.</p>
+      <p>La descrizione contempla che un documento distante può essere retrocesso solo se esiste almeno uno tra: a) un altro documento locale con posizione entro una distanza soglia dalla posizione del dispositivo utente; b) un documento non locale con un punteggio di ricerca sufficientemente alto che soddisfa una soglia di retrocessione per documenti distanti. La formula di retrocessione contemplata nella descrizione è Ss_demoted = Ss * DC * DCS, dove SS è il punteggio di ricerca del documento locale idoneo alla retrocessione, DC è il componente di retrocessione (valore inferiore a 1.0), e DCS è il componente di scalatura della retrocessione basato su una funzione sigmoide dell&#39;intento locale. Secondo il grafico della Figura 3, per un intento di località molto debole ci sarà poca o nessuna retrocessione, ma man mano che il segnale di intento locale emerge, la retrocessione aumenterà rapidamente.</p>
+      <p>Per la SEO, questo potrebbe significare che documenti locali con posizioni distanti dall&#39;utente potrebbero essere penalizzati per query con intento locale implicito, anche se hanno punteggi elevati dovuti a traffico di ricerca e dati di log delle query. L&#39;esempio citato nella descrizione è quello di una compagnia elettrica che prende il nome da Thomas Edison e ha traffico locale pesante in un grande stato: il suo sito web potrebbe essere classificato molto in alto a causa del volume di traffico dei suoi molti clienti, ma potrebbe essere di scarso interesse per un utente in altri stati che cerca informazioni su Thomas Edison la persona. Tuttavia, la protezione attraverso il punteggio indipendente dalla posizione suggerirebbe che documenti con rilevanza intrinseca elevata non verrebbero retrocessi anche se distanti.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Si tratta di una domanda di brevetto (A1), non ancora concessa, e fa parte di una lunga catena di continuation della stessa famiglia, il che indica iterazioni successive dello stesso concetto piuttosto che protezioni indipendenti.</li>
+      <li>Il brevetto non dimostra che questo meccanismo sia attivo in Google Search, né fornisce indicazioni su quando o come potrebbe essere stato implementato in produzione.</li>
+      <li>La descrizione non specifica quali categorie di documenti locali siano effettivamente soggette a questo trattamento, né fornisce valori concreti per le soglie di distanza, prossimità o conservazione menzionate.</li>
+      <li>Non è chiaro come questo meccanismo interagisca con altri segnali di ranking locale o con i pacchetti di risultati locali (local pack) che appaiono separatamente nei risultati di ricerca.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Per siti con rilevanza locale forte ma limitata geograficamente, è prudente assicurarsi che il contenuto abbia anche valore informativo indipendente dalla posizione, in modo che il punteggio location-independent sia sufficientemente alto.</li>
+      <li class="pl-2">Siti locali che ambiscono a visibilità nazionale dovrebbero bilanciare i segnali di località (indirizzi, markup locale) con contenuti di valore più ampio che giustifichino la rilevanza anche per utenti distanti.</li>
+      <li class="pl-2">Per query con potenziale intento locale implicito, è utile considerare che la concorrenza potrebbe non venire solo da altri risultati locali nella stessa area, ma anche da contenuti non locali con alta autorità tematica.</li>
+      <li class="pl-2">Monitorare le performance di ranking per query generiche da diverse posizioni geografiche può rivelare pattern di visibilità che variano significativamente in base alla distanza dell&#39;utente.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">local document</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Un documento classificato come avente significato locale per una particolare posizione geografica, determinato attraverso presenza di indirizzo, pattern di selezione geograficamente concentrati, o specifica del publisher</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">local intent measure</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Una misura dell&#39;intento locale di una query, derivata dal comportamento osservato degli utenti che indica preferenza per risultati geograficamente vicini, anche quando la query non specifica esplicitamente una posizione</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">proximity measure</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Una misura della prossimità tra la posizione geografica del dispositivo utente e la posizione specificata per un documento locale, che può essere basata su distanza o su appartenenza a una stessa regione geografica</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">location-independent search score</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Un punteggio di rilevanza del documento rispetto alla query che non considera fattori di località, utilizzato per determinare se un documento locale distante ha sufficiente rilevanza intrinseca da evitare la retrocessione</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">distant document demotion threshold</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Una soglia di punteggio di ricerca che un documento non locale deve raggiungere per giustificare la retrocessione di un documento locale distante rispetto ad esso</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">selection data</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Dati che registrano le azioni degli utenti quando vengono presentati risultati di ricerca, utilizzati per determinare pattern di preferenza geografica nelle selezioni</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; FAMIGLIA BREVETTUALE</h2>
+    <p class="text-sm text-on-surface-variant mb-4">Pubblicazioni collegate per priorità. Una continuation estende la tutela dello stesso trovato: non è una prova indipendente.</p>
+    <div class="flex flex-col divide-y divide-outline-variant border-t border-b border-outline-variant">
+      <a href="/brevetti/us12724784b2/" class="py-3 flex items-baseline gap-4 group hover:bg-surface-container-lowest transition-colors">
+        <span class="text-sm font-mono text-white shrink-0 w-44">US12724784B2</span>
+        <span class="flex-1 text-sm text-on-surface-variant group-hover:text-primary-container">Retrocessione di documenti locali basata sulla distanza</span>
+        <span class="text-[10px] font-mono uppercase text-outline shrink-0">Continuation</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US20260339967A1/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 12 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>
