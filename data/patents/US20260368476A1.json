@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US20260368476A1",
+    "title": "Next Intent Content Targeting for Search Artificial Intelligence (AI) Assistant",
+    "abstract": "Techniques for generating a proxy phrase based on a user query. The system can include a first machine-learned model. The system can obtain a user query and process the user query to generate a plurality of subqueries. Additionally, the system can generate a plurality of search results based on the plurality subqueries. Moreover, the system can process, using the first machine-learned model, the plurality of search results to generate a first proxy phrase. Furthermore, the system can calculate, using the first machine-learned model and based on the plurality of search results, a ranking score for the first proxy phrase. Subsequently, the system can obtain from a content server and based on the ranking score, a first content item associated with the first proxy phrase.",
+    "claims": [
+      "1 . A computing system, comprising: one or more processors; and one or more non-transitory computer-readable media that collectively store: a first machine-learned model, wherein the first machine-learned model is configured to generate a proxy phrase; and instructions that, when executed by the one or more processors, cause the computing system to perform operations, the operations comprising: obtaining a user query, the user query being associated with a first category; processing, using the first machine-learned model, the user query to generate a plurality of subqueries, the plurality of subqueries being associated with subcategories of the first category; generating a plurality of search results based on the plurality subqueries; processing, using the first machine-learned model, the plurality of search results to generate a first proxy phrase; calculate, using the first machine-learned model and based on the plurality of search results, a ranking score for the first proxy phrase; and obtaining, from a content server and based on the ranking score, a first content item associated with the first proxy phrase.",
+      "2 . The computing system of claim 1 , the operations further comprising: processing, using an independent artificial intelligence (AI) model, the plurality of search results to generate a summarized version of the plurality of search results; and updating the ranking score, using the first machine-learned model, based on the summarized version of the plurality of search results.",
+      "3 . The computing system of claim 1 , the system further comprising an artificial intelligence (AI) search assistant configured to generate an answer to the user query, the operations further comprising: causing a presentation of the first content item with the answer on a display of a user device.",
+      "4 . The computing system of claim 3 , wherein the obtaining of the first content item is performed in parallel with generating the AI search assistant generating the answer to the user query.",
+      "5 . The computing system of claim 3 , the operations further comprising: processing, using the AI search assistant, the user query to generate an approximate answer; and calculating the ranking score based on a similarity between the first proxy phrase and the approximate answer.",
+      "6 . The computing system of claim 5 , wherein the first proxy phrase includes a plurality of words that are similar to words in the approximate answer.",
+      "7 . The computing system of claim 1 , wherein the first content item is not retrieved from the content server when the ranking score is below a threshold value.",
+      "8 . The computing system of claim 7 , wherein the ranking score is below a threshold value when the user query is a non-commercial query.",
+      "9 . The computing system of claim 1 , the operations further comprising: obtaining a search result for each of the subcategories of the first category to generate the plurality of search results; and generating a plurality of keywords based on an analysis of the plurality of search results.",
+      "10 . The computing system of claim 9 , wherein the plurality of keywords is based on a summary of key points associated with the search result for each of the subcategories of the first category.",
+      "11 . The computing system of claim 9 , the operations further comprising: calculating the ranking score for the first proxy phrase based on the plurality of keywords.",
+      "12 . The computing system of claim 1 , the operations further comprising: processing, using the first machine-learned model, the plurality of search results to generate a second proxy phrase when the ranking score exceeds a threshold value, and wherein the first content item is also based on the second proxy phrase.",
+      "13 . The computing system of claim 12 , the operations further comprising: obtaining, from the content server, a second content item associated with the second proxy phrase.",
+      "14 . The computing system of claim 1 , wherein the first machine-learned model is trained using a plurality of large language models.",
+      "15 . The computing system of claim 1 , the operations further comprising: obtaining user information and contextual information associated with the user query, the contextual information including a previous query; and processing, using the first machine-learned model, the user information, the contextual information, and the plurality of search results to generate the first proxy phrase.",
+      "16 . The computing system of claim 1 , the operations further comprising: processing, using the first machine-learned model, the user query to determine whether the user query is associated with a product or a service; and in response to the determination that the user query is associated with a product or a service, generating the first proxy phrase.",
+      "17 . The computing system of claim 1 , the operations further comprising: processing, using the first machine-learned model, the user query to determine whether the user query is associated with a product or a service, and generating an answer to the user query, wherein the answer does not include a link to a product or service when determined that the user query is not associated with a product or service.",
+      "18 . A computer-implemented method for generating a final answer to a first query, the method comprising: obtaining a user query, the user query being associated with a first category; processing, using a first machine-learned model, the user query to generate a plurality of subqueries, the plurality of subqueries being associated with subcategories of the first category; generating a plurality of search results based on the plurality subqueries; processing, using the first machine-learned model, the plurality of search results to generate a first proxy phrase; calculating, using the first machine-learned model and based on the plurality of search results, a ranking score for the first proxy phrase; and obtaining, from a content server and based on the ranking score, a first content item associated with the first proxy phrase.",
+      "19 . The method of claim 18 , wherein the obtaining of the first content item is performed in parallel to generating an answer to the user query.",
+      "20 . The method of claim 19 , the method further comprises: processing, using an AI search assistant, the user query to generate an approximate answer; and calculating the ranking score based on a similarity between the first proxy phrase and the approximate answer.",
+      "21 . One or more non-transitory computer-readable media that collectively store instructions that, when executed by one or more processors, cause a computing system to perform operations, the operations comprise: obtaining a user query, the user query being associated with a first category; processing, using the first machine-learned model, the user query to generate a plurality of subqueries, the plurality of subqueries being associated with subcategories of the first category; generating a plurality of search results based on the plurality subqueries; processing, using the first machine-learned model, the plurality of search results to generate a first proxy phrase; calculate, using the first machine-learned model and based on the plurality of search results, a ranking score for the first proxy phrase; and obtaining, from a content server and based on the ranking score, a first content item associated with the first proxy phrase."
+    ],
+    "independent_claims": [
+      "1 . A computing system, comprising: one or more processors; and one or more non-transitory computer-readable media that collectively store: a first machine-learned model, wherein the first machine-learned model is configured to generate a proxy phrase; and instructions that, when executed by the one or more processors, cause the computing system to perform operations, the operations comprising: obtaining a user query, the user query being associated with a first category; processing, using the first machine-learned model, the user query to generate a plurality of subqueries, the plurality of subqueries being associated with subcategories of the first category; generating a plurality of search results based on the plurality subqueries; processing, using the first machine-learned model, the plurality of search results to generate a first proxy phrase; calculate, using the first machine-learned model and based on the plurality of search results, a ranking score for the first proxy phrase; and obtaining, from a content server and based on the ranking score, a first content item associated with the first proxy phrase.",
+      "18 . A computer-implemented method for generating a final answer to a first query, the method comprising: obtaining a user query, the user query being associated with a first category; processing, using a first machine-learned model, the user query to generate a plurality of subqueries, the plurality of subqueries being associated with subcategories of the first category; generating a plurality of search results based on the plurality subqueries; processing, using the first machine-learned model, the plurality of search results to generate a first proxy phrase; calculating, using the first machine-learned model and based on the plurality of search results, a ranking score for the first proxy phrase; and obtaining, from a content server and based on the ranking score, a first content item associated with the first proxy phrase.",
+      "21 . One or more non-transitory computer-readable media that collectively store instructions that, when executed by one or more processors, cause a computing system to perform operations, the operations comprise: obtaining a user query, the user query being associated with a first category; processing, using the first machine-learned model, the user query to generate a plurality of subqueries, the plurality of subqueries being associated with subcategories of the first category; generating a plurality of search results based on the plurality subqueries; processing, using the first machine-learned model, the plurality of search results to generate a first proxy phrase; calculate, using the first machine-learned model and based on the plurality of search results, a ranking score for the first proxy phrase; and obtaining, from a content server and based on the ranking score, a first content item associated with the first proxy phrase."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Vincent Leroy",
+      "Dorothea Wiesmann Rothuizen",
+      "Dan Beat Kluser",
+      "Stefan Postavaru",
+      "Witold Zbigniew Slowinski",
+      "Gokhan Mergen",
+      "Kumar Avinava Dubey",
+      "Michael James Boratko",
+      "Sai Meher Karthik Duddu",
+      "James Kuczmarski Johnsrud",
+      "Iftekhar Naim",
+      "Siddhant Mittal",
+      "Baixu Chen"
+    ],
+    "priority_date": "2025-05-16",
+    "filing_date": "2026-04-17",
+    "publication_date": "2026-11-19",
+    "status": "Pending",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/90",
+      "G06F16/95",
+      "G06F16/953",
+      "G06F16/9532",
+      "G06N3/00",
+      "G06N3/02",
+      "G06N3/04",
+      "G06N3/042",
+      "G06F16/20",
+      "G06F16/24",
+      "G06F16/245",
+      "G06F16/2457",
+      "G06F16/24578",
+      "G06F16/9535",
+      "G06N3/0475"
+    ],
+    "family": [
+      {
+        "number": "EP4841465A1",
+        "relation": null,
+        "direction": "priority",
+        "title": "Next intent content targeting for search artificial intelligence (ai) assistant"
+      }
+    ],
+    "cited_by_count": 0
+  },
+  "analysis": {
+    "title_it": "Generazione di proxy phrase per targeting pubblicitario in assistenti AI di ricerca",
+    "summary": "Il brevetto descrive un sistema che genera 'proxy phrase' (frasi proxy) a partire da query utente e risposte preliminari di un assistente AI di ricerca. Un primo modello machine-learned traduce risposte lunghe in keyword simili a query per recuperare contenuti pubblicitari rilevanti, mentre un secondo modello converte i contenuti pubblicitari in testo nativo da integrare nelle risposte AI. L'obiettivo è inserire contenuti sponsorizzati in modo fluido nelle risposte generate dall'AI, riducendo la 'ad blindness' e mantenendo la rilevanza.",
+    "theme": "selezione_fonti_ai",
+    "seo_relevance": 3,
+    "scope": "Assistente AI di ricerca, contenuti sponsorizzati",
+    "what_it_claims": "La rivendicazione indipendente 1 copre un sistema computazionale che include un primo modello machine-learned configurato per generare una proxy phrase. Il sistema ottiene una user query associata a una prima categoria, processa la query usando il primo modello per generare una pluralità di subquery associate a sottocategorie della prima categoria, genera una pluralità di risultati di ricerca basati sulle subquery, processa i risultati usando il primo modello per generare una prima proxy phrase, calcola un ranking score per la proxy phrase basandosi sui risultati di ricerca, e ottiene da un content server un primo content item associato alla proxy phrase in base al ranking score.\n\nLa rivendicazione 2 contempla l'uso di un modello AI indipendente per generare una versione riassunta dei risultati di ricerca e aggiornare il ranking score basandosi su questa versione riassunta. La rivendicazione 3 introduce un AI search assistant configurato per generare una risposta alla user query e causare la presentazione del content item insieme alla risposta su un display. La rivendicazione 4 specifica che l'ottenimento del content item è eseguito in parallelo con la generazione della risposta da parte dell'AI search assistant. La rivendicazione 5 descrive il processamento della user query per generare una 'approximate answer' e il calcolo del ranking score basato sulla similarità tra la proxy phrase e l'approximate answer. La rivendicazione 6 specifica che la proxy phrase include una pluralità di parole simili a quelle nell'approximate answer.\n\nLa rivendicazione 7 stabilisce che il content item non viene recuperato quando il ranking score è sotto un valore soglia. La rivendicazione 8 chiarisce che il ranking score è sotto soglia quando la user query è una 'non-commercial query'. Le rivendicazioni 9-11 descrivono l'ottenimento di un risultato di ricerca per ciascuna sottocategoria, la generazione di una pluralità di keyword basate sull'analisi dei risultati, e il calcolo del ranking score basato su queste keyword. La rivendicazione 12 contempla la generazione di una seconda proxy phrase quando il ranking score supera una soglia, con il content item basato anche su questa seconda phrase. La rivendicazione 14 specifica che il primo modello è addestrato usando una pluralità di large language models. La rivendicazione 15 copre l'ottenimento di user information e contextual information (inclusa una previous query) e il loro processamento insieme ai risultati per generare la proxy phrase. Le rivendicazioni 16-17 descrivono la determinazione se la query è associata a un prodotto o servizio e la generazione della proxy phrase solo in risposta positiva.",
+    "seo_reading": "La descrizione contempla un sistema di 'double translation' in cui un primo modello traduce risposte lunghe (long-form content, preliminary response, full answer) in proxy phrase simili a query per il matching pubblicitario, mentre un secondo modello traduce i content item in testo nativo da integrare nelle risposte AI. La descrizione menziona che le proxy phrase possono includere 'less than six keywords' che catturano l'intento utente in modo granulare e privacy-safe. Il sistema contempla l'uso di contextual information che include user information, previous search context, location, preferences come segnali per personalizzare l'esperienza.\n\nLa descrizione contempla che il processo può essere ottimizzato per latenza usando 'instruction tuning' e 'parallel processing'. Vengono menzionati filtri per 'brand safety' e 'consistency checks' per assicurare un posizionamento naturale dei contenuti sponsorizzati. La descrizione contempla che il sistema può determinare 'commercial intent' di una query basandosi su uno score associato alla generazione delle proxy phrase: quando lo score è sotto una soglia, il sistema bypassa l'apertura di un content item e presenta una risposta senza link embedded.\n\nLa descrizione contempla esempi specifici: per una query su 'recipe for a healthy vegetable juice', il sistema potrebbe generare subquery su ingredienti, informazioni nutrizionali, e shopping, producendo proxy phrase come 'best vegetables for juicing' per recuperare contenuti pubblicitari rilevanti. Per una query su 'how many tennis balls can fit in a trunk', il sistema genera subquery su dimensioni delle palline e del bagagliaio. La descrizione menziona che il secondo modello può convertire content item (text ads, shopping ads, image content, video content) in formati nativi che si integrano fluidamente nelle risposte AI, riducendo la 'ad blindness'.\n\nPer la SEO, questo potrebbe significare che i contenuti sponsorizzati nelle risposte AI potrebbero non essere selezionati direttamente dalla query originale dell'utente, ma da proxy phrase generate analizzando risultati di ricerca e sottocategorie dell'intento. Questo potrebbe rendere meno prevedibile quali contenuti pubblicitari vengono mostrati per una data query. Il sistema contempla che contenuti con chiara rilevanza commerciale e allineamento con le sottocategorie dell'intento potrebbero avere maggiori probabilità di essere selezionati. Tuttavia, la descrizione non specifica quali metriche o segnali specifici determinano il ranking score oltre alla similarità con l'approximate answer e l'analisi dei risultati di ricerca.",
+    "limits": [
+      "Il brevetto è una domanda pendente (US20260368476A1), non ancora concessa, e non dimostra che questo sistema sia attivo in Google Search o in altri prodotti Google.",
+      "Il brevetto non specifica quali segnali o metriche precise determinano il ranking score delle proxy phrase oltre alla similarità con l'approximate answer e l'analisi generica dei risultati di ricerca.",
+      "La descrizione non chiarisce come il sistema distingua query commerciali da non commerciali né quale soglia specifica viene usata per il ranking score.",
+      "Il brevetto non dimostra come questo sistema interagisca con i risultati di ricerca organici tradizionali o con altre forme di contenuti sponsorizzati già presenti nei sistemi di ricerca."
+    ],
+    "implications": [
+      "Mantenere contenuti che rispondano chiaramente a intenti specifici e sottocategorie di un topic ampio, poiché il sistema contemplato genera subquery per sottocategorie prima di selezionare contenuti.",
+      "Assicurarsi che contenuti commerciali (prodotti, servizi) siano descritti con terminologia chiara e keyword rilevanti che potrebbero emergere da analisi di risultati di ricerca su sottocategorie dell'intento.",
+      "Considerare che la rilevanza per risposte AI potrebbe dipendere da come i contenuti si allineano con riassunti e sintesi di informazioni su un topic, non solo dalla query letterale dell'utente.",
+      "Monitorare come i contenuti appaiono in contesti di risposte AI e sintesi, poiché il sistema contemplato mira a integrare contenuti sponsorizzati in modo nativo in risposte lunghe generate dall'AI."
+    ],
+    "key_terms": [
+      {
+        "term": "proxy phrase",
+        "explanation": "Una o più parole generate da un modello machine-learned che rappresentano collettivamente l'intento di una frase di input, spesso differendo dalla frase originale in ordine, completezza o formulazione, usate per recuperare contenuti pubblicitari rilevanti."
+      },
+      {
+        "term": "double translation",
+        "explanation": "Processo in cui un primo modello traduce risposte AI lunghe in proxy phrase simili a query per il matching pubblicitario, e un secondo modello traduce i content item pubblicitari in testo nativo da integrare nelle risposte AI."
+      },
+      {
+        "term": "approximate answer",
+        "explanation": "Una risposta iniziale, parziale o preliminare generata dall'AI search assistant prima della risposta completa, usata per generare proxy phrase e calcolare ranking score."
+      },
+      {
+        "term": "ranking score",
+        "explanation": "Punteggio calcolato dal primo modello per valutare la qualità, rilevanza o intento commerciale di una proxy phrase generata, basato sui risultati di ricerca e sulla similarità con l'approximate answer, usato per decidere se recuperare un content item."
+      },
+      {
+        "term": "ad blindness",
+        "explanation": "Fenomeno per cui gli utenti ignorano consapevolmente o inconsapevolmente contenuti pubblicitari che appaiono come tipici annunci sponsorizzati, che il sistema mira a ridurre integrando contenuti in modo nativo nelle risposte AI."
+      },
+      {
+        "term": "subqueries",
+        "explanation": "Pluralità di query generate dal primo modello a partire dalla user query originale, associate a sottocategorie della categoria principale della query, usate per ottenere risultati di ricerca più specifici."
+      },
+      {
+        "term": "content server",
+        "explanation": "Server (ad backend server) da cui il sistema ottiene content item pubblicitari associati alle proxy phrase generate, basandosi sul ranking score."
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-13T02:12:35.906504Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.13040724
+}

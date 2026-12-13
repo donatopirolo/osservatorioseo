@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US20260368476A1: Generazione di proxy phrase per targeting pubblicitario in assistenti AI di ricerca — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un sistema che genera &#39;proxy phrase&#39; (frasi proxy) a partire da query utente e risposte preliminari di un assistente AI di ricerca. Un primo modello machine-learned traduce risposte lunghe in keyword simili a query per recuperare contenuti pubblicitari rilevanti, mentre un secon" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us20260368476a1/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US20260368476A1: Generazione di proxy phrase per targeting pubblicitario in assistenti AI di ricerca — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un sistema che genera &#39;proxy phrase&#39; (frasi proxy) a partire da query utente e risposte preliminari di un assistente AI di ricerca. Un primo modello machine-learned traduce risposte lunghe in keyword simili a query per recuperare contenuti pubblicitari rilevanti, mentre un secon" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us20260368476a1/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US20260368476A1",
+      "item": "https://www.osservatorioseo.com/brevetti/us20260368476a1/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US20260368476A1: Generazione di proxy phrase per targeting pubblicitario in assistenti AI di ricerca",
+  "description": "Il brevetto descrive un sistema che genera \u0027proxy phrase\u0027 (frasi proxy) a partire da query utente e risposte preliminari di un assistente AI di ricerca. Un primo modello machine-learned traduce risposte lunghe in keyword simili a query per recuperare contenuti pubblicitari rilevanti, mentre un secondo modello converte i contenuti pubblicitari in testo nativo da integrare nelle risposte AI. L\u0027obiettivo \u00e8 inserire contenuti sponsorizzati in modo fluido nelle risposte generate dall\u0027AI, riducendo la \u0027ad blindness\u0027 e mantenendo la rilevanza.",
+  "articleBody": "Il brevetto descrive un sistema che genera \u0027proxy phrase\u0027 (frasi proxy) a partire da query utente e risposte preliminari di un assistente AI di ricerca. Un primo modello machine-learned traduce risposte lunghe in keyword simili a query per recuperare contenuti pubblicitari rilevanti, mentre un secondo modello converte i contenuti pubblicitari in testo nativo da integrare nelle risposte AI. L\u0027obiettivo \u00e8 inserire contenuti sponsorizzati in modo fluido nelle risposte generate dall\u0027AI, riducendo la \u0027ad blindness\u0027 e mantenendo la rilevanza.\n\nLa rivendicazione indipendente 1 copre un sistema computazionale che include un primo modello machine-learned configurato per generare una proxy phrase. Il sistema ottiene una user query associata a una prima categoria, processa la query usando il primo modello per generare una pluralit\u00e0 di subquery associate a sottocategorie della prima categoria, genera una pluralit\u00e0 di risultati di ricerca basati sulle subquery, processa i risultati usando il primo modello per generare una prima proxy phrase, calcola un ranking score per la proxy phrase basandosi sui risultati di ricerca, e ottiene da un content server un primo content item associato alla proxy phrase in base al ranking score.\n\nLa rivendicazione 2 contempla l\u0027uso di un modello AI indipendente per generare una versione riassunta dei risultati di ricerca e aggiornare il ranking score basandosi su questa versione riassunta. La rivendicazione 3 introduce un AI search assistant configurato per generare una risposta alla user query e causare la presentazione del content item insieme alla risposta su un display. La rivendicazione 4 specifica che l\u0027ottenimento del content item \u00e8 eseguito in parallelo con la generazione della risposta da parte dell\u0027AI search assistant. La rivendicazione 5 descrive il processamento della user query per generare una \u0027approximate answer\u0027 e il calcolo del ranking score basato sulla similarit\u00e0 tra la proxy phrase e l\u0027approximate answer. La rivendicazione 6 specifica che la proxy phrase include una pluralit\u00e0 di parole simili a quelle nell\u0027approximate answer.\n\nLa rivendicazione 7 stabilisce che il content item non viene recuperato quando il ranking score \u00e8 sotto un valore soglia. La rivendicazione 8 chiarisce che il ranking score \u00e8 sotto soglia quando la user query \u00e8 una \u0027non-commercial query\u0027. Le rivendicazioni 9-11 descrivono l\u0027ottenimento di un risultato di ricerca per ciascuna sottocategoria, la generazione di una pluralit\u00e0 di keyword basate sull\u0027analisi dei risultati, e il calcolo del ranking score basato su queste keyword. La rivendicazione 12 contempla la generazione di una seconda proxy phrase quando il ranking score supera una soglia, con il content item basato anche su questa seconda phrase. La rivendicazione 14 specifica che il primo modello \u00e8 addestrato usando una pluralit\u00e0 di large language models. La rivendicazione 15 copre l\u0027ottenimento di user information e contextual information (inclusa una previous query) e il loro processamento insieme ai risultati per generare la proxy phrase. Le rivendicazioni 16-17 descrivono la determinazione se la query \u00e8 associata a un prodotto o servizio e la generazione della proxy phrase solo in risposta positiva.\n\nLa descrizione contempla un sistema di \u0027double translation\u0027 in cui un primo modello traduce risposte lunghe (long-form content, preliminary response, full answer) in proxy phrase simili a query per il matching pubblicitario, mentre un secondo modello traduce i content item in testo nativo da integrare nelle risposte AI. La descrizione menziona che le proxy phrase possono includere \u0027less than six keywords\u0027 che catturano l\u0027intento utente in modo granulare e privacy-safe. Il sistema contempla l\u0027uso di contextual information che include user information, previous search context, location, preferences come segnali per personalizzare l\u0027esperienza.\n\nLa descrizione contempla che il processo pu\u00f2 essere ottimizzato per latenza usando \u0027instruction tuning\u0027 e \u0027parallel processing\u0027. Vengono menzionati filtri per \u0027brand safety\u0027 e \u0027consistency checks\u0027 per assicurare un posizionamento naturale dei contenuti sponsorizzati. La descrizione contempla che il sistema pu\u00f2 determinare \u0027commercial intent\u0027 di una query basandosi su uno score associato alla generazione delle proxy phrase: quando lo score \u00e8 sotto una soglia, il sistema bypassa l\u0027apertura di un content item e presenta una risposta senza link embedded.\n\nLa descrizione contempla esempi specifici: per una query su \u0027recipe for a healthy vegetable juice\u0027, il sistema potrebbe generare subquery su ingredienti, informazioni nutrizionali, e shopping, producendo proxy phrase come \u0027best vegetables for juicing\u0027 per recuperare contenuti pubblicitari rilevanti. Per una query su \u0027how many tennis balls can fit in a trunk\u0027, il sistema genera subquery su dimensioni delle palline e del bagagliaio. La descrizione menziona che il secondo modello pu\u00f2 convertire content item (text ads, shopping ads, image content, video content) in formati nativi che si integrano fluidamente nelle risposte AI, riducendo la \u0027ad blindness\u0027.\n\nPer la SEO, questo potrebbe significare che i contenuti sponsorizzati nelle risposte AI potrebbero non essere selezionati direttamente dalla query originale dell\u0027utente, ma da proxy phrase generate analizzando risultati di ricerca e sottocategorie dell\u0027intento. Questo potrebbe rendere meno prevedibile quali contenuti pubblicitari vengono mostrati per una data query. Il sistema contempla che contenuti con chiara rilevanza commerciale e allineamento con le sottocategorie dell\u0027intento potrebbero avere maggiori probabilit\u00e0 di essere selezionati. Tuttavia, la descrizione non specifica quali metriche o segnali specifici determinano il ranking score oltre alla similarit\u00e0 con l\u0027approximate answer e l\u0027analisi dei risultati di ricerca.",
+  "wordCount": 845,
+  "datePublished": "2026-12-13T02:12:35.906504+00:00",
+  "dateModified": "2026-12-13T02:12:35.906504+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us20260368476a1/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Next Intent Content Targeting for Search Artificial Intelligence (AI) Assistant",
+    "identifier": "US20260368476A1",
+    "url": "https://patents.google.com/patent/US20260368476A1/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US20260368476A1</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; DOMANDA DI BREVETTO · US20260368476A1</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Generazione di proxy phrase per targeting pubblicitario in assistenti AI di ricerca</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Next Intent Content Targeting for Search Artificial Intelligence (AI) Assistant</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un sistema che genera &#39;proxy phrase&#39; (frasi proxy) a partire da query utente e risposte preliminari di un assistente AI di ricerca. Un primo modello machine-learned traduce risposte lunghe in keyword simili a query per recuperare contenuti pubblicitari rilevanti, mentre un secondo modello converte i contenuti pubblicitari in testo nativo da integrare nelle risposte AI. L&#39;obiettivo è inserire contenuti sponsorizzati in modo fluido nelle risposte generate dall&#39;AI, riducendo la &#39;ad blindness&#39; e mantenendo la rilevanza.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Assistente AI di ricerca, contenuti sponsorizzati</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">19 Novembre 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2025-05-16</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Pending</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Risposte AI in Search: sintesi e scelta delle fonti</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">21</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La rivendicazione indipendente 1 copre un sistema computazionale che include un primo modello machine-learned configurato per generare una proxy phrase. Il sistema ottiene una user query associata a una prima categoria, processa la query usando il primo modello per generare una pluralità di subquery associate a sottocategorie della prima categoria, genera una pluralità di risultati di ricerca basati sulle subquery, processa i risultati usando il primo modello per generare una prima proxy phrase, calcola un ranking score per la proxy phrase basandosi sui risultati di ricerca, e ottiene da un content server un primo content item associato alla proxy phrase in base al ranking score.</p>
+      <p>La rivendicazione 2 contempla l&#39;uso di un modello AI indipendente per generare una versione riassunta dei risultati di ricerca e aggiornare il ranking score basandosi su questa versione riassunta. La rivendicazione 3 introduce un AI search assistant configurato per generare una risposta alla user query e causare la presentazione del content item insieme alla risposta su un display. La rivendicazione 4 specifica che l&#39;ottenimento del content item è eseguito in parallelo con la generazione della risposta da parte dell&#39;AI search assistant. La rivendicazione 5 descrive il processamento della user query per generare una &#39;approximate answer&#39; e il calcolo del ranking score basato sulla similarità tra la proxy phrase e l&#39;approximate answer. La rivendicazione 6 specifica che la proxy phrase include una pluralità di parole simili a quelle nell&#39;approximate answer.</p>
+      <p>La rivendicazione 7 stabilisce che il content item non viene recuperato quando il ranking score è sotto un valore soglia. La rivendicazione 8 chiarisce che il ranking score è sotto soglia quando la user query è una &#39;non-commercial query&#39;. Le rivendicazioni 9-11 descrivono l&#39;ottenimento di un risultato di ricerca per ciascuna sottocategoria, la generazione di una pluralità di keyword basate sull&#39;analisi dei risultati, e il calcolo del ranking score basato su queste keyword. La rivendicazione 12 contempla la generazione di una seconda proxy phrase quando il ranking score supera una soglia, con il content item basato anche su questa seconda phrase. La rivendicazione 14 specifica che il primo modello è addestrato usando una pluralità di large language models. La rivendicazione 15 copre l&#39;ottenimento di user information e contextual information (inclusa una previous query) e il loro processamento insieme ai risultati per generare la proxy phrase. Le rivendicazioni 16-17 descrivono la determinazione se la query è associata a un prodotto o servizio e la generazione della proxy phrase solo in risposta positiva.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla un sistema di &#39;double translation&#39; in cui un primo modello traduce risposte lunghe (long-form content, preliminary response, full answer) in proxy phrase simili a query per il matching pubblicitario, mentre un secondo modello traduce i content item in testo nativo da integrare nelle risposte AI. La descrizione menziona che le proxy phrase possono includere &#39;less than six keywords&#39; che catturano l&#39;intento utente in modo granulare e privacy-safe. Il sistema contempla l&#39;uso di contextual information che include user information, previous search context, location, preferences come segnali per personalizzare l&#39;esperienza.</p>
+      <p>La descrizione contempla che il processo può essere ottimizzato per latenza usando &#39;instruction tuning&#39; e &#39;parallel processing&#39;. Vengono menzionati filtri per &#39;brand safety&#39; e &#39;consistency checks&#39; per assicurare un posizionamento naturale dei contenuti sponsorizzati. La descrizione contempla che il sistema può determinare &#39;commercial intent&#39; di una query basandosi su uno score associato alla generazione delle proxy phrase: quando lo score è sotto una soglia, il sistema bypassa l&#39;apertura di un content item e presenta una risposta senza link embedded.</p>
+      <p>La descrizione contempla esempi specifici: per una query su &#39;recipe for a healthy vegetable juice&#39;, il sistema potrebbe generare subquery su ingredienti, informazioni nutrizionali, e shopping, producendo proxy phrase come &#39;best vegetables for juicing&#39; per recuperare contenuti pubblicitari rilevanti. Per una query su &#39;how many tennis balls can fit in a trunk&#39;, il sistema genera subquery su dimensioni delle palline e del bagagliaio. La descrizione menziona che il secondo modello può convertire content item (text ads, shopping ads, image content, video content) in formati nativi che si integrano fluidamente nelle risposte AI, riducendo la &#39;ad blindness&#39;.</p>
+      <p>Per la SEO, questo potrebbe significare che i contenuti sponsorizzati nelle risposte AI potrebbero non essere selezionati direttamente dalla query originale dell&#39;utente, ma da proxy phrase generate analizzando risultati di ricerca e sottocategorie dell&#39;intento. Questo potrebbe rendere meno prevedibile quali contenuti pubblicitari vengono mostrati per una data query. Il sistema contempla che contenuti con chiara rilevanza commerciale e allineamento con le sottocategorie dell&#39;intento potrebbero avere maggiori probabilità di essere selezionati. Tuttavia, la descrizione non specifica quali metriche o segnali specifici determinano il ranking score oltre alla similarità con l&#39;approximate answer e l&#39;analisi dei risultati di ricerca.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto è una domanda pendente (US20260368476A1), non ancora concessa, e non dimostra che questo sistema sia attivo in Google Search o in altri prodotti Google.</li>
+      <li>Il brevetto non specifica quali segnali o metriche precise determinano il ranking score delle proxy phrase oltre alla similarità con l&#39;approximate answer e l&#39;analisi generica dei risultati di ricerca.</li>
+      <li>La descrizione non chiarisce come il sistema distingua query commerciali da non commerciali né quale soglia specifica viene usata per il ranking score.</li>
+      <li>Il brevetto non dimostra come questo sistema interagisca con i risultati di ricerca organici tradizionali o con altre forme di contenuti sponsorizzati già presenti nei sistemi di ricerca.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Mantenere contenuti che rispondano chiaramente a intenti specifici e sottocategorie di un topic ampio, poiché il sistema contemplato genera subquery per sottocategorie prima di selezionare contenuti.</li>
+      <li class="pl-2">Assicurarsi che contenuti commerciali (prodotti, servizi) siano descritti con terminologia chiara e keyword rilevanti che potrebbero emergere da analisi di risultati di ricerca su sottocategorie dell&#39;intento.</li>
+      <li class="pl-2">Considerare che la rilevanza per risposte AI potrebbe dipendere da come i contenuti si allineano con riassunti e sintesi di informazioni su un topic, non solo dalla query letterale dell&#39;utente.</li>
+      <li class="pl-2">Monitorare come i contenuti appaiono in contesti di risposte AI e sintesi, poiché il sistema contemplato mira a integrare contenuti sponsorizzati in modo nativo in risposte lunghe generate dall&#39;AI.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">proxy phrase</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Una o più parole generate da un modello machine-learned che rappresentano collettivamente l&#39;intento di una frase di input, spesso differendo dalla frase originale in ordine, completezza o formulazione, usate per recuperare contenuti pubblicitari rilevanti.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">double translation</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Processo in cui un primo modello traduce risposte AI lunghe in proxy phrase simili a query per il matching pubblicitario, e un secondo modello traduce i content item pubblicitari in testo nativo da integrare nelle risposte AI.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">approximate answer</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Una risposta iniziale, parziale o preliminare generata dall&#39;AI search assistant prima della risposta completa, usata per generare proxy phrase e calcolare ranking score.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">ranking score</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Punteggio calcolato dal primo modello per valutare la qualità, rilevanza o intento commerciale di una proxy phrase generata, basato sui risultati di ricerca e sulla similarità con l&#39;approximate answer, usato per decidere se recuperare un content item.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">ad blindness</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Fenomeno per cui gli utenti ignorano consapevolmente o inconsapevolmente contenuti pubblicitari che appaiono come tipici annunci sponsorizzati, che il sistema mira a ridurre integrando contenuti in modo nativo nelle risposte AI.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">subqueries</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Pluralità di query generate dal primo modello a partire dalla user query originale, associate a sottocategorie della categoria principale della query, usate per ottenere risultati di ricerca più specifici.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">content server</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Server (ad backend server) da cui il sistema ottiene content item pubblicitari associati alle proxy phrase generate, basandosi sul ranking score.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; FAMIGLIA BREVETTUALE</h2>
+    <p class="text-sm text-on-surface-variant mb-4">Pubblicazioni collegate per priorità. Una continuation estende la tutela dello stesso trovato: non è una prova indipendente.</p>
+    <div class="flex flex-col divide-y divide-outline-variant border-t border-b border-outline-variant">
+      <a href="https://patents.google.com/patent/EP4841465A1/en" rel="nofollow noopener" target="_blank" class="py-3 flex items-baseline gap-4 group hover:bg-surface-container-lowest transition-colors">
+        <span class="text-sm font-mono text-white shrink-0 w-44">EP4841465A1</span>
+        <span class="flex-1 text-sm text-on-surface-variant group-hover:text-primary-container">Next intent content targeting for search artificial intelligence (ai) assistant</span>
+        <span class="text-[10px] font-mono uppercase text-outline shrink-0">Google Patents</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US20260368476A1/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 13 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>
