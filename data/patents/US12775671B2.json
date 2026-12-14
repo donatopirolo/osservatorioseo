@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US12775671B2",
+    "title": "Fine-tuning large language model(s) using reinforcement learning with search engine feedback",
+    "abstract": "Various implementations are directed towards fine-tuning a large language model (LLM) using search engine feedback (e.g., responsive content generated based on a reference source material such as a set of search engine results). Additionally or alternatively, a supervision signal can be generated based on comparing search engine conditioned LLM output with unconditioned LLM output. In many implementations, the supervision signal(s) can be used in training a reward model using reinforcement learning, where the trained reward model can be used in fine-tuning the LLM.",
+    "claims": [
+      "1 . A method implemented by one or more processors, the method comprising: identifying an instance of natural language (NL) based input; processing the instance of NL based input using a large language model (LLM) to generate raw LLM output, where the raw LLM output is NL based output that is responsive to the NL based input; generating an instance of conditioned NL input that includes the NL based input and that includes responsive content that is determined to be responsive to the NL based input; processing the instance of conditioned NL input using the LLM to generate an instance of conditioned output, where the instance of conditioned output is NL based output; generating a supervision signal based on the raw LLM output and the conditioned output; and fine-tuning the LLM based on the supervision signal.",
+      "2 . The method of claim 1 , wherein fine-tuning the LLM based on the supervision signal comprises: training a reward model based on the supervision signal; and using the trained reward model in fine-tuning the LLM using reinforcement learning techniques.",
+      "3 . The method of claim 2 , wherein training the reward model based on the supervision signal comprises: processing the raw LLM output and the conditioned output using the reward model to generate a predicted reward; generating a predicted loss based on processing the supervision signal and the predicted reward, wherein the supervision signal indicates a preference for the conditioned output over the raw LLM output; and updating one or more portions of the reward model based on the predicted loss.",
+      "4 . The method of claim 3 , wherein generating the instance of conditioned NL input comprises: identifying a set of search engine results, wherein respective search engine results, in the set of search engine results, are responsive to the instance of NL based input; and generating the instance of conditioned NL input based on the set of search engine results and the instance of NL based input.",
+      "5 . The method of claim 3 , wherein the raw LLM output includes at least (1) a first instance of raw LLM output that is NL output responsive to the NL based input, and (2) a second instance of raw LLM output that is NL output responsive to the NL based input, and wherein generating the instance of conditioned NL input comprises: identifying a set of search engine results, where respective search engine results, in the set of search engine results, are responsive to the instance of NL based input; and generating the instance of conditioned NL input based on the set of search engine results, the first instance of raw LLM output, and the second instance of raw LLM output.",
+      "6 . The method of claim 2 , wherein training the reward model based on the supervision signal comprises: processing the raw LLM output and the conditioned output using the reward model to generate a predicted reward; generating a predicted loss based on processing the supervision signal and the predicted reward, wherein the supervision signal is a confidence value indicating likelihood the raw LLM output corresponds to the conditioned output; and updating one or more portions of the reward model based on the predicted loss.",
+      "7 . The method of claim 6 , wherein the raw LLM output that is NL based output responsive to the NL based input includes at least a first instance of raw LLM output, and wherein generating the instance of conditioned NL input comprises: identifying a set of search engine results, wherein respective search engine results, in the set of search engine results, are responsive to the instance of NL based input; and generating the instance of conditioned NL input based on the set of search engine results and the first instance of raw LLM output.",
+      "8 . The method of claim 4 , wherein generating the instance of conditioned NL input based on the set of search engine results and the instance of NL based input comprises: generating a text summary of the set of search results, wherein the text summary includes a portion of text corresponding to respective search results in the set of search results; and generating the instance of conditioned NL input based on the text summary of the set of search results and the instance of NL based input.",
+      "9 . The method of claim 8 , wherein generating the instance of conditioned NL input based on the set of search engine results, the first instance of raw LLM output, and the second instance of raw LLM output comprises: generating a text summary of the set of search results, wherein the text summary includes a portion of text corresponding to respective search results in the set of search results; and generating the instance of conditioned NL input based on the text summary of the set of search results, the first instance of raw LLM output, and the second instance of raw LLM output, wherein the instance of conditioned NL input includes a query to determine whether to select the first instance of raw LLM output or the second instance of raw LLM output based on the text summary of the set of search results.",
+      "10 . The method of claim 1 , wherein fine-tuning the LLM based on the supervision signal comprises: updating one or more portions of the LLM based on the supervision signal.",
+      "11 . The method of claim 1 , wherein the instance of NL based input is text input provided by a user of a computing device.",
+      "12 . The method of claim 1 , wherein the instance of NL based input is a text representation of a spoken utterance spoken by the user.",
+      "13 . A method implemented by one or more processors, the method comprising: identifying an instance of natural language (NL) based input; processing the instance of NL based input using a large language model (LLM) to generate encoded LLM output; generating an instance of decoded LLM output based on processing the encoded LLM output, wherein the instance of decoded LLM output is NL based output that is responsive to the NL based input; when one or more conditions are satisfied: generating a solicitation signal corresponding to the instance of decoded LLM output, wherein generating the solicitation signal corresponding to the instance of decoded LLM output comprises processing the instance of decoded LLM output using a reward model, and wherein the reward model is trained to generate output indicating a preference for conditioned output based on a reference source material; determining to use the instance of decoded LLM output based on the solicitation signal; and causing a computing system to perform one or more actions based on the instance of decoded LLM output.",
+      "14 . The method of claim 13 , wherein identifying the instance of NL based input comprises: identifying an instance of text input provided by a user of the computing system.",
+      "15 . The method of claim 13 , wherein identifying the instance of NL based input comprises: identifying audio data capturing an utterance spoken by the user of the computing system; generating a text representation of the utterance based on processing the instance of audio data using an automatic speech recognition model; and identifying the instance of NL based input based on the generated text representation of the utterance.",
+      "16 . The method of claim 13 , wherein causing the computing system to perform the one or more actions based on the instance of decoded LLM output comprises: rendering output via the computing system based on the instance of decoded LLM output.",
+      "17 . A system comprising: one or more processors; and memory storing instructions that, when executed by the one or more processors, cause the one or more processors to perform operations that include: identifying an instance of natural language (NL) based input; processing the instance of NL based input using a large language model (LLM) to generate raw LLM output, where the raw LLM output is NL based output that is responsive to the NL based input; identifying an instance of search engine conditioned NL input that was generated by processing the instance of NL based input using a search engine; processing the instance of search engine conditioned NL input using the LLM to generate an instance of search engine conditioned output, where the instance of search engine conditioned output is NL based output; generating a supervision signal based on the raw LLM output and the search engine conditioned output; and fine-tuning the LLM based on the supervision signal.",
+      "18 . The system of claim 17 , wherein fine-tuning the LLM based on the supervision signal comprises: training a reward model based on the supervision signal; and using the trained reward model in fine-tuning the LLM using reinforcement learning techniques.",
+      "19 . The system of claim 18 , wherein training the reward model based on the supervision signal comprises: processing the raw LLM output and the search engine conditioned output using the reward model to generate a predicted reward; generating a predicted loss based on processing the supervision signal and the predicted reward, wherein the supervision signal indicates a preference for the search engine conditioned output over the raw LLM output; and updating one or more portions of the reward model based on the predicted loss.",
+      "20 . The system of claim 19 , wherein generation of the instance of search engine conditioned NL input based on processing the instance of NL based input using the search engine comprises: processing the NL based input using the search engine to generate a set of search engine results, wherein each search engine result, in the set of search engine results, is responsive to the instance of NL based input; and generating the instance of search engine conditioned NL input based on the set of search engine results and the instance of NL based input."
+    ],
+    "independent_claims": [
+      "1 . A method implemented by one or more processors, the method comprising: identifying an instance of natural language (NL) based input; processing the instance of NL based input using a large language model (LLM) to generate raw LLM output, where the raw LLM output is NL based output that is responsive to the NL based input; generating an instance of conditioned NL input that includes the NL based input and that includes responsive content that is determined to be responsive to the NL based input; processing the instance of conditioned NL input using the LLM to generate an instance of conditioned output, where the instance of conditioned output is NL based output; generating a supervision signal based on the raw LLM output and the conditioned output; and fine-tuning the LLM based on the supervision signal.",
+      "13 . A method implemented by one or more processors, the method comprising: identifying an instance of natural language (NL) based input; processing the instance of NL based input using a large language model (LLM) to generate encoded LLM output; generating an instance of decoded LLM output based on processing the encoded LLM output, wherein the instance of decoded LLM output is NL based output that is responsive to the NL based input; when one or more conditions are satisfied: generating a solicitation signal corresponding to the instance of decoded LLM output, wherein generating the solicitation signal corresponding to the instance of decoded LLM output comprises processing the instance of decoded LLM output using a reward model, and wherein the reward model is trained to generate output indicating a preference for conditioned output based on a reference source material; determining to use the instance of decoded LLM output based on the solicitation signal; and causing a computing system to perform one or more actions based on the instance of decoded LLM output.",
+      "17 . A system comprising: one or more processors; and memory storing instructions that, when executed by the one or more processors, cause the one or more processors to perform operations that include: identifying an instance of natural language (NL) based input; processing the instance of NL based input using a large language model (LLM) to generate raw LLM output, where the raw LLM output is NL based output that is responsive to the NL based input; identifying an instance of search engine conditioned NL input that was generated by processing the instance of NL based input using a search engine; processing the instance of search engine conditioned NL input using the LLM to generate an instance of search engine conditioned output, where the instance of search engine conditioned output is NL based output; generating a supervision signal based on the raw LLM output and the search engine conditioned output; and fine-tuning the LLM based on the supervision signal."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Hyun Jin Park",
+      "Changwan Ryu"
+    ],
+    "priority_date": "2023-12-07",
+    "filing_date": "2025-09-11",
+    "publication_date": "2026-10-27",
+    "status": "Active",
+    "cpc_codes": [
+      "G06F40/00",
+      "G06F40/30",
+      "G06F40/35",
+      "G06F16/00",
+      "G06F16/90",
+      "G06F16/95",
+      "G06F16/953",
+      "G06F16/9538",
+      "G06F40/10",
+      "G06F40/194",
+      "G06F40/20",
+      "G06F40/205",
+      "G06F40/216",
+      "G06F40/40",
+      "G06F40/42",
+      "G06F40/44",
+      "G06F40/55",
+      "G06F40/56"
+    ],
+    "family": [
+      {
+        "number": "US12437016B2",
+        "relation": "Continuation",
+        "direction": "parent",
+        "title": "Fine-tuning large language model(s) using reinforcement learning with search engine feedback"
+      }
+    ],
+    "cited_by_count": 3
+  },
+  "analysis": {
+    "title_it": "Fine-tuning di LLM con feedback da motori di ricerca",
+    "summary": "Il brevetto descrive un metodo per affinare un modello linguistico di grandi dimensioni (LLM) utilizzando feedback derivato da risultati di ricerca. Il sistema confronta risposte generate dall'LLM senza condizionamento con risposte generate dopo aver fornito al modello contenuti provenienti da risultati di ricerca, generando un segnale di supervisione che può essere usato per addestrare un reward model o per il fine-tuning diretto del LLM tramite reinforcement learning.",
+    "theme": "selezione_fonti_ai",
+    "seo_relevance": 4,
+    "scope": "LLM e assistenti conversazionali, non necessariamente Search web",
+    "what_it_claims": "La rivendicazione indipendente 1 copre un metodo che prevede: identificare un input in linguaggio naturale; processarlo con un LLM per generare raw LLM output (output non condizionato); generare un'istanza di conditioned NL input che include l'input originale più contenuto responsivo determinato come pertinente all'input; processare questo conditioned input con l'LLM per generare conditioned output; generare un supervision signal basato sul confronto tra raw output e conditioned output; e affinare l'LLM basandosi su questo supervision signal.\n\nLa rivendicazione 2 specifica che il fine-tuning può avvenire addestrando un reward model con il supervision signal e usando poi il reward model addestrato per affinare l'LLM con tecniche di reinforcement learning. La rivendicazione 3 dettaglia il training del reward model: processare raw output e conditioned output con il reward model per generare un predicted reward, generare un predicted loss processando il supervision signal e il predicted reward (dove il supervision signal indica preferenza per il conditioned output rispetto al raw output), e aggiornare porzioni del reward model basandosi sul predicted loss.\n\nLe rivendicazioni 4 e 5 specificano che il conditioned NL input può essere generato identificando un set di search engine results responsivi all'input NL e generando il conditioned input basandosi su questi risultati. La rivendicazione 5 contempla il caso in cui il raw LLM output includa almeno una prima e una seconda istanza di output, e il conditioned input venga generato basandosi sui search results e su entrambe le istanze di raw output.\n\nLa rivendicazione 6 presenta una variante in cui il supervision signal è un confidence value che indica la likelihood che il raw output corrisponda al conditioned output. La rivendicazione 8 specifica che generare il conditioned input può includere generare un text summary del set di search results, dove il summary include porzioni di testo corrispondenti ai rispettivi risultati.\n\nLa rivendicazione 9 descrive un caso in cui il conditioned input include una query per determinare se selezionare la prima o la seconda istanza di raw LLM output basandosi sul text summary dei search results. La rivendicazione 10 contempla il fine-tuning diretto dell'LLM aggiornando porzioni del modello basandosi sul supervision signal, senza passare per un reward model.\n\nLe rivendicazioni 13-16 (sistema indipendente) coprono l'uso in produzione: identificare input NL, processarlo con un LLM per generare encoded output, generare decoded output, e quando certe condizioni sono soddisfatte, generare un solicitation signal processando il decoded output con un reward model addestrato a indicare preferenza per conditioned output basato su reference source material, determinare se usare l'output basandosi sul solicitation signal, e causare azioni basate sull'output.\n\nLa rivendicazione 17 (secondo sistema indipendente) copre l'identificazione di search engine conditioned NL input generato processando l'input NL con un search engine, il processing di questo conditioned input con l'LLM, la generazione del supervision signal, e il fine-tuning dell'LLM.",
+    "seo_reading": "La descrizione contempla che il sistema possa generare search engine results per ogni NL based input e usare questi risultati come reference source material per condizionare le risposte del LLM. Il documento afferma esplicitamente che generare search results per ogni richiesta causa \"significant resource computation\" e che processare prompt lunghi che includono contenuti dai search results richiede risorse, problemi che il brevetto intende mitigare addestrando il modello a essere più grounded nei risultati di ricerca senza doverli includere nel prompt a runtime.\n\nLa descrizione contempla due approcci principali per generare il supervision signal. Nel primo (Figure 3-4), il sistema genera un text summary di search results (blocco 302, 304) e lo combina con l'input NL originale per creare conditioned input (blocco 306), che viene processato dal LLM per generare conditioned output da confrontare con il raw output. Nel secondo approccio (Figure 5-6), il sistema genera multiple istanze di raw LLM output (blocco 502) e crea un conditioned input che chiede al LLM quale delle istanze \"makes more sense\" dati i search results (blocco 504).\n\nIl documento menziona esplicitamente che l'obiettivo è ridurre le \"hallucinations\" del LLM, definite come output \"not factually based\" o \"factually incorrect\". Il supervision signal potrebbe essere usato per indicare \"preference for conditioned output over raw output\" (rivendicazione 3) o come \"confidence value indicating likelihood the raw LLM output corresponds to the conditioned output\" (rivendicazione 6).\n\nLa descrizione contempla che il reward model addestrato possa essere usato a runtime (Figure 7, blocco 708) per processare multiple istanze di decoded LLM output e generare solicitation signals, permettendo la selezione dell'output più probabilmente factually based senza dover recuperare search results per ogni richiesta. Il documento specifica che la selezione potrebbe basarsi solo sul supervision signal o combinarlo con \"additional or alternative signals\" come contesto del dialogo, location, time, ecc.\n\nPer la SEO, questo brevetto potrebbe indicare che Google stia esplorando modi per usare i propri search results come ground truth per addestrare LLM a generare risposte più allineate con contenuti indicizzati e rankati dal motore di ricerca. Se implementato, il sistema potrebbe favorire contenuti che appaiono nei search results come fonti autorevoli per l'addestramento. Tuttavia, il brevetto non specifica criteri di selezione dei search results, non menziona segnali di ranking specifici, e non dichiara che questo sistema sia in uso in Google Search o nelle AI Overviews.",
+    "limits": [
+      "Il brevetto non dimostra che questo sistema sia implementato in Google Search, nelle AI Overviews o in qualsiasi prodotto Google. L'abstract e la descrizione parlano genericamente di automated assistants e LLM senza riferimenti a deployment specifici.",
+      "Non vengono specificati i criteri con cui i search engine results vengono selezionati, rankati o riassunti per generare il conditioned input. Non si sa quali segnali di ranking o qualità vengano considerati nella selezione delle fonti.",
+      "Il brevetto non chiarisce se e come i contenuti usati per il training influenzino la visibilità o il ranking di quelle fonti in Search. Il sistema è descritto come meccanismo di training offline, non come sistema di selezione delle fonti per risposte generative in produzione.",
+      "La descrizione non fornisce metriche di valutazione della factual correctness, soglie per i supervision signals, o dettagli su come il sistema gestisca conflitti tra fonti diverse nei search results."
+    ],
+    "implications": [
+      "Mantenere contenuti accurati, verificabili e ben documentati resta fondamentale: se sistemi simili fossero implementati, contenuti che appaiono nei risultati di ricerca per query informazionali potrebbero essere usati come riferimento per valutare la correttezza fattuale di output generativi.",
+      "Investire in autorevolezza e presenza nei risultati di ricerca per query informazionali rilevanti al proprio settore: essere tra le fonti indicizzate e rankate per topic specifici potrebbe avere valore anche in scenari di training di modelli linguistici, oltre che per visibilità diretta.",
+      "Strutturare i contenuti in modo che siano facilmente riassumibili e che le informazioni chiave siano esplicite: il brevetto contempla la generazione di text summaries dei search results, quindi contenuti chiari e ben strutturati potrebbero essere rappresentati più fedelmente in eventuali processi di sintesi.",
+      "Non fare affidamento su tattiche che presuppongono l'uso di questo brevetto in produzione: non ci sono evidenze che Google usi search results in questo modo per addestrare LLM o per selezionare fonti nelle risposte generative. Le best practice SEO tradizionali restano valide indipendentemente da questo brevetto."
+    ],
+    "key_terms": [
+      {
+        "term": "raw LLM output",
+        "explanation": "Output generato dal modello linguistico processando l'input dell'utente senza condizionamento esterno, potenzialmente soggetto a hallucinations"
+      },
+      {
+        "term": "conditioned output / search engine conditioned output",
+        "explanation": "Output generato dal LLM dopo aver ricevuto come input anche contenuti derivati da search engine results, considerato più factually correct"
+      },
+      {
+        "term": "supervision signal",
+        "explanation": "Segnale generato confrontando raw output e conditioned output, usato per addestrare un reward model o per fine-tuning diretto del LLM"
+      },
+      {
+        "term": "reward model",
+        "explanation": "Modello addestrato a predire quale output è preferibile, usato nel reinforcement learning per affinare il LLM senza dover recuperare search results a runtime"
+      },
+      {
+        "term": "hallucination",
+        "explanation": "Output generato dal LLM che non è factually based o è factually incorrect, problema che il brevetto intende mitigare"
+      },
+      {
+        "term": "reference source material",
+        "explanation": "Materiale di riferimento usato per condizionare l'output del LLM, che può includere fonti raccomandate da un search engine"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-14T02:07:57.146385Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.08782319999999999
+}

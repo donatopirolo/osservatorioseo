@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US20260350102A1: Conversione di query in proxy phrase per la privacy — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un sistema che converte query pubbliche (ricevute da molti utenti) in proxy phrase usando un language model, crea un lessico di mappature e, quando riceve una nuova query da un utente, la sostituisce con la proxy phrase corrispondente prima di trasmetterla a sistemi terzi. L&#39;obi" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us20260350102a1/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US20260350102A1: Conversione di query in proxy phrase per la privacy — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un sistema che converte query pubbliche (ricevute da molti utenti) in proxy phrase usando un language model, crea un lessico di mappature e, quando riceve una nuova query da un utente, la sostituisce con la proxy phrase corrispondente prima di trasmetterla a sistemi terzi. L&#39;obi" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us20260350102a1/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US20260350102A1",
+      "item": "https://www.osservatorioseo.com/brevetti/us20260350102a1/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US20260350102A1: Conversione di query in proxy phrase per la privacy",
+  "description": "Il brevetto descrive un sistema che converte query pubbliche (ricevute da molti utenti) in proxy phrase usando un language model, crea un lessico di mappature e, quando riceve una nuova query da un utente, la sostituisce con la proxy phrase corrispondente prima di trasmetterla a sistemi terzi. L\u0027obiettivo \u00e8 consentire analisi e personalizzazione senza esporre i dati personali contenuti nelle query originali.",
+  "articleBody": "Il brevetto descrive un sistema che converte query pubbliche (ricevute da molti utenti) in proxy phrase usando un language model, crea un lessico di mappature e, quando riceve una nuova query da un utente, la sostituisce con la proxy phrase corrispondente prima di trasmetterla a sistemi terzi. L\u0027obiettivo \u00e8 consentire analisi e personalizzazione senza esporre i dati personali contenuti nelle query originali.\n\nLa rivendicazione indipendente 1 copre un metodo in cui il sistema ottiene una public query ricevuta da pi\u00f9 utenti diversi, ottiene i risultati di ricerca per quella query, converte la public query in una proxy phrase usando un language model sulla base della query stessa, dei risultati di ricerca, della lingua e di un rewrite prompt forniti al modello. Il sistema genera e memorizza una mappatura tra la public query e la proxy phrase in un intent lexicon insieme ad altre mappature. Quando riceve una input query da un client device, determina che l\u0027input query corrisponde a una data public query memorizzata nel lessico, seleziona la corrispondente proxy phrase come rappresentazione della input query e trasmette la proxy phrase a un sistema terzo come rappresentazione della input query.\n\nLe rivendicazioni dipendenti 2, 9 e 16 specificano i criteri per classificare una query come pubblica: la query deve essere stata ricevuta da almeno un primo numero prestabilito di utenti diversi provenienti da almeno un secondo numero prestabilito di regioni geografiche diverse e deve rispettare un insieme di vincoli di privacy. Le rivendicazioni 3, 10 e 17 coprono il caso in cui la corrispondenza tra input query e public query sia esatta. Le rivendicazioni 4, 11 e 18 coprono il caso in cui la corrispondenza non sia esatta: il sistema esegue una phrase match analysis tra l\u0027input query e le public queries memorizzate, esegue un\u0027inverse document frequency analysis sulle public queries e determina la corrispondenza combinando i risultati delle due analisi. Le rivendicazioni 5, 12 e 19 specificano che la conversione pu\u00f2 rimuovere una o pi\u00f9 parole dalla public query. Le rivendicazioni 6, 13 e 20 specificano che la conversione pu\u00f2 riordinare le parole della public query. La rivendicazione 7 e 14 specificano che il rewrite prompt pu\u00f2 vincolare il language model a non aggiungere informazioni alla proxy phrase che non fossero incluse nella public query.\n\nLa descrizione contempla che il sistema possa essere implementato dal service apparatus 110 e dal language model 170 per convertire query utente in proxy phrase che rappresentano l\u0027intento della query proteggendo i dati utente. La descrizione spiega che le proxy phrase sono generate offline per popolare un intent lexicon, evitando la latenza e il rischio di allucinazioni del language model al momento della ricezione della query reale. La descrizione contempla che una query possa qualificarsi come pubblica quando ricevuta da almeno 50 o 200 utenti diversi (primo numero prestabilito) da almeno 10 o 20 regioni geografiche diverse (secondo numero prestabilito), citando esempi nel testo. La descrizione contempla che il rewrite prompt possa istruire il modello a convertire la public query in una variante succinta che mantiene gli aspetti del core item o topic, rimuove informazioni non rappresentative e mantiene significato e intento.\n\nLa descrizione contempla tecniche di matching meno restrittive dell\u0027exact match: phrase matching (che consente parole aggiuntive o ordine diverso) ed expanded matching (che consente stub, sinonimi, forme alternative, termini rilevanti per lo stesso topic anche senza parole in comune). Quando pi\u00f9 public queries corrispondono, la descrizione contempla la selezione della migliore combinando phrase match score e inverse document frequency score. La descrizione contempla che la proxy phrase possa essere trasmessa a un third-party system per generare modified content, ad esempio modificando URL inserendo la proxy phrase in un placeholder, personalizzando il contenuto di una landing page o fornendo la proxy phrase a un\u0027interfaccia account del sistema terzo.\n\nPer la SEO, questo brevetto potrebbe indicare un interesse di Google a rappresentare le query in modo pi\u00f9 generalizzato quando condivise con terze parti, ad esempio content provider o inserzionisti. Se applicato, il sistema potrebbe consentire ai content provider di ricevere dati aggregati su cosa cercano gli utenti senza accedere alle query originali, migliorando la granularit\u00e0 rispetto ai bucket generici tipo \"altre keyword\" pur rispettando vincoli di privacy. La descrizione menziona che le proxy phrase potrebbero essere usate per personalizzare contenuti o URL di destinazione, il che potrebbe influenzare l\u0027esperienza utente post-clic ma non direttamente il ranking organico. Il brevetto non afferma che le proxy phrase siano usate internamente da Google Search per il ranking o per comprendere le query: l\u0027ambito dichiarato \u00e8 la trasmissione a sistemi terzi.",
+  "wordCount": 753,
+  "datePublished": "2026-12-14T02:07:19.499782+00:00",
+  "dateModified": "2026-12-14T02:07:19.499782+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us20260350102a1/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Text input to proxy phrase conversion",
+    "identifier": "US20260350102A1",
+    "url": "https://patents.google.com/patent/US20260350102A1/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US20260350102A1</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; DOMANDA DI BREVETTO · US20260350102A1</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Conversione di query in proxy phrase per la privacy</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Text input to proxy phrase conversion</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un sistema che converte query pubbliche (ricevute da molti utenti) in proxy phrase usando un language model, crea un lessico di mappature e, quando riceve una nuova query da un utente, la sostituisce con la proxy phrase corrispondente prima di trasmetterla a sistemi terzi. L&#39;obiettivo è consentire analisi e personalizzazione senza esporre i dati personali contenuti nelle query originali.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Query processing, trasmissione a sistemi terzi, non Search ranking</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">05 Novembre 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2025-05-05</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Pending</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Comprensione e riscrittura delle query</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">20</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La rivendicazione indipendente 1 copre un metodo in cui il sistema ottiene una public query ricevuta da più utenti diversi, ottiene i risultati di ricerca per quella query, converte la public query in una proxy phrase usando un language model sulla base della query stessa, dei risultati di ricerca, della lingua e di un rewrite prompt forniti al modello. Il sistema genera e memorizza una mappatura tra la public query e la proxy phrase in un intent lexicon insieme ad altre mappature. Quando riceve una input query da un client device, determina che l&#39;input query corrisponde a una data public query memorizzata nel lessico, seleziona la corrispondente proxy phrase come rappresentazione della input query e trasmette la proxy phrase a un sistema terzo come rappresentazione della input query.</p>
+      <p>Le rivendicazioni dipendenti 2, 9 e 16 specificano i criteri per classificare una query come pubblica: la query deve essere stata ricevuta da almeno un primo numero prestabilito di utenti diversi provenienti da almeno un secondo numero prestabilito di regioni geografiche diverse e deve rispettare un insieme di vincoli di privacy. Le rivendicazioni 3, 10 e 17 coprono il caso in cui la corrispondenza tra input query e public query sia esatta. Le rivendicazioni 4, 11 e 18 coprono il caso in cui la corrispondenza non sia esatta: il sistema esegue una phrase match analysis tra l&#39;input query e le public queries memorizzate, esegue un&#39;inverse document frequency analysis sulle public queries e determina la corrispondenza combinando i risultati delle due analisi. Le rivendicazioni 5, 12 e 19 specificano che la conversione può rimuovere una o più parole dalla public query. Le rivendicazioni 6, 13 e 20 specificano che la conversione può riordinare le parole della public query. La rivendicazione 7 e 14 specificano che il rewrite prompt può vincolare il language model a non aggiungere informazioni alla proxy phrase che non fossero incluse nella public query.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla che il sistema possa essere implementato dal service apparatus 110 e dal language model 170 per convertire query utente in proxy phrase che rappresentano l&#39;intento della query proteggendo i dati utente. La descrizione spiega che le proxy phrase sono generate offline per popolare un intent lexicon, evitando la latenza e il rischio di allucinazioni del language model al momento della ricezione della query reale. La descrizione contempla che una query possa qualificarsi come pubblica quando ricevuta da almeno 50 o 200 utenti diversi (primo numero prestabilito) da almeno 10 o 20 regioni geografiche diverse (secondo numero prestabilito), citando esempi nel testo. La descrizione contempla che il rewrite prompt possa istruire il modello a convertire la public query in una variante succinta che mantiene gli aspetti del core item o topic, rimuove informazioni non rappresentative e mantiene significato e intento.</p>
+      <p>La descrizione contempla tecniche di matching meno restrittive dell&#39;exact match: phrase matching (che consente parole aggiuntive o ordine diverso) ed expanded matching (che consente stub, sinonimi, forme alternative, termini rilevanti per lo stesso topic anche senza parole in comune). Quando più public queries corrispondono, la descrizione contempla la selezione della migliore combinando phrase match score e inverse document frequency score. La descrizione contempla che la proxy phrase possa essere trasmessa a un third-party system per generare modified content, ad esempio modificando URL inserendo la proxy phrase in un placeholder, personalizzando il contenuto di una landing page o fornendo la proxy phrase a un&#39;interfaccia account del sistema terzo.</p>
+      <p>Per la SEO, questo brevetto potrebbe indicare un interesse di Google a rappresentare le query in modo più generalizzato quando condivise con terze parti, ad esempio content provider o inserzionisti. Se applicato, il sistema potrebbe consentire ai content provider di ricevere dati aggregati su cosa cercano gli utenti senza accedere alle query originali, migliorando la granularità rispetto ai bucket generici tipo &#34;altre keyword&#34; pur rispettando vincoli di privacy. La descrizione menziona che le proxy phrase potrebbero essere usate per personalizzare contenuti o URL di destinazione, il che potrebbe influenzare l&#39;esperienza utente post-clic ma non direttamente il ranking organico. Il brevetto non afferma che le proxy phrase siano usate internamente da Google Search per il ranking o per comprendere le query: l&#39;ambito dichiarato è la trasmissione a sistemi terzi.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto non dimostra che Google usi questo sistema in Search o in altri prodotti: è una domanda pendente che descrive cosa Google vuole proteggere, non cosa è in produzione.</li>
+      <li>L&#39;ambito dichiarato è la conversione di query per la trasmissione a sistemi terzi (ad esempio per analytics o personalizzazione di contenuti), non il ranking organico o la comprensione interna delle query da parte di Google Search.</li>
+      <li>La descrizione non specifica quali sistemi terzi riceverebbero le proxy phrase né se il sistema sia già operativo; gli esempi di modified content (URL, landing page) sono ipotetici.</li>
+      <li>Il brevetto non fornisce evidenze su come le proxy phrase influenzerebbero la visibilità organica dei siti o il comportamento degli utenti, né su eventuali benefici SEO diretti derivanti dall&#39;ottimizzazione per proxy phrase.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Monitorare i report di analytics e le keyword di riferimento fornite da piattaforme pubblicitarie o di distribuzione contenuti: se Google implementasse questo sistema, i dati potrebbero mostrare proxy phrase al posto delle query originali, richiedendo un adattamento nell&#39;interpretazione dei dati.</li>
+      <li class="pl-2">Continuare a ottimizzare i contenuti per l&#39;intento utente e per varianti naturali delle query, non solo per keyword esatte: il brevetto suggerisce che Google considera rappresentazioni sintetiche e generalizzate delle query, coerenti con un approccio semantico.</li>
+      <li class="pl-2">Assicurarsi che le landing page e i contenuti siano rilevanti per il topic centrale delle query target, evitando informazioni tangenziali: la logica delle proxy phrase premia la coerenza con il core item o topic.</li>
+      <li class="pl-2">Non fare affidamento su dati granulari di query a lungo termine per l&#39;analisi SEO se provenienti da fonti terze: se il sistema fosse adottato, alcune query rare potrebbero essere aggregate in proxy phrase più generiche, riducendo la visibilità su code lunghe specifiche.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">proxy phrase</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Una o più parole generate automaticamente che rappresentano l&#39;intento di una query input, spesso differendo dalla query originale per rimozione o riordino di parole.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">public query</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Query ricevuta da un numero minimo di utenti diversi provenienti da un numero minimo di regioni geografiche diverse e conforme a vincoli di privacy, quindi eleggibile per la conversione in proxy phrase.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">intent lexicon</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Struttura dati che memorizza mappature tra public queries e le corrispondenti proxy phrases generate dal language model, usata per lookup rapidi.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">rewrite prompt</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Insieme di istruzioni fornite al language model per guidare la conversione della public query in proxy phrase, ad esempio vincolando il modello a non aggiungere informazioni non presenti nella query originale.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">phrase match analysis</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Tecnica di analisi che confronta frasi o n-grammi tra input query e public queries per calcolare un punteggio di somiglianza basato su sovrapposizioni di parole o frasi.</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">inverse document frequency (IDF) analysis</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Analisi che assegna pesi maggiori a parole o frasi meno frequenti in un corpus, usata per identificare termini più indicativi di intenti specifici.</dd>
+      </div>
+    </dl>
+  </section>
+
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US20260350102A1/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 14 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>

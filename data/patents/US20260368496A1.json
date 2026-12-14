@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US20260368496A1",
+    "title": "Artificial Intelligence (AI) Generated Answer with an Embedded Content Item",
+    "abstract": "Techniques for generating an answer to a query using an artificial intelligence (AI) search assistant. The system can include a first machine-learned model and a second machine-learned model. The system can obtain, using the AI search assistant, a preliminary response to a first query. The preliminary response being the first long-form content. Additionally, the system can process, using the first machine-learned model, the preliminary response to generate a first proxy phrase. Moreover, the system can obtain, from a content server, a first content item associated with the first proxy phrase. Furthermore, the system can obtain, using the AI search assistant, a full answer to the user query. Subsequently, the system can process, using the second machine-learned model, the first content item and the full answer to generate a final answer to the first query.",
+    "claims": [
+      "1 . A computing system, comprising: one or more processors; and one or more non-transitory computer-readable media that collectively store: an artificial intelligence (AI) search assistant, wherein the AI search assistant is configured to generate a preliminary response and a full answer to a first query; a first machine-learned model, wherein the first machine-learned model is configured to generate a proxy phrase based on a long-form content; and a second machine-learned model, wherein the second machine-learned model is configured to generate text based on a content item; and instructions that, when executed by the one or more processors, cause the computing system to perform operations, the operations comprising: obtaining, using the AI search assistant, the preliminary response to the first query, the preliminary response being a first long-form content; processing, using the first machine-learned model, the preliminary response to generate a first proxy phrase; obtaining, from a content server, a first content item associated with the first proxy phrase; processing, using the second machine-learned model, the first content item and the preliminary response to generate a first media; and processing, using the AI search assistant, the first media and the full answer to generate a final answer to the first query.",
+      "2 . The computing system of claim 1 , the operations further comprising: processing, using the AI search assistant, the first query to generate the preliminary response, wherein the preliminary response is derived from a previously-generated answer to a query that is similar to the first query.",
+      "3 . The computing system of claim 1 , the operations further comprising: processing, using the AI search assistant, the first query to generate the preliminary response, wherein the preliminary response is a best-guess answer to the first query.",
+      "4 . The computing system of claim 1 , the operations further comprising: processing, using the AI search assistant, the first query to generate the preliminary response, wherein the preliminary response is a summary of key points associated with the first query.",
+      "5 . The computing system of claim 1 , the operations further comprising: retrieving, using the AI search assistant, external data associated with the first query; and processing, using the AI search assistant, the external data, the preliminary response, and the first query to generate the full answer.",
+      "6 . The computing system of claim 5 , wherein the external data is based on a search engine result page or from a third-party database.",
+      "7 . The computing system of claim 1 , the operations further comprising: obtaining user information and contextual information associated with the first query, the contextual information including a previous query; and processing, using the AI search assistant, the user information, the contextual information, the preliminary response, and the first query to generate the full answer.",
+      "8 . The computing system of claim 1 , wherein the obtaining of the first content item is performed in parallel of generating the full answer to the first query.",
+      "9 . The computing system of claim 1 , the operations further comprising: receiving, using the AI search assistant, the user query from a user device associated with a user account; and causing, using the AI search assistant, a presentation of the final answer on a display of the user device.",
+      "10 . The computing system of claim 1 , the operations further comprising: processing, using the first machine-learned model, the preliminary response to determine that the final answer is associated with a product or a service; and in response to the determination that the final answer is associated with a product or service, generating the proxy phrase.",
+      "11 . The computing system of claim 1 , the operations further comprising: processing, using the first machine-learned model, the preliminary response to determine that the final answer is not associated with a product or a service, and wherein the final answer does not include a link to a product or service when determined that the final answer is not associated with a product or service.",
+      "12 . The computing system of claim 1 , the operations further comprising: determining, using the second machine-learned model, contextual information associated with the first query, the contextual information including a tone associated with the full answer; processing, using the second machine-learned model, the contextual information and the first content item to generate the first media; and inserting the first media in the full answer to generate the final answer.",
+      "13 . The computing system of claim 12 , wherein the first media includes a first text having a link, the link causing the launch of a webpage of an entity associated with the first content item or causing the launch of a mobile application.",
+      "14 . The computing system of claim 1 , the operations further comprises: processing, using the second machine-learned model, the full answer and the first content item to determine a position to insert the first media in the final answer; and insert the first media at the determined position of the full answer to generate the final answer.",
+      "15 . The computing system of claim 1 , the operations further comprising: processing, using the second machine-learned model, the first content item and the preliminary response to generate the first media, the first media being derived from the first content item; and inserting the first media in the full answer to generate the final answer.",
+      "16 . The computing system of claim 1 , wherein the first content item is an image or a video.",
+      "17 . The computing system of claim 1 , the operations further comprising: processing, using the second machine-learned model, the first content item and the preliminary response to generate a first image, the first image being derived from the first content item; and inserting the first image in the full answer to generate the final answer.",
+      "18 . The computing system of claim 1 , wherein the first media is text data, image data, or video data.",
+      "19 . A computer-implemented method for generating a final answer to a first query, the method comprising: obtaining, using an artificial intelligence (AI) search assistant, the preliminary response to the first query, the preliminary response being a first long-form content; processing, using a first machine-learned model, the preliminary response to generate a first proxy phrase; obtaining, from a content server, a first content item associated with the first proxy phrase; processing, using a second machine-learned model, the first content item and the preliminary response to generate a first media; and processing, using the AI search assistant, the first media and the full answer to generate a final answer to the first query.",
+      "20 . One or more non-transitory computer-readable media that collectively instructions that, when executed by the one or more processors, cause a computing system to perform operations, the operations comprise: obtaining, using an artificial intelligence (AI) search assistant, the preliminary response to the first query, the preliminary response being a first long-form content; processing, using a first machine-learned model, the preliminary response to generate a first proxy phrase; obtaining, from a content server, a first content item associated with the first proxy phrase; processing, using a second machine-learned model, the first content item and the preliminary response to generate a first media; and processing, using the AI search assistant, the first media and the full answer to generate a final answer to the first query."
+    ],
+    "independent_claims": [
+      "1 . A computing system, comprising: one or more processors; and one or more non-transitory computer-readable media that collectively store: an artificial intelligence (AI) search assistant, wherein the AI search assistant is configured to generate a preliminary response and a full answer to a first query; a first machine-learned model, wherein the first machine-learned model is configured to generate a proxy phrase based on a long-form content; and a second machine-learned model, wherein the second machine-learned model is configured to generate text based on a content item; and instructions that, when executed by the one or more processors, cause the computing system to perform operations, the operations comprising: obtaining, using the AI search assistant, the preliminary response to the first query, the preliminary response being a first long-form content; processing, using the first machine-learned model, the preliminary response to generate a first proxy phrase; obtaining, from a content server, a first content item associated with the first proxy phrase; processing, using the second machine-learned model, the first content item and the preliminary response to generate a first media; and processing, using the AI search assistant, the first media and the full answer to generate a final answer to the first query.",
+      "19 . A computer-implemented method for generating a final answer to a first query, the method comprising: obtaining, using an artificial intelligence (AI) search assistant, the preliminary response to the first query, the preliminary response being a first long-form content; processing, using a first machine-learned model, the preliminary response to generate a first proxy phrase; obtaining, from a content server, a first content item associated with the first proxy phrase; processing, using a second machine-learned model, the first content item and the preliminary response to generate a first media; and processing, using the AI search assistant, the first media and the full answer to generate a final answer to the first query.",
+      "20 . One or more non-transitory computer-readable media that collectively instructions that, when executed by the one or more processors, cause a computing system to perform operations, the operations comprise: obtaining, using an artificial intelligence (AI) search assistant, the preliminary response to the first query, the preliminary response being a first long-form content; processing, using a first machine-learned model, the preliminary response to generate a first proxy phrase; obtaining, from a content server, a first content item associated with the first proxy phrase; processing, using a second machine-learned model, the first content item and the preliminary response to generate a first media; and processing, using the AI search assistant, the first media and the full answer to generate a final answer to the first query."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Matthias Heiler",
+      "Shashidhar Anil Thakur",
+      "Dorothea Wiesmann Rothuizen",
+      "Vivek Rao"
+    ],
+    "priority_date": "2025-05-14",
+    "filing_date": "2025-05-14",
+    "publication_date": "2026-11-19",
+    "status": "Pending",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/90",
+      "G06F16/95",
+      "G06F16/958",
+      "G06F16/972",
+      "G06N3/00",
+      "G06N3/02",
+      "G06N3/04",
+      "G06N3/0475",
+      "G06F16/30",
+      "G06F16/33",
+      "G06F16/332",
+      "G06F16/3329",
+      "G06F16/33295",
+      "G06F16/953",
+      "G06N3/045"
+    ],
+    "family": [
+      {
+        "number": "EP4841466A1",
+        "relation": null,
+        "direction": "priority",
+        "title": "Artificial intelligence (ai) generated answer with an embedded content item"
+      }
+    ],
+    "cited_by_count": 0
+  },
+  "analysis": {
+    "title_it": "Inserimento di contenuti sponsorizzati in risposte AI generative",
+    "summary": "Il brevetto descrive un sistema per integrare contenuti sponsorizzati (content item) all'interno di risposte generate da un assistente di ricerca AI. Il sistema utilizza due modelli: il primo traduce una risposta preliminare in una proxy phrase (parole chiave) per recuperare contenuti pubblicitari rilevanti; il secondo converte il contenuto pubblicitario in testo nativo da inserire nella risposta finale, adattandone tono e posizione.",
+    "theme": "selezione_fonti_ai",
+    "seo_relevance": 4,
+    "scope": "Assistente di ricerca AI con risposte generative, non Search tradizionale",
+    "what_it_claims": "La rivendicazione indipendente 1 descrive un sistema composto da un assistente di ricerca AI, un primo modello machine-learned e un secondo modello machine-learned. L'assistente AI genera una preliminary response e una full answer a una query. Il primo modello genera una proxy phrase basata su contenuti long-form. Il secondo modello genera testo basato su un content item. Il metodo prevede: ottenere la preliminary response (primo contenuto long-form) alla query tramite l'assistente AI; processare la preliminary response con il primo modello per generare una first proxy phrase; ottenere da un content server un first content item associato alla proxy phrase; processare il content item e la preliminary response con il secondo modello per generare un first media; processare il first media e la full answer con l'assistente AI per generare la final answer.\n\nLe rivendicazioni dipendenti aggiungono dettagli operativi. La rivendicazione 2 specifica che la preliminary response può derivare da una risposta precedentemente generata per una query simile. La rivendicazione 3 indica che può essere una best-guess answer. La rivendicazione 5 prevede il recupero di external data (da SERP o database terzi) per generare la full answer. La rivendicazione 7 contempla l'uso di user information e contextual information (incluse previous query). La rivendicazione 8 specifica che il recupero del content item può avvenire in parallelo alla generazione della full answer. Le rivendicazioni 10-11 descrivono un meccanismo di filtro: il primo modello determina se la final answer è associata a prodotti o servizi e genera la proxy phrase solo in caso affermativo. La rivendicazione 12 prevede che il secondo modello determini contextual information (incluso il tone della full answer) per generare il first media. La rivendicazione 13 specifica che il first media può includere un link che lancia una webpage o mobile application. La rivendicazione 14 descrive la determinazione della posizione di inserimento del first media nella full answer. Le rivendicazioni 16-18 indicano che il content item e il first media possono essere image, video o text data.",
+    "seo_reading": "La descrizione contempla un sistema per integrare contenuti sponsorizzati in risposte AI-generated mantenendo un'esperienza nativa. Il documento introduce il concetto di double translation: il primo modello traduce long-form content (paragrafi, summary AI-generated) in proxy phrases, descritte come query-like keywords o granular representation of user intent che sono privacy safe (sezione Background e Detailed Description). La proxy phrase può includere una plurality of keywords (less than six keywords) che catturano l'intento utente.\n\nLa descrizione spiega che i sistemi tradizionali di keyword matching funzionano male con AI-generated summaries perché questi sono troppo lunghi e complessi. Il primo modello risolve questo problema traducendo il testo lungo in search queries utilizzabili per ads retrieval process. Il secondo modello affronta il problema della ad blindness: la descrizione nota che in conventional AI-based search result, sponsored content items can stand out as non-native e break the flow of reading, portando gli utenti a ignorare i contenuti sponsorizzati. Il secondo modello traduce content items (text ads, shopping ads) in native format che si integra seamlessly nell'AI answer, matching form, function, and style della risposta.\n\nLa descrizione contempla vari segnali per la generazione: contextual information può includere user information, previous searches, past signals and controls (paragrafo con riferimento a FIG. 1). Il sistema può utilizzare external data da search engine result page o third-party database (rivendicazione 6). La preliminary response può essere: una risposta cached da query simili (con similarity score), una best-guess answer, o un summary of key points (rivendicazioni 2-4). Il processing può avvenire in parallel per ridurre latency (rivendicazione 8, più volte nella descrizione).\n\nPer la SEO, questo potrebbe significare che nelle risposte AI di Google potrebbero comparire link sponsorizzati integrati nel testo della risposta stessa, non come annunci separati. La selezione dei contenuti sponsorizzati si baserebbe su una traduzione della risposta AI in parole chiave, non sulla query originale dell'utente. Questo implicherebbe che l'ottimizzazione per apparire in questi slot richiederebbe allineamento non solo con le query utente ma con i concetti espressi nelle risposte AI. Tuttavia, la descrizione menziona esplicitamente filters to ensure ad relevance e safeguards to prevent hallucinations, suggerendo controlli di qualità non specificati nel dettaglio.",
+    "limits": [
+      "È una domanda di brevetto (A1), non un brevetto concesso, e fa parte di una famiglia con EP4841466A1 con stessa priorità, quindi non rappresenta validazione indipendente.",
+      "Il brevetto non dimostra che questo sistema sia implementato in Google Search o in qualsiasi prodotto reale. La descrizione parla esplicitamente di AI search assistant come contesto applicativo, che potrebbe riferirsi a prodotti futuri o sperimentali.",
+      "Non specifica i criteri con cui il primo modello genera le proxy phrases né come il secondo modello determina tone e position per l'inserimento. I meccanismi di filtro per brand safety e consistency checks sono menzionati ma non dettagliati.",
+      "L'ambito è chiaramente pubblicitario (content server, ads backend server, sponsored content sono termini ricorrenti), non riguarda la selezione organica di fonti per risposte AI."
+    ],
+    "implications": [
+      "Se Google sviluppasse risposte AI con contenuti sponsorizzati integrati, la visibilità organica potrebbe dipendere non solo dal ranking tradizionale ma anche dall'allineamento semantico con i concetti espressi nelle risposte AI generate, non solo con le query dirette.",
+      "Monitorare l'evoluzione delle interfacce di ricerca AI per identificare eventuali link o riferimenti commerciali integrati nel testo delle risposte, che potrebbero segnalare l'implementazione di sistemi simili.",
+      "Mantenere contenuti che rispondono in modo completo e strutturato alle query informazionali resta valido, poiché le risposte AI si baserebbero comunque su contenuti esistenti per generare le preliminary e full answers.",
+      "Considerare che in scenari con risposte AI, la distinzione tra posizionamento organico e sponsorizzato potrebbe diventare meno netta se i contenuti sponsorizzati vengono integrati nativamente nel testo delle risposte."
+    ],
+    "key_terms": [
+      {
+        "term": "proxy phrase",
+        "explanation": "Una o più parole generate automaticamente che rappresentano collettivamente l'intento di una frase di input, spesso diverse dall'input originale, usate per recuperare contenuti sponsorizzati rilevanti"
+      },
+      {
+        "term": "preliminary response",
+        "explanation": "Una risposta iniziale generata dall'assistente AI, che può essere una risposta cached, una best-guess answer o un summary, usata come base per generare la proxy phrase"
+      },
+      {
+        "term": "double translation",
+        "explanation": "Il processo in due fasi dove il primo modello traduce contenuti long-form in proxy phrases e il secondo traduce content items in formato nativo per l'integrazione"
+      },
+      {
+        "term": "native integration",
+        "explanation": "L'inserimento di contenuti sponsorizzati in modo che si adattino per forma, funzione e stile alla risposta AI, riducendo l'ad blindness"
+      },
+      {
+        "term": "content server",
+        "explanation": "Il server (ads backend server nella descrizione) che seleziona e fornisce content items basandosi sulla proxy phrase ricevuta"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-14T02:08:33.328410Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.12122748000000003
+}
