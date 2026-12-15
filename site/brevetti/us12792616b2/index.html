@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US12792616B2: Contestualizzazione dei knowledge panel in base a termini di contesto — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un metodo per personalizzare i knowledge panel mostrati in Google Search in base a termini di contesto presenti nella query. Quando un utente cerca un&#39;entità insieme a termini aggiuntivi (es. &#39;Ronnie Wood The Rolling Stones&#39;), il sistema identifica l&#39;entità, estrae i termini di " />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us12792616b2/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US12792616B2: Contestualizzazione dei knowledge panel in base a termini di contesto — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un metodo per personalizzare i knowledge panel mostrati in Google Search in base a termini di contesto presenti nella query. Quando un utente cerca un&#39;entità insieme a termini aggiuntivi (es. &#39;Ronnie Wood The Rolling Stones&#39;), il sistema identifica l&#39;entità, estrae i termini di " />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us12792616b2/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US12792616B2",
+      "item": "https://www.osservatorioseo.com/brevetti/us12792616b2/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US12792616B2: Contestualizzazione dei knowledge panel in base a termini di contesto",
+  "description": "Il brevetto descrive un metodo per personalizzare i knowledge panel mostrati in Google Search in base a termini di contesto presenti nella query. Quando un utente cerca un\u0027entit\u00e0 insieme a termini aggiuntivi (es. \u0027Ronnie Wood The Rolling Stones\u0027), il sistema identifica l\u0027entit\u00e0, estrae i termini di contesto, assegna punteggi agli elementi informativi (knowledge elements) disponibili sull\u0027entit\u00e0 in base alla loro rilevanza rispetto al contesto, e seleziona quali mostrare nel pannello.",
+  "articleBody": "Il brevetto descrive un metodo per personalizzare i knowledge panel mostrati in Google Search in base a termini di contesto presenti nella query. Quando un utente cerca un\u0027entit\u00e0 insieme a termini aggiuntivi (es. \u0027Ronnie Wood The Rolling Stones\u0027), il sistema identifica l\u0027entit\u00e0, estrae i termini di contesto, assegna punteggi agli elementi informativi (knowledge elements) disponibili sull\u0027entit\u00e0 in base alla loro rilevanza rispetto al contesto, e seleziona quali mostrare nel pannello.\n\nLa rivendicazione indipendente 1 protegge un metodo che riceve una query contenente un\u0027entit\u00e0 e un termine di contesto correlato all\u0027entit\u00e0. Il sistema determina un tipo di elemento (element type) facendo corrispondere il tipo associato all\u0027entit\u00e0 con un attributo semantico del termine di contesto. Identifica poi una pluralit\u00e0 di knowledge elements con contenuti associati all\u0027entit\u00e0, ciascuno con punteggi di ranking basati sulla relazione tra il contenuto e l\u0027entit\u00e0. Dal set completo, identifica un sottoinsieme di knowledge elements facendo corrispondere l\u0027element type determinato con un attributo di metadati di ciascun elemento. Per ogni elemento del sottoinsieme, determina la forza della relazione tra una porzione del contenuto e il termine di contesto, basandosi almeno in parte sulla relazione posizionale di quella porzione rispetto all\u0027entit\u00e0 all\u0027interno del contenuto. Aggiusta i punteggi di ranking del sottoinsieme in base alla forza di questa relazione, seleziona un knowledge element secondo il punteggio aggiustato e lo fornisce per la visualizzazione.\n\nLe rivendicazioni dipendenti aggiungono dettagli operativi rilevanti. La rivendicazione 2 contempla query con pi\u00f9 termini di contesto, processando la query per identificarli e confrontando ciascuno con un set di termini di contesto noti relativi all\u0027entit\u00e0. La rivendicazione 3 prevede un ulteriore aggiustamento dei punteggi basato sulla data di generazione del knowledge element. La rivendicazione 4 introduce l\u0027aggiustamento basato su un profilo utente. La rivendicazione 5 specifica che si possono determinare identificatori univoci per entit\u00e0 e termine di contesto, usati per identificare i knowledge elements. La rivendicazione 6 chiarisce che i knowledge elements possono essere associati a diversi element types e la selezione avviene scegliendo un elemento con tipo corrispondente al termine di contesto. La rivendicazione 7 introduce una soglia di punteggio per la selezione.\n\nLe rivendicazioni 8-13 riguardano la presentazione. La rivendicazione 8 specifica che il knowledge element selezionato viene fornito in un knowledge panel all\u0027interno di una pagina di risultati. La rivendicazione 9 introduce la modifica dell\u0027aspetto della porzione di contenuto che ha relazione con il termine di contesto. La rivendicazione 10 specifica che questa modifica pu\u00f2 essere un cambio di font o colore di sfondo, mentre la rivendicazione 11 precisa che pu\u00f2 includere il grassetto. La rivendicazione 12 contempla l\u0027inserimento del termine di contesto nella descrizione del tipo di elemento. La rivendicazione 13 riguarda il riposizionamento di voci in liste, spostando in posizione pi\u00f9 prominente gli item correlati al termine di contesto. Le rivendicazioni 14-19 sono formulazioni equivalenti per supporti non transitori e sistemi.\n\nLa descrizione contempla diversi meccanismi per contestualizzare i knowledge panel. Nel paragrafo relativo all\u0027operazione F di FIG. 2, si descrive che il knowledge panel contextualizer 230 pu\u00f2 accedere a un database 235 per assegnare punteggi agli elementi in relazione ai termini di contesto. Gli esempi forniti includono query come \u0027Salman Khan Academy\u0027 dove elementi relativi all\u0027educatore Salman Khan riceverebbero punteggi pi\u00f9 alti rispetto all\u0027attore omonimo, o \u0027Faith Hill 2014\u0027 dove elementi relativi alla carriera del 2014 sarebbero privilegiati.\n\nLa descrizione contempla che i punteggi possano essere aggiustati in base a element types associati ai knowledge elements, confrontando i tipi con gli attributi semantici dei termini di contesto. Contempla inoltre aggiustamenti basati su quanto recentemente l\u0027informazione \u00e8 stata rilasciata, sulla qualit\u00e0 determinata tramite numero di visualizzazioni, menzioni in post, link ricevuti e link ad altre risorse. Nel paragrafo relativo all\u0027operazione H, si menziona che i punteggi possono considerare la fascia d\u0027et\u00e0 dell\u0027utente e rating di idoneit\u00e0 dei contenuti, oltre agli interessi dell\u0027utente e alla storia delle interazioni con knowledge panel precedenti.\n\nPer quanto riguarda la presentazione, la descrizione contempla (operazione H) che la posizione del knowledge panel nella pagina dei risultati possa dipendere dai punteggi degli elementi selezionati, che il numero di elementi da includere possa essere determinato contando quanti superano una soglia, e che l\u0027ordine di presentazione all\u0027interno del panel possa riflettere la rilevanza rispetto ai termini di contesto. Le figure 4C e 4D illustrano un esempio concreto: per la query \u0027Boyz in da Hood\u0027 senza contesto, il pannello mostra informazioni generali sul film, mentre per \u0027Boyz in da Hood Doughboy\u0027 il pannello viene riorganizzato, il cast viene spostato in alto, l\u0027attore Ice Cube (che interpreta Doughboy) appare in posizione prominente con un riquadro, e le occorrenze di \u0027Doughboy\u0027 e \u0027Ice Cube\u0027 nel testo appaiono in grassetto.\n\nPer la SEO, questo potrebbe significare che la struttura dei contenuti su un\u0027entit\u00e0 conti non solo per l\u0027inclusione in un knowledge panel, ma anche per come quei contenuti vengono presentati quando l\u0027utente cerca l\u0027entit\u00e0 con termini di contesto specifici. Se Google applica logiche simili, contenuti che esplicitano relazioni tra un\u0027entit\u00e0 e termini correlati (es. ruoli, affiliazioni, opere specifiche) potrebbero essere privilegiati quando quegli stessi termini compaiono nelle query. La prossimit\u00e0 posizionale tra menzioni dell\u0027entit\u00e0 e termini di contesto all\u0027interno del contenuto sembra rilevante (rivendicazione 1 menziona \u0027positional relationship\u0027). Tuttavia, si tratta di meccanismi interni ai knowledge panel, non di ranking organico: l\u0027impatto diretto sulla visibilit\u00e0 dei siti web sarebbe limitato a eventuali link o citazioni inclusi nei panel contestualizzati.",
+  "wordCount": 884,
+  "datePublished": "2026-12-15T07:55:03.772830+00:00",
+  "dateModified": "2026-12-15T07:55:03.772830+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us12792616b2/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Contextualizing knowledge panels",
+    "identifier": "US12792616B2",
+    "url": "https://patents.google.com/patent/US12792616B2/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US12792616B2</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; BREVETTO CONCESSO · US12792616B2</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Contestualizzazione dei knowledge panel in base a termini di contesto</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Contextualizing knowledge panels</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un metodo per personalizzare i knowledge panel mostrati in Google Search in base a termini di contesto presenti nella query. Quando un utente cerca un&#39;entità insieme a termini aggiuntivi (es. &#39;Ronnie Wood The Rolling Stones&#39;), il sistema identifica l&#39;entità, estrae i termini di contesto, assegna punteggi agli elementi informativi (knowledge elements) disponibili sull&#39;entità in base alla loro rilevanza rispetto al contesto, e seleziona quali mostrare nel pannello.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Google Search, knowledge panel per entità</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">10 Novembre 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2015-05-15</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Active</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Entità e Knowledge Graph</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">19</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La rivendicazione indipendente 1 protegge un metodo che riceve una query contenente un&#39;entità e un termine di contesto correlato all&#39;entità. Il sistema determina un tipo di elemento (element type) facendo corrispondere il tipo associato all&#39;entità con un attributo semantico del termine di contesto. Identifica poi una pluralità di knowledge elements con contenuti associati all&#39;entità, ciascuno con punteggi di ranking basati sulla relazione tra il contenuto e l&#39;entità. Dal set completo, identifica un sottoinsieme di knowledge elements facendo corrispondere l&#39;element type determinato con un attributo di metadati di ciascun elemento. Per ogni elemento del sottoinsieme, determina la forza della relazione tra una porzione del contenuto e il termine di contesto, basandosi almeno in parte sulla relazione posizionale di quella porzione rispetto all&#39;entità all&#39;interno del contenuto. Aggiusta i punteggi di ranking del sottoinsieme in base alla forza di questa relazione, seleziona un knowledge element secondo il punteggio aggiustato e lo fornisce per la visualizzazione.</p>
+      <p>Le rivendicazioni dipendenti aggiungono dettagli operativi rilevanti. La rivendicazione 2 contempla query con più termini di contesto, processando la query per identificarli e confrontando ciascuno con un set di termini di contesto noti relativi all&#39;entità. La rivendicazione 3 prevede un ulteriore aggiustamento dei punteggi basato sulla data di generazione del knowledge element. La rivendicazione 4 introduce l&#39;aggiustamento basato su un profilo utente. La rivendicazione 5 specifica che si possono determinare identificatori univoci per entità e termine di contesto, usati per identificare i knowledge elements. La rivendicazione 6 chiarisce che i knowledge elements possono essere associati a diversi element types e la selezione avviene scegliendo un elemento con tipo corrispondente al termine di contesto. La rivendicazione 7 introduce una soglia di punteggio per la selezione.</p>
+      <p>Le rivendicazioni 8-13 riguardano la presentazione. La rivendicazione 8 specifica che il knowledge element selezionato viene fornito in un knowledge panel all&#39;interno di una pagina di risultati. La rivendicazione 9 introduce la modifica dell&#39;aspetto della porzione di contenuto che ha relazione con il termine di contesto. La rivendicazione 10 specifica che questa modifica può essere un cambio di font o colore di sfondo, mentre la rivendicazione 11 precisa che può includere il grassetto. La rivendicazione 12 contempla l&#39;inserimento del termine di contesto nella descrizione del tipo di elemento. La rivendicazione 13 riguarda il riposizionamento di voci in liste, spostando in posizione più prominente gli item correlati al termine di contesto. Le rivendicazioni 14-19 sono formulazioni equivalenti per supporti non transitori e sistemi.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla diversi meccanismi per contestualizzare i knowledge panel. Nel paragrafo relativo all&#39;operazione F di FIG. 2, si descrive che il knowledge panel contextualizer 230 può accedere a un database 235 per assegnare punteggi agli elementi in relazione ai termini di contesto. Gli esempi forniti includono query come &#39;Salman Khan Academy&#39; dove elementi relativi all&#39;educatore Salman Khan riceverebbero punteggi più alti rispetto all&#39;attore omonimo, o &#39;Faith Hill 2014&#39; dove elementi relativi alla carriera del 2014 sarebbero privilegiati.</p>
+      <p>La descrizione contempla che i punteggi possano essere aggiustati in base a element types associati ai knowledge elements, confrontando i tipi con gli attributi semantici dei termini di contesto. Contempla inoltre aggiustamenti basati su quanto recentemente l&#39;informazione è stata rilasciata, sulla qualità determinata tramite numero di visualizzazioni, menzioni in post, link ricevuti e link ad altre risorse. Nel paragrafo relativo all&#39;operazione H, si menziona che i punteggi possono considerare la fascia d&#39;età dell&#39;utente e rating di idoneità dei contenuti, oltre agli interessi dell&#39;utente e alla storia delle interazioni con knowledge panel precedenti.</p>
+      <p>Per quanto riguarda la presentazione, la descrizione contempla (operazione H) che la posizione del knowledge panel nella pagina dei risultati possa dipendere dai punteggi degli elementi selezionati, che il numero di elementi da includere possa essere determinato contando quanti superano una soglia, e che l&#39;ordine di presentazione all&#39;interno del panel possa riflettere la rilevanza rispetto ai termini di contesto. Le figure 4C e 4D illustrano un esempio concreto: per la query &#39;Boyz in da Hood&#39; senza contesto, il pannello mostra informazioni generali sul film, mentre per &#39;Boyz in da Hood Doughboy&#39; il pannello viene riorganizzato, il cast viene spostato in alto, l&#39;attore Ice Cube (che interpreta Doughboy) appare in posizione prominente con un riquadro, e le occorrenze di &#39;Doughboy&#39; e &#39;Ice Cube&#39; nel testo appaiono in grassetto.</p>
+      <p>Per la SEO, questo potrebbe significare che la struttura dei contenuti su un&#39;entità conti non solo per l&#39;inclusione in un knowledge panel, ma anche per come quei contenuti vengono presentati quando l&#39;utente cerca l&#39;entità con termini di contesto specifici. Se Google applica logiche simili, contenuti che esplicitano relazioni tra un&#39;entità e termini correlati (es. ruoli, affiliazioni, opere specifiche) potrebbero essere privilegiati quando quegli stessi termini compaiono nelle query. La prossimità posizionale tra menzioni dell&#39;entità e termini di contesto all&#39;interno del contenuto sembra rilevante (rivendicazione 1 menziona &#39;positional relationship&#39;). Tuttavia, si tratta di meccanismi interni ai knowledge panel, non di ranking organico: l&#39;impatto diretto sulla visibilità dei siti web sarebbe limitato a eventuali link o citazioni inclusi nei panel contestualizzati.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto non dimostra che questi meccanismi di contestualizzazione siano attivi in produzione o che influenzino il ranking organico dei risultati web. Riguarda esclusivamente la selezione e presentazione di elementi all&#39;interno dei knowledge panel.</li>
+      <li>Non specifica quali fonti alimentano i knowledge elements né come un sito web possa essere selezionato come fonte per un elemento specifico. La descrizione menziona database interni e crawling, ma non criteri di selezione delle fonti esterne.</li>
+      <li>Gli esempi di aggiustamento dei punteggi basati su profilo utente, età e storia delle interazioni (rivendicazioni 4, 18) sono contemplati ma non dettagliati. Non è chiaro quanto peso abbiano questi fattori rispetto alla rilevanza oggettiva del contenuto.</li>
+      <li>Il brevetto fa parte di una famiglia con continuation (US12182142B2), quindi le rivendicazioni potrebbero essere state raffinate o ampliate in domande successive. La data di priorità è del 2015, e l&#39;implementazione attuale potrebbe essere significativamente diversa.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Quando si producono contenuti su entità note, strutturare le informazioni in modo che le relazioni tra l&#39;entità e termini correlati (ruoli, affiliazioni, opere, date) siano esplicite e posizionalmente vicine potrebbe facilitare l&#39;estrazione e la contestualizzazione da parte di sistemi simili.</li>
+      <li class="pl-2">Per entità con molteplici aspetti (es. personaggi omonimi, artisti con carriere variegate), disambiguare chiaramente i diversi contesti nel contenuto potrebbe aiutare i sistemi a selezionare le informazioni appropriate per query contestualizzate.</li>
+      <li class="pl-2">Mantenere aggiornate le informazioni su entità rilevanti per il proprio settore resta importante, dato che la descrizione contempla che la recency sia un fattore negli aggiustamenti dei punteggi (rivendicazione 3).</li>
+      <li class="pl-2">Monitorare come i knowledge panel presentano informazioni sulla propria entità o brand in risposta a query con diversi termini di contesto può rivelare quali aspetti Google considera più rilevanti per determinati contesti, indipendentemente dal fatto che questo brevetto sia applicato.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">knowledge element</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Un&#39;unità di informazione relativa a un&#39;entità, che può essere un fatto noto, contenuto multimediale, risorsa web, relazione con altre entità o notizia</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">context term</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Termine aggiuntivo presente nella query oltre all&#39;entità principale, usato per determinare quale aspetto dell&#39;entità interessa all&#39;utente</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">element type</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Categoria assegnata a un knowledge element (es. informativo, contenuto, risorsa, relazione, notizia) usata per il matching con gli attributi semantici dei termini di contesto</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">rank score</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Punteggio assegnato a ciascun knowledge element, aggiustato in base alla forza della relazione con i termini di contesto e ad altri fattori come recency e qualità</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">positional relationship</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Relazione spaziale tra la porzione di contenuto rilevante e l&#39;entità all&#39;interno di un knowledge element, usata per determinare la forza della relazione con il termine di contesto</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; FAMIGLIA BREVETTUALE</h2>
+    <p class="text-sm text-on-surface-variant mb-4">Pubblicazioni collegate per priorità. Una continuation estende la tutela dello stesso trovato: non è una prova indipendente.</p>
+    <div class="flex flex-col divide-y divide-outline-variant border-t border-b border-outline-variant">
+      <a href="https://patents.google.com/patent/US12182142B2/en" rel="nofollow noopener" target="_blank" class="py-3 flex items-baseline gap-4 group hover:bg-surface-container-lowest transition-colors">
+        <span class="text-sm font-mono text-white shrink-0 w-44">US12182142B2</span>
+        <span class="flex-1 text-sm text-on-surface-variant group-hover:text-primary-container">Contextualizing knowledge panels</span>
+        <span class="text-[10px] font-mono uppercase text-outline shrink-0">Continuation</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US12792616B2/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 15 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>

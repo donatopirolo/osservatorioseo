@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US12801596B2",
+    "title": "Combining content with a search result",
+    "abstract": "Methods, systems, and apparatus include computer programs encoded on a computer-readable storage medium, including a method for providing content. Search results responsive to a query are identified including a first search result in a top set of search results, the first search result associated with a first entity. A first eligible content item is identified for presentation along with the search results, the first eligible content item associated with the first entity. A combined content item is identified that is a combination of the first search result and first eligible content item and is to be presented as a search result responsive to the query. The combined content item is augmented including: identifying entities related to the first entity, identifying content items that are associated with the related entities, selecting at least one identified content item, and using content from the selected content items to augment the combined content item.",
+    "claims": [
+      "1 . A computer-implemented method comprising: receiving, by one or more computers, input from a client device; obtaining, by the one or more computers and using the input, first content from a first source using the input; obtaining, by the one or more computers, second content from a second source; combining, into a single combined unit of content, the first content and the second content; augmenting the single combined unit of content to include links to multiple sources of information about an item visually identifiable from the single combined search result, wherein the augmenting is performed according to preferences of a provider of the second content from the second source; and providing, as a response to the input, the augmented single combined unit of content for display in a same display page as third content obtained from a third source using the input.",
+      "2 . The method of claim 1 , wherein obtaining the second content includes determining that the second content and the first content are associated with a same brand, and wherein the second content included in the single combined content unit does not duplicate information that is identified in the first content.",
+      "3 . The method of claim 2 , further comprising identifying one or more related entities that are related to the same brand.",
+      "4 . The method of claim 3 , wherein identifying the one or more related entities includes using a graph of related entities to determine the one or more related entities.",
+      "5 . The method of claim 3 , wherein obtaining the first content comprises obtaining an answer generated responsive to the input.",
+      "6 . The method of claim 1 , wherein augmenting includes adding a link to a landing page associated with the first eligible content item.",
+      "7 . The method of claim 1 , wherein augmenting includes determining a format for content included in the single combined content unit and formatting the first content in accordance with the determined format.",
+      "8 . A non-transitory computer-readable medium storing instructions, that when executed, cause one or more processors to perform operations comprising: receiving input from a client device; obtaining, using the input, first content from a first source using the input; obtaining second content from a second source; combining, into a single combined unit of content, the first content and the second content; augmenting the single combined unit of content to include links to multiple sources of information about an item visually identifiable from the single combined search result, wherein the augmenting is performed according to preferences of a provider of the second content from the second source; and providing, as a response to the input, the augmented single combined unit of content for display in a same display page as third content obtained from a third source using the input.",
+      "9 . The non-transitory computer-readable medium of claim 8 , wherein obtaining the second content includes determining that the second content and the first content are associated with a same brand, and wherein the second content included in the single combined content unit does not duplicate information that is identified in the first content.",
+      "10 . The non-transitory computer-readable medium of claim 9 , wherein the instructions cause the one or more processors to perform operations further comprising identifying one or more related entities that are related to the same brand.",
+      "11 . The non-transitory computer-readable medium of claim 10 , wherein identifying the one or more related entities includes using a graph of related entities to determine the one or more related entities.",
+      "12 . The non-transitory computer-readable medium of claim 10 , wherein obtaining the first content comprises obtaining an answer generated responsive to the input.",
+      "13 . The non-transitory computer-readable medium of claim 8 , wherein augmenting includes adding a link to a landing page associated with the first eligible content item.",
+      "14 . The non-transitory computer-readable medium hod of claim 8 , wherein augmenting includes determining a format for content included in the single combined content unit and formatting the first content in accordance with the determined format.",
+      "15 . A system, comprising: a memory device; and one or more computers configured to interact with the memory device and execute instructions, wherein the instructions cause the one or more computers to perform operations comprising: receiving input from a client device; obtaining, using the input, first content from a first source using the input; obtaining second content from a second source; combining, into a single combined unit of content, the first content and the second content; augmenting the single combined unit of content to include links to multiple sources of information about an item visually identifiable from the single combined search result, wherein the augmenting is performed according to preferences of a provider of the second content from the second source; and providing, as a response to the input, the augmented single combined unit of content for display in a same display page as third content obtained from a third source using the input.",
+      "16 . The system of claim 15 , wherein obtaining the second content includes determining that the second content and the first content are associated with a same brand, and wherein the second content included in the single combined content unit does not duplicate information that is identified in the first content.",
+      "17 . The system of claim 16 , wherein the instructions cause the one or more processors to perform operations further comprising identifying one or more related entities that are related to the same brand.",
+      "18 . The system of claim 17 , wherein identifying the one or more related entities includes using a graph of related entities to determine the one or more related entities.",
+      "19 . The system of claim 17 , wherein obtaining the first content comprises obtaining an answer generated responsive to the input.",
+      "20 . The system of claim 15 , wherein augmenting includes adding a link to a landing page associated with the first eligible content item."
+    ],
+    "independent_claims": [
+      "1 . A computer-implemented method comprising: receiving, by one or more computers, input from a client device; obtaining, by the one or more computers and using the input, first content from a first source using the input; obtaining, by the one or more computers, second content from a second source; combining, into a single combined unit of content, the first content and the second content; augmenting the single combined unit of content to include links to multiple sources of information about an item visually identifiable from the single combined search result, wherein the augmenting is performed according to preferences of a provider of the second content from the second source; and providing, as a response to the input, the augmented single combined unit of content for display in a same display page as third content obtained from a third source using the input.",
+      "8 . A non-transitory computer-readable medium storing instructions, that when executed, cause one or more processors to perform operations comprising: receiving input from a client device; obtaining, using the input, first content from a first source using the input; obtaining second content from a second source; combining, into a single combined unit of content, the first content and the second content; augmenting the single combined unit of content to include links to multiple sources of information about an item visually identifiable from the single combined search result, wherein the augmenting is performed according to preferences of a provider of the second content from the second source; and providing, as a response to the input, the augmented single combined unit of content for display in a same display page as third content obtained from a third source using the input.",
+      "15 . A system, comprising: a memory device; and one or more computers configured to interact with the memory device and execute instructions, wherein the instructions cause the one or more computers to perform operations comprising: receiving input from a client device; obtaining, using the input, first content from a first source using the input; obtaining second content from a second source; combining, into a single combined unit of content, the first content and the second content; augmenting the single combined unit of content to include links to multiple sources of information about an item visually identifiable from the single combined search result, wherein the augmenting is performed according to preferences of a provider of the second content from the second source; and providing, as a response to the input, the augmented single combined unit of content for display in a same display page as third content obtained from a third source using the input."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Yunkai Zhou",
+      "Jennifer J. Huang",
+      "Alexander Collins",
+      "Ian James Leader",
+      "Conrad Wai",
+      "Christopher Souvey",
+      "Lewis Denizen",
+      "Gaurav Garg",
+      "Awaneesh Verma",
+      "Emily Kay Moxley",
+      "Jeremy Silber",
+      "Daniel Amaral de Medeiros Rocha",
+      "Alexander Fischer"
+    ],
+    "priority_date": "2013-07-16",
+    "filing_date": "2025-02-28",
+    "publication_date": "2026-11-17",
+    "status": "Active",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/20",
+      "G06F16/24",
+      "G06F16/245",
+      "G06F16/2457",
+      "G06F16/24578",
+      "G06F16/90",
+      "G06F16/95",
+      "G06F16/953",
+      "G06F16/9537",
+      "G06Q30/00",
+      "G06Q30/02",
+      "G06Q30/0241",
+      "G06Q30/0251",
+      "G06Q30/0255",
+      "G06Q30/0256"
+    ],
+    "family": [
+      {
+        "number": "US12254490B1",
+        "relation": "Continuation",
+        "direction": "parent",
+        "title": "Combining content with a search result"
+      }
+    ],
+    "cited_by_count": 6
+  },
+  "analysis": {
+    "title_it": "Combinazione di risultati di ricerca con contenuti sponsorizzati",
+    "summary": "Il brevetto descrive un metodo per combinare un risultato di ricerca organico con un contenuto sponsorizzato (ad esempio un annuncio) quando entrambi sono associati alla stessa entità o brand, creando una singola unità di contenuto combinata. Questa unità può essere ulteriormente arricchita con contenuti di entità correlate (ad esempio retailer del brand) identificate tramite grafi di relazioni, con link e informazioni aggiuntive selezionate anche tramite asta.",
+    "theme": "passaggi_snippet",
+    "seo_relevance": 3,
+    "scope": "Google Search, risultati di ricerca organici e sponsorizzati",
+    "what_it_claims": "Le rivendicazioni indipendenti (1, 8, 15) coprono un metodo implementato su computer che riceve un input da un dispositivo client, ottiene un primo contenuto da una prima fonte usando quell'input, ottiene un secondo contenuto da una seconda fonte, combina i due contenuti in una singola unità combinata, e arricchisce questa unità per includere link a multiple fonti di informazioni su un elemento visivamente identificabile dal risultato combinato. L'arricchimento viene eseguito secondo le preferenze del fornitore del secondo contenuto. L'unità combinata arricchita viene fornita come risposta all'input, per essere visualizzata nella stessa pagina insieme a un terzo contenuto ottenuto da una terza fonte.\n\nLe rivendicazioni dipendenti aggiungono dettagli rilevanti. La rivendicazione 2 specifica che ottenere il secondo contenuto include determinare che il secondo contenuto e il primo contenuto sono associati allo stesso brand, e che il secondo contenuto nella unità combinata non duplica informazioni già identificate nel primo contenuto. La rivendicazione 3 prevede l'identificazione di una o più entità correlate allo stesso brand. La rivendicazione 4 specifica che identificare le entità correlate include l'uso di un grafo di entità correlate. La rivendicazione 5 contempla che ottenere il primo contenuto possa comprendere ottenere una risposta generata in risposta all'input. La rivendicazione 6 prevede che l'arricchimento possa includere l'aggiunta di un link a una landing page associata al primo contenuto idoneo. La rivendicazione 7 specifica che l'arricchimento può includere la determinazione di un formato per il contenuto incluso nella unità combinata e la formattazione del primo contenuto secondo il formato determinato.",
+    "seo_reading": "La descrizione contempla scenari in cui un risultato di ricerca organico (ad esempio il primo risultato per una query come \"shoes\") associato a un brand viene combinato con un contenuto sponsorizzato (ad esempio un annuncio) dello stesso brand per creare una singola unità presentabile come risultato di ricerca. La descrizione menziona che questa combinazione può avvenire quando il primo risultato è in un \"top set of search results\" e quando esiste un \"eligible content item\" associato allo stesso brand del primo risultato.\n\nLa descrizione contempla l'uso di un data store di brands (132) per determinare se contenuti diversi sono associati allo stesso brand, e un data store di entities (133) per identificare entità correlate. Viene menzionato esplicitamente l'uso di \"a graph of related entities\" per determinare entità commercialmente correlate, come retailer del brand. La descrizione include esempi di contenuti che possono essere aggiunti alla unità combinata: immagini pubblicitarie, visual URL, testo, link a landing page, mappe, indirizzi fisici, orari, recensioni, controlli per ottenere indicazioni stradali, e \"retailer information\" (234) con link cliccabili a pagine di vari retailer.\n\nLa descrizione contempla che la selezione di contenuti da entità correlate possa avvenire tramite asta, usando criteri di selezione che includono \"performance information\" relativa alle entità correlate o ai contenuti identificati. Viene menzionato che i content sponsor possono specificare preferenze su quali caratteristiche dei contenuti includere e che la selezione può dipendere dal tipo di dispositivo dell'utente. La descrizione contempla anche la monetizzazione delle interazioni con il materiale incluso dal contenuto sponsorizzato, potenzialmente a un tasso diverso da quello standard.\n\nPer la SEO, questo potrebbe significare che quando un sito compare come primo risultato organico per una query brand-related e contemporaneamente esiste un annuncio dello stesso brand, il risultato organico potrebbe essere visivamente modificato o arricchito con elementi pubblicitari. Questo potrebbe ridurre la visibilità del risultato organico puro o, al contrario, aumentarne l'attrattiva se il contenuto combinato risulta più ricco. L'aspetto delle entità correlate suggerirebbe che anche retailer o partner commerciali potrebbero ottenere visibilità all'interno di questo formato combinato, potenzialmente sottraendo clic al sito del brand principale. Tuttavia, la descrizione non specifica soglie, frequenze o condizioni precise per l'attivazione di questo meccanismo.",
+    "limits": [
+      "Il brevetto non dimostra che questo meccanismo sia attualmente in uso in Google Search, né fornisce evidenze di implementazione in produzione.",
+      "Non specifica quali tipologie di query o contesti attiverebbero la creazione di contenuti combinati, né con quale frequenza questo formato verrebbe mostrato rispetto ai risultati standard.",
+      "Non chiarisce come verrebbe gestita la distinzione visiva tra contenuto organico e sponsorizzato nella unità combinata, aspetto rilevante per la trasparenza verso gli utenti.",
+      "Essendo parte di una famiglia di continuation (US12254490B1), le rivendicazioni potrebbero sovrapporsi con altri brevetti della stessa famiglia senza costituire protezioni indipendenti."
+    ],
+    "implications": [
+      "Mantenere coerenza tra contenuti organici e sponsorizzati per lo stesso brand, evitando duplicazioni di informazioni che potrebbero risultare ridondanti se combinati.",
+      "Considerare che la presenza simultanea di risultati organici forti e campagne sponsorizzate per lo stesso brand potrebbe portare a formati di presentazione diversi da quelli tradizionali.",
+      "Curare le relazioni con entità commercialmente correlate (retailer, partner) che potrebbero ottenere visibilità attraverso meccanismi di arricchimento dei risultati del brand principale.",
+      "Prestare attenzione alla qualità e completezza delle informazioni strutturate associate al brand (indirizzi, orari, recensioni) che potrebbero essere utilizzate per arricchire risultati combinati."
+    ],
+    "key_terms": [
+      {
+        "term": "combined content item",
+        "explanation": "Una singola unità di contenuto che combina un risultato di ricerca organico con un contenuto sponsorizzato, presentabile come risultato di ricerca"
+      },
+      {
+        "term": "eligible content item",
+        "explanation": "Un contenuto (tipicamente sponsorizzato) identificato come idoneo per la presentazione insieme ai risultati di ricerca, selezionato in base alla query e altri criteri"
+      },
+      {
+        "term": "graph of related entities",
+        "explanation": "Una struttura a grafo utilizzata per determinare entità correlate a un'entità principale, ad esempio per identificare retailer associati a un brand"
+      },
+      {
+        "term": "augmenting",
+        "explanation": "Il processo di arricchimento della unità combinata con contenuti aggiuntivi da entità correlate, inclusi link, testo pubblicitario e informazioni commerciali"
+      },
+      {
+        "term": "same brand",
+        "explanation": "Criterio di associazione tra risultato organico e contenuto sponsorizzato basato sull'appartenenza allo stesso brand o entità"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-15T07:54:17.267711Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.07587239999999999
+}
