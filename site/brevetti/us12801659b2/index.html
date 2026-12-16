@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US12801659B2: Categorizzazione delle query basata sui risultati immagine — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un sistema per classificare le query di ricerca immagini analizzando i risultati visivi restituiti e i dati di comportamento degli utenti. Le immagini più cliccate vengono annotate automaticamente (volti, colori dominanti, screenshot, testo) e queste annotazioni alimentano class" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us12801659b2/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US12801659B2: Categorizzazione delle query basata sui risultati immagine — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un sistema per classificare le query di ricerca immagini analizzando i risultati visivi restituiti e i dati di comportamento degli utenti. Le immagini più cliccate vengono annotate automaticamente (volti, colori dominanti, screenshot, testo) e queste annotazioni alimentano class" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us12801659b2/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US12801659B2",
+      "item": "https://www.osservatorioseo.com/brevetti/us12801659b2/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US12801659B2: Categorizzazione delle query basata sui risultati immagine",
+  "description": "Il brevetto descrive un sistema per classificare le query di ricerca immagini analizzando i risultati visivi restituiti e i dati di comportamento degli utenti. Le immagini pi\u00f9 cliccate vengono annotate automaticamente (volti, colori dominanti, screenshot, testo) e queste annotazioni alimentano classificatori che assegnano categorie alle query, permettendo di riordinare i risultati futuri in base alla corrispondenza tra categoria della query e contenuto visivo dell\u0027immagine.",
+  "articleBody": "Il brevetto descrive un sistema per classificare le query di ricerca immagini analizzando i risultati visivi restituiti e i dati di comportamento degli utenti. Le immagini pi\u00f9 cliccate vengono annotate automaticamente (volti, colori dominanti, screenshot, testo) e queste annotazioni alimentano classificatori che assegnano categorie alle query, permettendo di riordinare i risultati futuri in base alla corrispondenza tra categoria della query e contenuto visivo dell\u0027immagine.\n\nLa rivendicazione indipendente 1 protegge un sistema di machine learning che addestra un classificatore di query utilizzando un training dataset composto da query di esempio, set di feature vectors che rappresentano immagini risultato per quella query, e la categorizzazione corretta. Il sistema processa i feature vectors con il classificatore per generare una classificazione, aggiorna una distribuzione di pesi che indica l\u0027importanza degli esempi nel training set confrontando la classificazione generata con quella corretta, e addestra il classificatore dando maggiore focus agli esempi con pesi aumentati (rivendicazione 1). La rivendicazione 2 specifica che i pesi vengono aumentati quando la classificazione \u00e8 incorretta, mentre la rivendicazione 3 indica che vengono diminuiti quando \u00e8 corretta. La rivendicazione 4 estende l\u0027uso del classificatore addestrato per processare una query in input e restituire una probabilit\u00e0 che quella query richieda immagini di una particolare categoria.\n\nLa rivendicazione 5 aggiunge che ciascuna immagine risultato \u00e8 associata a score e user behavior data che indica l\u0027interazione degli utenti con quella immagine quando \u00e8 stata presentata come risultato. La rivendicazione 6 specifica che i dati comportamentali comprendono click data relativo alla selezione dell\u0027immagine. Le rivendicazioni 7 e 8 dettagliano che i click data includono la durata di visualizzazione (dwell time), distinguendo tra long click (visualizzazione prolungata, superiore a 1 minuto secondo la descrizione) e short click (visualizzazione breve, inferiore a 30 secondi).\n\nLa rivendicazione 9 descrive l\u0027applicazione pratica: ricevuta una search query, il sistema determina un set di immagini risultato, processa la query con il classificatore per determinare una o pi\u00f9 categorie, processa i risultati con un categorizer engine per determinare quali immagini appartengono a quelle categorie, e determina un ranking delle immagini basato sull\u0027associazione con le categorie della query. La rivendicazione 10 specifica un esempio di categorizzazione: determinare quanti volti sono presenti in ciascuna immagine.\n\nLe rivendicazioni indipendenti 11 e 17 riformulano il metodo in forma di computer-implemented method e computer-readable media. La rivendicazione 11 specifica che i feature vectors possono rappresentare sia informazioni associate al contenuto visivo delle immagini sia aspetti dei documenti che contengono le immagini. Le rivendicazioni 18, 19 e 20 elencano tipi specifici di classificatori: diverse-homogeneous query classifier (probabilit\u00e0 che la query richieda immagini diverse), screenshot query classifier (probabilit\u00e0 che richieda screenshot), e graph query classifier (probabilit\u00e0 che richieda grafici o chart).\n\nLa descrizione contempla diversi image annotators che estraggono informazioni dal contenuto visivo (blocco 132a-f, FIG. 1B): un face annotator determina numero e dimensione dei volti, un fingerprint annotator estrae feature visive condensate per confrontare similarit\u00e0 tra immagini, uno screenshot annotator identifica gli screenshot, un text annotator rileva presenza di testo, un graph/chart annotator identifica grafici e diagrammi, e un dominant color annotator determina se un\u0027immagine ha un colore dominante. Questi annotatori processano le immagini che hanno superato una soglia di interazione utente, ad esempio selezionate almeno dieci volte (descrizione generale).\n\nLa descrizione fornisce un esempio concreto di euristica semplice per la categorizzazione: se almeno il 70% delle prime 20 immagini pi\u00f9 cliccate per una query hanno il rosso come colore dominante, la query viene categorizzata come \"red query\" e il sistema pu\u00f2 riordinare i risultati aumentando il ranking di tutte le immagini annotate con rosso dominante. Il testo sottolinea che questo approccio funzionerebbe in tutte le lingue senza necessit\u00e0 di traduzione e sarebbe pi\u00f9 robusto rispetto all\u0027analisi testuale della query (non promuoverebbe immagini rosse per \"red sea\").\n\nPer la SEO delle immagini, questo brevetto potrebbe significare che Google Image Search consideri non solo segnali testuali (anchor text, caption, alt text) ma anche il contenuto visivo effettivo delle immagini in relazione ai pattern di click degli utenti. Se molti utenti cliccano su immagini con determinate caratteristiche visive per una query, il sistema potrebbe imparare a privilegiare immagini con quelle caratteristiche per query simili. Il clustering basato su fingerprint (classifier 133b) potrebbe essere usato per gestire i duplicati: se esistono pochi cluster grandi, la query sarebbe specifica e i duplicati non verrebbero penalizzati; se esistono molti cluster piccoli, i duplicati potrebbero essere demoted.\n\nLa descrizione menziona esplicitamente che il sistema pu\u00f2 funzionare sia on-line (durante il processing della query) sia off-line (precalcolando associazioni query-categoria), suggerendo flessibilit\u00e0 implementativa. Il rank modifier engine 256 (FIG. 2) fornisce segnali aggiuntivi al ranking engine 252 basati su questa categorizzazione. Tuttavia, resta al condizionale se e come questi segnali vengano effettivamente pesati rispetto agli altri fattori di ranking tradizionali.",
+  "wordCount": 784,
+  "datePublished": "2026-12-16T04:50:29.852240+00:00",
+  "dateModified": "2026-12-16T04:50:29.852240+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us12801659b2/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Query categorization based on image results",
+    "identifier": "US12801659B2",
+    "url": "https://patents.google.com/patent/US12801659B2/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US12801659B2</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; BREVETTO CONCESSO · US12801659B2</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Categorizzazione delle query basata sui risultati immagine</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Query categorization based on image results</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un sistema per classificare le query di ricerca immagini analizzando i risultati visivi restituiti e i dati di comportamento degli utenti. Le immagini più cliccate vengono annotate automaticamente (volti, colori dominanti, screenshot, testo) e queste annotazioni alimentano classificatori che assegnano categorie alle query, permettendo di riordinare i risultati futuri in base alla corrispondenza tra categoria della query e contenuto visivo dell&#39;immagine.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Google Image Search, ranking immagini</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">17 Novembre 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2009-12-29</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Active</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Segnali di comportamento degli utenti</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">20</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La rivendicazione indipendente 1 protegge un sistema di machine learning che addestra un classificatore di query utilizzando un training dataset composto da query di esempio, set di feature vectors che rappresentano immagini risultato per quella query, e la categorizzazione corretta. Il sistema processa i feature vectors con il classificatore per generare una classificazione, aggiorna una distribuzione di pesi che indica l&#39;importanza degli esempi nel training set confrontando la classificazione generata con quella corretta, e addestra il classificatore dando maggiore focus agli esempi con pesi aumentati (rivendicazione 1). La rivendicazione 2 specifica che i pesi vengono aumentati quando la classificazione è incorretta, mentre la rivendicazione 3 indica che vengono diminuiti quando è corretta. La rivendicazione 4 estende l&#39;uso del classificatore addestrato per processare una query in input e restituire una probabilità che quella query richieda immagini di una particolare categoria.</p>
+      <p>La rivendicazione 5 aggiunge che ciascuna immagine risultato è associata a score e user behavior data che indica l&#39;interazione degli utenti con quella immagine quando è stata presentata come risultato. La rivendicazione 6 specifica che i dati comportamentali comprendono click data relativo alla selezione dell&#39;immagine. Le rivendicazioni 7 e 8 dettagliano che i click data includono la durata di visualizzazione (dwell time), distinguendo tra long click (visualizzazione prolungata, superiore a 1 minuto secondo la descrizione) e short click (visualizzazione breve, inferiore a 30 secondi).</p>
+      <p>La rivendicazione 9 descrive l&#39;applicazione pratica: ricevuta una search query, il sistema determina un set di immagini risultato, processa la query con il classificatore per determinare una o più categorie, processa i risultati con un categorizer engine per determinare quali immagini appartengono a quelle categorie, e determina un ranking delle immagini basato sull&#39;associazione con le categorie della query. La rivendicazione 10 specifica un esempio di categorizzazione: determinare quanti volti sono presenti in ciascuna immagine.</p>
+      <p>Le rivendicazioni indipendenti 11 e 17 riformulano il metodo in forma di computer-implemented method e computer-readable media. La rivendicazione 11 specifica che i feature vectors possono rappresentare sia informazioni associate al contenuto visivo delle immagini sia aspetti dei documenti che contengono le immagini. Le rivendicazioni 18, 19 e 20 elencano tipi specifici di classificatori: diverse-homogeneous query classifier (probabilità che la query richieda immagini diverse), screenshot query classifier (probabilità che richieda screenshot), e graph query classifier (probabilità che richieda grafici o chart).</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla diversi image annotators che estraggono informazioni dal contenuto visivo (blocco 132a-f, FIG. 1B): un face annotator determina numero e dimensione dei volti, un fingerprint annotator estrae feature visive condensate per confrontare similarità tra immagini, uno screenshot annotator identifica gli screenshot, un text annotator rileva presenza di testo, un graph/chart annotator identifica grafici e diagrammi, e un dominant color annotator determina se un&#39;immagine ha un colore dominante. Questi annotatori processano le immagini che hanno superato una soglia di interazione utente, ad esempio selezionate almeno dieci volte (descrizione generale).</p>
+      <p>La descrizione fornisce un esempio concreto di euristica semplice per la categorizzazione: se almeno il 70% delle prime 20 immagini più cliccate per una query hanno il rosso come colore dominante, la query viene categorizzata come &#34;red query&#34; e il sistema può riordinare i risultati aumentando il ranking di tutte le immagini annotate con rosso dominante. Il testo sottolinea che questo approccio funzionerebbe in tutte le lingue senza necessità di traduzione e sarebbe più robusto rispetto all&#39;analisi testuale della query (non promuoverebbe immagini rosse per &#34;red sea&#34;).</p>
+      <p>Per la SEO delle immagini, questo brevetto potrebbe significare che Google Image Search consideri non solo segnali testuali (anchor text, caption, alt text) ma anche il contenuto visivo effettivo delle immagini in relazione ai pattern di click degli utenti. Se molti utenti cliccano su immagini con determinate caratteristiche visive per una query, il sistema potrebbe imparare a privilegiare immagini con quelle caratteristiche per query simili. Il clustering basato su fingerprint (classifier 133b) potrebbe essere usato per gestire i duplicati: se esistono pochi cluster grandi, la query sarebbe specifica e i duplicati non verrebbero penalizzati; se esistono molti cluster piccoli, i duplicati potrebbero essere demoted.</p>
+      <p>La descrizione menziona esplicitamente che il sistema può funzionare sia on-line (durante il processing della query) sia off-line (precalcolando associazioni query-categoria), suggerendo flessibilità implementativa. Il rank modifier engine 256 (FIG. 2) fornisce segnali aggiuntivi al ranking engine 252 basati su questa categorizzazione. Tuttavia, resta al condizionale se e come questi segnali vengano effettivamente pesati rispetto agli altri fattori di ranking tradizionali.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto non dimostra che questo sistema sia attualmente in uso in Google Image Search, né fornisce indicazioni sul peso relativo di questi segnali rispetto ai fattori di ranking tradizionali basati su testo e link.</li>
+      <li>La descrizione non specifica soglie concrete per la maggior parte dei classificatori (tranne l&#39;esempio del 70% per il colore rosso), né chiarisce come vengano gestiti conflitti tra categorie multiple assegnate alla stessa query.</li>
+      <li>Non viene dimostrato che l&#39;analisi del contenuto visivo sia determinante per il ranking finale: il brevetto descrive un segnale aggiuntivo che potrebbe avere peso marginale rispetto ad altri fattori.</li>
+      <li>Trattandosi di un brevetto del 2009 con continuation fino al 2023, non è chiaro se le implementazioni attuali utilizzino ancora gli stessi approcci o abbiano adottato tecniche più moderne di computer vision e deep learning.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Ottimizzare gli attributi alt, caption e testo circostante le immagini resta fondamentale indipendentemente da questo brevetto, poiché questi elementi sono comunque segnali di ranking consolidati e accessibili ai crawler.</li>
+      <li class="pl-2">Considerare la coerenza tra il contenuto visivo effettivo delle immagini e l&#39;intento della query: se gli utenti cercano volti per una query, fornire immagini con volti chiaramente visibili potrebbe migliorare i segnali di engagement.</li>
+      <li class="pl-2">Monitorare i dati di click e dwell time sulle immagini nei propri analytics può fornire indicazioni su quali contenuti visivi risuonano con gli utenti per determinate query, indipendentemente dall&#39;applicazione di questo brevetto.</li>
+      <li class="pl-2">Evitare duplicati esatti di immagini a meno che non si tratti di query molto specifiche dove l&#39;immagine canonica è attesa dagli utenti, privilegiando invece varietà visiva quando appropriato.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">user behavior data</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Dati che indicano l&#39;interazione degli utenti con un&#39;immagine risultato, includendo numero di selezioni e durata di visualizzazione</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">long click</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Visualizzazione prolungata di un&#39;immagine dopo la selezione (superiore a 1 minuto), interpretata come segnale di rilevanza</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">short click</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Visualizzazione breve di un&#39;immagine dopo la selezione (inferiore a 30 secondi), interpretata come mancanza di rilevanza</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">image annotator</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Componente che analizza il contenuto visivo di un&#39;immagine ed estrae informazioni specifiche come numero di volti, colori dominanti, presenza di testo</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">query classifier</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Sistema di machine learning addestrato a determinare la probabilità che una query appartenga a una specifica categoria basandosi sui feature vectors delle immagini risultato</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">fingerprint</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Rappresentazione condensata delle feature visive di un&#39;immagine, utilizzata per confrontare similarità tra immagini e identificare duplicati</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">diverse-homogeneous query classifier</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Classificatore che determina se una query richiede immagini diverse tra loro o omogenee, basandosi sul clustering dei risultati</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; FAMIGLIA BREVETTUALE</h2>
+    <p class="text-sm text-on-surface-variant mb-4">Pubblicazioni collegate per priorità. Una continuation estende la tutela dello stesso trovato: non è una prova indipendente.</p>
+    <div class="flex flex-col divide-y divide-outline-variant border-t border-b border-outline-variant">
+      <a href="https://patents.google.com/patent/US12210564B2/en" rel="nofollow noopener" target="_blank" class="py-3 flex items-baseline gap-4 group hover:bg-surface-container-lowest transition-colors">
+        <span class="text-sm font-mono text-white shrink-0 w-44">US12210564B2</span>
+        <span class="flex-1 text-sm text-on-surface-variant group-hover:text-primary-container">Query categorization based on image results</span>
+        <span class="text-[10px] font-mono uppercase text-outline shrink-0">Continuation</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US12801659B2/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 16 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>

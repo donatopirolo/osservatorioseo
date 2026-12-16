@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US12769743B2",
+    "title": "Search result annotations",
+    "abstract": "A flexible annotation framework normalizes auxiliary information from diverse sources, ranks the information for an individual search result, and provides a lightweight or full display of the auxiliary information in an annotation for the search result. An annotation thus displays information not typically part of the details included in the search result. An example method comprises, for at least one item in a search result page, identifying at least one annotation of a first annotation type in an annotation data store that references the item, identifying at least one annotation for a second annotation type in an annotation data store that references the item, ranking the annotation of the first annotation type and the annotation of the second annotation type and providing the highest ranked annotation as part of a search result for the item in the search result page.",
+    "claims": [
+      "1 . A method comprising: generating a response to a query from information associated with a primary source; generating a first annotation and a second annotation from a domain distinct from the primary source, the first annotation including a first snippet of text from a first resource associated with the domain and the second annotation including a second snippet of text from a second resource associated with the domain; providing a search result for the query that includes the response, the first annotation and the second annotation; and causing the search result to be displayed, the search result displaying the first annotation and the second annotation in a carousel interface and the search result including a first control identifying the domain and a second control identifying the domain, the first control displaying the first annotation and being selectable to navigate to the first resource and the second control displaying the second annotation and being selectable to navigate to the second resource, the first resource being different from the second resource.",
+      "2 . The method of claim 1 , wherein the domain is associated with an icon and providing the search result includes providing the icon for display with the first annotation and the second annotation.",
+      "3 . The method of claim 1 , wherein the domain is associated with a domain name and providing the search result includes providing the domain name for display with the first annotation and the second annotation.",
+      "4 . The method of claim 1 , further comprising: generating a third annotation from the domain; and ranking the third annotation with respect to the first annotation and the second annotation, wherein the search result provided does not include the third annotation based on a rank of the third annotation with respect to the first annotation and the second annotation.",
+      "5 . The method of claim 1 , further comprising: generating a third annotation including a summary, wherein causing the search result to be displayed further includes displaying the third annotation.",
+      "6 . A non-transitory computer-readable medium storing instructions that, when executed by a processor, cause the processor to: generate a response to a query from information associated with a primary source; generate a first annotation and a second annotation from a domain distinct from the primary source, the first annotation including a first snippet of text from a first resource associated with the domain and the second annotation including a second snippet of text from a second resource associated with the domain; provide a search result for the query that includes the response, the first annotation and the second annotation; and cause the search result to be displayed, the search result displaying the first annotation and the second annotation in a carousel interface and the search result including a first control and a second control identifying the domain, the first control displaying the first annotation and being selectable to navigate to the first resource and the second control displaying the second annotation and being selectable to navigate to the second resource, the first resource being different from the second resource.",
+      "7 . The non-transitory computer-readable medium of claim 6 , wherein the domain is associated with a domain name and providing the search result includes providing the domain name for display with the first annotation and the second annotation.",
+      "8 . The non-transitory computer-readable medium of claim 6 further storing instructions that, when executed by the processor, further cause the processor to: generate a third annotation including a summary, wherein causing the search result to be displayed further includes displaying the third annotation.",
+      "9 . A method comprising: receiving a query that identifies a category; generating a response to the query from information associated with a primary source, the response identifying a first item and a second item in the category; generating a first annotation for the response from a first source distinct from the primary source, the first annotation representing a first webpage where the first item is identified in a first list of two or more top-ranked items in the category, the first annotation including a title of the first webpage and a link to the first webpage; generating a second annotation for the response from a second source distinct from the primary source and the first source, the second annotation representing a second webpage where the second item is identified in a second list of top-ranked items in the category; and providing a search result for the query that includes the response, the first annotation, and the second annotation.",
+      "10 . The method of claim 9 , wherein the first annotation is displayed in a first control selectable to display the first webpage and the second annotation is displayed in a second control selectable to display the second webpage.",
+      "11 . The method of claim 9 , wherein the first annotation includes a first control selectable to display the first webpage and the second annotation includes a second control selectable to display the second webpage.",
+      "12 . The method of claim 9 , wherein the first webpage is associated with an icon and providing the search result includes providing the icon for display with the first annotation.",
+      "13 . The method of claim 9 , wherein the first webpage is associated with a domain name and providing the search result includes providing the domain name for display with the first annotation.",
+      "14 . The method of claim 9 , further comprising: generating a third annotation from a third source distinct from the primary source, the first source, and the second source, the third annotation representing a third webpage where the first item or the second item is identified in a third list of top-ranked items in the category; and including the third annotation in the search result.",
+      "15 . The method of claim 9 , wherein the first annotation includes an image of the first item and the second annotation includes an image of the second item.",
+      "16 . A non-transitory computer-readable medium storing instructions that, when executed by a processor, cause the processor to: receive a query that identifies a category; generate a response to the query from information associated with a primary source, the response identifying a first item and a second item in the category; generate a first annotation for the response from a first source distinct from the primary source, the first annotation representing a first webpage where the first item is identified in a first list of two or more top-ranked items in the category, the first annotation including a title of the first webpage and a link to the first webpage; generate a second annotation for the response from a second resource distinct from the primary source and the first source, the second annotation representing a second webpage where the second item is identified in a second list of top-ranked items in the category; and provide a search result for the query that includes the response, the first annotation, and the second annotation.",
+      "17 . The non-transitory computer-readable medium of claim 16 , wherein the first annotation is displayed in a first control selectable to display the first webpage and the second annotation is displayed in a second control selectable to display the second webpage.",
+      "18 . The non-transitory computer-readable medium of claim 16 , wherein the first webpage is associated with an icon and providing the search result includes providing the icon for display with the first annotation."
+    ],
+    "independent_claims": [
+      "1 . A method comprising: generating a response to a query from information associated with a primary source; generating a first annotation and a second annotation from a domain distinct from the primary source, the first annotation including a first snippet of text from a first resource associated with the domain and the second annotation including a second snippet of text from a second resource associated with the domain; providing a search result for the query that includes the response, the first annotation and the second annotation; and causing the search result to be displayed, the search result displaying the first annotation and the second annotation in a carousel interface and the search result including a first control identifying the domain and a second control identifying the domain, the first control displaying the first annotation and being selectable to navigate to the first resource and the second control displaying the second annotation and being selectable to navigate to the second resource, the first resource being different from the second resource.",
+      "6 . A non-transitory computer-readable medium storing instructions that, when executed by a processor, cause the processor to: generate a response to a query from information associated with a primary source; generate a first annotation and a second annotation from a domain distinct from the primary source, the first annotation including a first snippet of text from a first resource associated with the domain and the second annotation including a second snippet of text from a second resource associated with the domain; provide a search result for the query that includes the response, the first annotation and the second annotation; and cause the search result to be displayed, the search result displaying the first annotation and the second annotation in a carousel interface and the search result including a first control and a second control identifying the domain, the first control displaying the first annotation and being selectable to navigate to the first resource and the second control displaying the second annotation and being selectable to navigate to the second resource, the first resource being different from the second resource.",
+      "9 . A method comprising: receiving a query that identifies a category; generating a response to the query from information associated with a primary source, the response identifying a first item and a second item in the category; generating a first annotation for the response from a first source distinct from the primary source, the first annotation representing a first webpage where the first item is identified in a first list of two or more top-ranked items in the category, the first annotation including a title of the first webpage and a link to the first webpage; generating a second annotation for the response from a second source distinct from the primary source and the first source, the second annotation representing a second webpage where the second item is identified in a second list of top-ranked items in the category; and providing a search result for the query that includes the response, the first annotation, and the second annotation.",
+      "16 . A non-transitory computer-readable medium storing instructions that, when executed by a processor, cause the processor to: receive a query that identifies a category; generate a response to the query from information associated with a primary source, the response identifying a first item and a second item in the category; generate a first annotation for the response from a first source distinct from the primary source, the first annotation representing a first webpage where the first item is identified in a first list of two or more top-ranked items in the category, the first annotation including a title of the first webpage and a link to the first webpage; generate a second annotation for the response from a second resource distinct from the primary source and the first source, the second annotation representing a second webpage where the second item is identified in a second list of top-ranked items in the category; and provide a search result for the query that includes the response, the first annotation, and the second annotation."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Denise Ho",
+      "Grzegorz Glowaty",
+      "Reed TAYLOR",
+      "Tom Murphy",
+      "Juro Gottweis"
+    ],
+    "priority_date": "2020-06-25",
+    "filing_date": "2024-12-09",
+    "publication_date": "2026-10-20",
+    "status": "Active",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/90",
+      "G06F16/95",
+      "G06F16/953",
+      "G06F16/951",
+      "G06F16/20",
+      "G06F16/24",
+      "G06F16/245",
+      "G06F16/2457",
+      "G06F16/24573",
+      "G06F16/24578",
+      "G06F40/00",
+      "G06F40/10",
+      "G06F40/166",
+      "G06F40/169",
+      "G06N20/00"
+    ],
+    "family": [
+      {
+        "number": "US12164527B2",
+        "relation": "Continuation",
+        "direction": "parent",
+        "title": "Search result annotations"
+      }
+    ],
+    "cited_by_count": 3
+  },
+  "analysis": {
+    "title_it": "Annotazioni per risultati di ricerca da fonti diverse",
+    "summary": "Il brevetto descrive un framework per arricchire i risultati di ricerca con annotazioni provenienti da fonti secondarie (repository diversi da quello primario). Le annotazioni vengono normalizzate, classificate per tipo, assegnate a punteggi e poi rankate tra loro per determinare quali mostrare accanto a ciascun risultato.",
+    "theme": "passaggi_snippet",
+    "seo_relevance": 3,
+    "scope": "Risultati di ricerca generici, marketplace, entità",
+    "what_it_claims": "Le rivendicazioni indipendenti (1, 6, 9, 16) coprono un metodo e un sistema per generare annotazioni multiple per un item in una pagina di risultati. La rivendicazione 1 descrive la generazione di una risposta a una query da una fonte primaria, la generazione di una prima e una seconda annotazione da un dominio distinto dalla fonte primaria, ciascuna contenente uno snippet di testo da risorse diverse associate al dominio, e la visualizzazione di queste annotazioni in un'interfaccia carousel con controlli selezionabili per navigare verso le risorse originali. La rivendicazione 9 copre un caso specifico per query che identificano una categoria: la risposta identifica item nella categoria, le annotazioni rappresentano pagine web dove gli item compaiono in liste di top-ranked items nella categoria, includendo titolo e link alla pagina.\n\nLe rivendicazioni dipendenti aggiungono dettagli implementativi. La rivendicazione 2 contempla l'uso di icone associate al dominio. La rivendicazione 3 prevede la visualizzazione del nome di dominio. La rivendicazione 4 introduce il ranking di una terza annotazione che può essere esclusa dalla visualizzazione in base al suo rank rispetto alle altre. La rivendicazione 5 aggiunge annotazioni di tipo summary. Le rivendicazioni 10-11 specificano che le annotazioni possono essere visualizzate in controlli selezionabili. La rivendicazione 12-13 ripetono icone e nomi di dominio. La rivendicazione 14 contempla annotazioni da una terza fonte. La rivendicazione 15 prevede l'inclusione di immagini degli item nelle annotazioni.",
+    "seo_reading": "La descrizione contempla un sistema di annotazioni molto più articolato delle rivendicazioni. Il paragrafo relativo a FIG. 2 e FIG. 3 descrive un formato normalizzato per le annotazioni (blocco 300) che include: item identifier, annotation type, payload con dati per versione light e full, score generato dall'annotator, e feature set per il ranking. La descrizione elenca numerosi tipi di annotazione possibili: mention annotations da articoli che menzionano l'item (snippet o summary), editorial rating annotations con valutazioni da fonti curate, top-ranked annotations che indicano presenza in liste \"top X\" di una categoria, review annotations di tipo pro/con basate su aspetti più menzionati nelle recensioni utente, query-based review snippet che mostrano recensioni contenenti termini di query rari o descrittivi, new release annotations per item nuovi, query context annotations che enfatizzano attributi del prodotto corrispondenti a termini di misura nella query, description annotations con descrizioni complete, multimedia annotations che puntano a video/audio da fonti autorevoli, prior query annotations per item già ricercati dall'utente.\n\nIl sistema contempla due livelli di scoring (paragrafi relativi a FIG. 2): ogni annotator assegna uno score alle proprie annotazioni (eventualmente tramite modello machine-learned addestrato con rater umani), poi un annotator engine 127 ranka annotazioni di tipi diversi usando un modello machine-learned (NG3 menzionato) addestrato facendo rankare a rater umani annotazioni di tipi diversi per lo stesso item. La descrizione specifica che il modello può essere riaddestrato per includere nuovi tipi o penalizzare annotatori che \"gonfiano\" i punteggi. Il sistema potrebbe quindi premiare o penalizzare certe fonti di annotazioni in base a valutazioni di qualità.\n\nPer la SEO, questo framework potrebbe significare che contenuti secondari (articoli che menzionano prodotti, liste \"best of\", recensioni utente) potrebbero influenzare la presentazione dei risultati anche se non il ranking primario. Un sito che produce liste curate di \"top X\" in categorie specifiche potrebbe vedere i propri contenuti utilizzati come annotazioni per risultati di ricerca di marketplace. Contenuti editoriali autorevoli che recensiscono o menzionano prodotti/servizi potrebbero essere estratti come snippet nelle annotazioni. La presenza di recensioni utente che menzionano termini specifici della query potrebbe essere valorizzata. Tuttavia la descrizione è chiara nel dire che le annotazioni forniscono \"auxiliary information\" e \"justification for ranking\" ma non che determinano il ranking stesso.",
+    "limits": [
+      "Il brevetto non dimostra che questo sistema sia attivo in Google Search per il web aperto: gli esempi mostrano prevalentemente contesti di marketplace (prodotti, app) e la descrizione menziona esplicitamente \"marketplace environment\" come caso d'uso primario.",
+      "Non è specificato quali fonti esterne forniscano annotazioni né con quale frequenza vengano aggiornate. Il brevetto descrive un framework aperto ma non identifica partner o criteri di selezione delle fonti.",
+      "Il brevetto non chiarisce se e come la presenza o assenza di annotazioni influenzi il ranking primario degli item, limitandosi a dire che le annotazioni forniscono \"insight into the ranking\" già determinato.",
+      "La descrizione contempla annotazioni basate su comportamento utente pregresso (prior query annotations) ma solo \"if the user has consented\", senza specificare come questo consenso sia gestito o quanto questo tipo sia effettivamente utilizzato."
+    ],
+    "implications": [
+      "Produrre contenuti di qualità che menzionano, recensiscono o classificano prodotti/servizi in modo autorevole potrebbe renderli candidati per essere estratti come annotazioni, aumentando la visibilità indiretta anche senza ranking diretto.",
+      "Per siti di e-commerce o marketplace, raccogliere recensioni utente dettagliate che menzionino attributi specifici e casi d'uso potrebbe migliorare la presentazione dei risultati tramite annotazioni contestuali.",
+      "Creare liste curate e ben documentate di \"top X\" in categorie specifiche potrebbe posizionare i contenuti come fonti per annotazioni di tipo top-ranked, con link di ritorno verso le pagine originali.",
+      "Mantenere descrizioni complete e ben strutturate degli item, anche quando non visualizzate di default, potrebbe renderle utilizzabili per annotazioni di tipo description in contesti appropriati."
+    ],
+    "key_terms": [
+      {
+        "term": "annotation",
+        "explanation": "Informazione ausiliaria su un item nei risultati di ricerca, proveniente da fonti secondarie o da dati del repository primario non inclusi convenzionalmente nel risultato"
+      },
+      {
+        "term": "primary source",
+        "explanation": "Il repository principale interrogato dal motore di ricerca per trovare item responsivi alla query"
+      },
+      {
+        "term": "annotation type",
+        "explanation": "Categoria di annotazione che determina la natura dell'informazione ausiliaria: mention, review, top-ranked, editorial rating, description, multimedia, query context, etc."
+      },
+      {
+        "term": "lightweight annotation",
+        "explanation": "Versione compatta di un'annotazione, visualizzata inizialmente su schermi con spazio limitato, espandibile a versione full"
+      },
+      {
+        "term": "annotator",
+        "explanation": "Modulo software che genera annotazioni di un tipo specifico e assegna loro uno score, può essere interno o esterno al sistema di ricerca"
+      },
+      {
+        "term": "annotator engine",
+        "explanation": "Componente che aggrega annotazioni di tipi diversi per uno stesso item e le ranka tra loro usando un modello machine-learned"
+      },
+      {
+        "term": "carousel interface",
+        "explanation": "Interfaccia utente che visualizza annotazioni multiple in formato scorrevole orizzontalmente"
+      },
+      {
+        "term": "query-based review snippet",
+        "explanation": "Annotazione che estrae da recensioni utente passaggi contenenti termini della query rari o descrittivi, evidenziandoli"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-16T04:51:04.194278Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.07506096
+}
