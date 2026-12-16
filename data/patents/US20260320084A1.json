@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US20260320084A1",
+    "title": "Query Expansion by Prompting Large Language Models",
+    "abstract": "The present disclosure provides systems and methods for query expansion that utilize the generative abilities of machine-learned language models, such as, for example, so-called Large Language Models (LLMs).",
+    "claims": [
+      "1 . A computer-implemented method for information retrieval, the method comprising: obtaining, by a computing system comprising one or more computing devices, a query; generating, by the computing system, a model input comprising a combination of the query and a model prompt, wherein the model prompt comprises a chain of thought prompt that instructs a machine-learned language model to provide a rationale for its output; processing, by the computing system, the model input with the machine-learned language model to generate, as an output of the machine-learned language model, a model output; generating, by the computing system, an expanded query based on the query and the model output; and providing, by the computing system, the expanded query as an input to an information retrieval system to receive a set of results as an output of the information retrieval system.",
+      "2 . The computer-implemented method of claim 1 , wherein the machine-learned language model comprises a general-purpose model that has not been fine-tuned on a query expansion task.",
+      "3 . The computer-implemented method of claim 1 , wherein the model input further comprises one or more pseudo-relevance feedback documents that have been retrieved based on the query.",
+      "4 . The computer-implemented method of claim 1 , wherein generating, by the computing system, the expanded query based on the query and the model output comprises concatenating, by the computing system, the query and the model output to generate the expanded query.",
+      "5 . A computing system for information retrieval, the computing system comprising: one or more processors; and one or more non-transitory computer-readable media that collectively store instructions that, when executed by the one or more processors, cause the computing system to perform operations, the operations comprising: obtaining, by the computing system, a query; generating, by the computing system, a model input comprising a combination of the query and a model prompt, wherein the model prompt comprises a zero-shot model prompt that specifies a task to be performed without providing any additional training data or examples; processing, by the computing system, the model input with a machine-learned language model to generate, as an output of the machine-learned language model, a model output; generating, by the computing system, an expanded query based on the query and the model output; and providing, by the computing system, the expanded query as an input to an information retrieval system to receive a set of results as an output of the information retrieval system.",
+      "6 . The computing system of claim 5 , wherein the machine-learned language model comprises a general-purpose model that has not been fine-tuned on a query expansion task.",
+      "7 . The computing system of claim 5 , wherein the model input further comprises one or more pseudo-relevance feedback documents that have been retrieved based on the query.",
+      "8 . The computing system of claim 5 , wherein generating, by the computing system, the expanded query based on the query and the model output comprises concatenating, by the computing system, the query and the model output to generate the expanded query.",
+      "9 . The computing system of claim 5 , wherein the model prompt instructs the machine-learned language model to generate a list of keywords for the query.",
+      "10 . The computing system of claim 5 , wherein the model prompt instructs the machine-learned language model to generate a passage that responds to the query.",
+      "11 . One or more non-transitory computer-readable media that collectively store instructions that, when executed by a computing system, cause the computing system to perform operations, the operations comprising: obtaining, by the computing system, a query; generating, by the computing system, a model input comprising a combination of the query and a model prompt, wherein the model prompt instructs a machine-learned language model to generate a list of keywords for the query; processing, by the computing system, the model input with the machine-learned language model to generate, as an output of the machine-learned language model, a model output; generating, by the computing system, an expanded query based on the query and the model output; and providing, by the computing system, the expanded query as an input to an information retrieval system to receive a set of results as an output of the information retrieval system.",
+      "12 . The one or more non-transitory computer-readable media of claim 11 , wherein the machine-learned language model comprises a general-purpose model that has not been fine-tuned on a query expansion task.",
+      "13 . The one or more non-transitory computer-readable media of claim 11 , wherein the model input further comprises one or more pseudo-relevance feedback documents that have been retrieved based on the query.",
+      "14 . The one or more non-transitory computer-readable media of claim 11 , wherein generating, by the computing system, the expanded query based on the query and the model output comprises concatenating, by the computing system, the query and the model output to generate the expanded query.",
+      "15 . The one or more non-transitory computer-readable media of claim 11 , wherein the model prompt comprises a zero-shot model prompt that specifies a task to be performed without providing any additional training data or examples.",
+      "16 . The computer-implemented method of claim 1 , wherein the model output comprises a plurality of query expansion terms.",
+      "17 . The computer-implemented method of claim 1 , wherein the model output comprises an answer to the query.",
+      "18 . The computer-implemented method of claim 1 , wherein the model output comprises an answer to the query that follows a rationale supporting the answer.",
+      "19 . The computer-implemented method of claim 1 , wherein the information retrieval system is configured for sparse retrieval.",
+      "20 . The computer-implemented method of claim 16 , comprising: retrieving one or more documents; and providing the one or more documents in the model input, the one or more documents comprising the plurality of query expansion terms; wherein the machine-learned language model attends over the plurality of query expansion terms in the one or more documents to generate the model output comprising the plurality of query expansion terms."
+    ],
+    "independent_claims": [
+      "1 . A computer-implemented method for information retrieval, the method comprising: obtaining, by a computing system comprising one or more computing devices, a query; generating, by the computing system, a model input comprising a combination of the query and a model prompt, wherein the model prompt comprises a chain of thought prompt that instructs a machine-learned language model to provide a rationale for its output; processing, by the computing system, the model input with the machine-learned language model to generate, as an output of the machine-learned language model, a model output; generating, by the computing system, an expanded query based on the query and the model output; and providing, by the computing system, the expanded query as an input to an information retrieval system to receive a set of results as an output of the information retrieval system.",
+      "5 . A computing system for information retrieval, the computing system comprising: one or more processors; and one or more non-transitory computer-readable media that collectively store instructions that, when executed by the one or more processors, cause the computing system to perform operations, the operations comprising: obtaining, by the computing system, a query; generating, by the computing system, a model input comprising a combination of the query and a model prompt, wherein the model prompt comprises a zero-shot model prompt that specifies a task to be performed without providing any additional training data or examples; processing, by the computing system, the model input with a machine-learned language model to generate, as an output of the machine-learned language model, a model output; generating, by the computing system, an expanded query based on the query and the model output; and providing, by the computing system, the expanded query as an input to an information retrieval system to receive a set of results as an output of the information retrieval system.",
+      "11 . One or more non-transitory computer-readable media that collectively store instructions that, when executed by a computing system, cause the computing system to perform operations, the operations comprising: obtaining, by the computing system, a query; generating, by the computing system, a model input comprising a combination of the query and a model prompt, wherein the model prompt instructs a machine-learned language model to generate a list of keywords for the query; processing, by the computing system, the model input with the machine-learned language model to generate, as an output of the machine-learned language model, a model output; generating, by the computing system, an expanded query based on the query and the model output; and providing, by the computing system, the expanded query as an input to an information retrieval system to receive a set of results as an output of the information retrieval system."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Rolf Jagerman",
+      "Honglei Zhuang",
+      "Zhen Qin",
+      "Michael Bendersky",
+      "Xuanhui Wang"
+    ],
+    "priority_date": "2023-05-03",
+    "filing_date": "2024-05-03",
+    "publication_date": "2026-10-15",
+    "status": "Pending",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/30",
+      "G06F16/33",
+      "G06F16/3331",
+      "G06F16/3332",
+      "G06F16/3338",
+      "G06F16/332",
+      "G06F16/3325",
+      "G06F16/3326",
+      "G06F16/3334",
+      "G06N20/00",
+      "G06N3/00",
+      "G06N3/02",
+      "G06N3/04",
+      "G06N3/045",
+      "G06N3/0455"
+    ],
+    "family": [],
+    "cited_by_count": 3
+  },
+  "analysis": {
+    "title_it": "Espansione delle query tramite prompting di LLM",
+    "summary": "Il brevetto descrive un metodo per espandere le query di ricerca utilizzando modelli linguistici di grandi dimensioni (LLM) tramite tecniche di prompting. Invece di affidarsi esclusivamente ai documenti pseudo-rilevanti (PRF), il sistema genera termini aggiuntivi per la query originale attraverso prompt specifici (zero-shot, chain-of-thought, o richieste di keyword) inviati a un LLM, poi concatena l'output del modello alla query per inviarla a un sistema di information retrieval.",
+    "theme": "query_comprensione",
+    "seo_relevance": 3,
+    "scope": "Information retrieval systems, non specificato se Search web",
+    "what_it_claims": "La rivendicazione indipendente 1 copre un metodo che prevede: ottenere una query; generare un model input combinando la query con un model prompt, dove il prompt è un chain of thought prompt che istruisce un modello linguistico a fornire una rationale per il suo output; processare il model input con il modello linguistico per generare un model output; generare una expanded query basata sulla query e sul model output; fornire l'expanded query a un information retrieval system per ricevere risultati.\n\nLa rivendicazione indipendente 5 copre un sistema che utilizza un zero-shot model prompt, che specifica un task da eseguire senza fornire training data o esempi aggiuntivi. La rivendicazione indipendente 11 copre istruzioni che utilizzano un prompt che istruisce il modello a generare una lista di keyword per la query.\n\nLe rivendicazioni dipendenti aggiungono dettagli rilevanti: la rivendicazione 2, 6 e 12 specificano che il modello linguistico può essere un general-purpose model non fine-tuned sul task di query expansion. Le rivendicazioni 3, 7, 13 e 20 contemplano l'inclusione di uno o più pseudo-relevance feedback documents nel model input. Le rivendicazioni 4, 8 e 14 specificano che l'expanded query può essere generata concatenando la query originale e il model output. Le rivendicazioni 9 e 10 specificano che il prompt può istruire il modello a generare una lista di keyword o un passage che risponde alla query. Le rivendicazioni 16-18 specificano che il model output può comprendere query expansion terms, una risposta alla query, o una risposta seguita da una rationale. La rivendicazione 19 specifica che l'information retrieval system può essere configurato per sparse retrieval.",
+    "seo_reading": "La descrizione contempla diverse forme di prompt per l'espansione delle query. Un esempio di zero-shot prompt è \"Write a passage that answers the following query: {query}\" o \"Write a list of keywords for the following query: {query}\". Un esempio di chain of thought prompt include \"Answer the following query: {query} Give the rationale before answering.\" La descrizione indica che i CoT prompt istruiscono il modello a scomporre la query step-by-step, generando un numero maggiore di keyword utilizzabili per l'espansione.\n\nLa descrizione contempla l'inclusione opzionale di pseudo-relevance feedback documents nel model input, con esempi come \"Write a list of keywords for the given query based on the context: Context: {PRF doc 1} {PRF doc 2} {PRF doc 3} Query: {query} Keywords:\". La descrizione afferma che l'uso di PRF documents può migliorare le performance fornendo contesto aggiuntivo al modello linguistico.\n\nLa descrizione contempla che l'expanded query possa essere formulata come q′= Concat(q,q,q,q,q, LM(prompt_q)), dove la query originale viene ripetuta cinque volte per aumentarne il peso relativo rispetto all'output del modello, che potrebbe essere più lungo. La descrizione indica che questo approccio potrebbe essere preferibile rispetto alla generazione di un passage completo perché genera una lista più mirata di keyword direttamente rilevanti, riducendo i termini irrilevanti e il costo computazionale.\n\nPer la SEO, questo brevetto potrebbe indicare che Google stia esplorando metodi di query understanding che vanno oltre il matching lessicale tradizionale e i PRF classici, incorporando la conoscenza implicita nei modelli linguistici. Se implementato, potrebbe significare che le query degli utenti vengono arricchite con termini semanticamente correlati prima del retrieval, potenzialmente favorendo contenuti che coprono concetti correlati anche senza match lessicale esatto. Tuttavia, la descrizione non specifica se questo sistema sia destinato a Google Search o ad altri contesti di information retrieval.",
+    "limits": [
+      "Il brevetto è una domanda (A1), non ancora concessa, e non dimostra che Google applichi questa tecnologia in Search o in alcun prodotto in produzione.",
+      "La descrizione non specifica l'ambito applicativo: potrebbe riguardare sistemi di retrieval interni, cloud storage, o altri contesti diversi dalla ricerca web pubblica.",
+      "Non fornisce evidenze su quali segnali o criteri determinino quando applicare l'espansione delle query o come questa interagisca con altri sistemi di ranking.",
+      "Non dimostra che l'uso di LLM per query expansion produca risultati superiori ai metodi tradizionali in contesti di produzione reali, solo che è tecnicamente possibile."
+    ],
+    "implications": [
+      "Continuare a creare contenuti che coprono un topic in modo completo, includendo termini semanticamente correlati e varianti linguistiche naturali, non solo keyword esatte.",
+      "Strutturare i contenuti in modo che rispondano chiaramente alle query degli utenti, fornendo rationale e contesto, poiché questi elementi potrebbero essere valorizzati in sistemi di retrieval avanzati.",
+      "Mantenere coerenza tematica e profondità nei contenuti, dato che sistemi di espansione semantica potrebbero favorire pagine che trattano concetti correlati in modo organico.",
+      "Non ottimizzare specificatamente per questo brevetto, ma continuare a seguire best practice di contenuto di qualità che risponde alle intenzioni degli utenti in modo naturale e completo."
+    ],
+    "key_terms": [
+      {
+        "term": "chain of thought prompt",
+        "explanation": "Un tipo di prompt che istruisce il modello linguistico a fornire una rationale o spiegazione per il suo output, guidando la generazione in modo strutturato"
+      },
+      {
+        "term": "zero-shot model prompt",
+        "explanation": "Un prompt che specifica un task da eseguire senza fornire esempi o training data aggiuntivi, facendo affidamento sulla conoscenza pre-esistente del modello"
+      },
+      {
+        "term": "pseudo-relevance feedback documents",
+        "explanation": "Documenti recuperati in base alla query originale e trattati come pseudo-rilevanti per estrarre termini aggiuntivi per l'espansione"
+      },
+      {
+        "term": "expanded query",
+        "explanation": "La query arricchita con termini aggiuntivi generati dal modello linguistico, ottenuta concatenando la query originale e l'output del modello"
+      },
+      {
+        "term": "general-purpose model",
+        "explanation": "Un modello linguistico non fine-tuned su task specifici di query expansion, utilizzabile per diversi tipi di query e domini senza training aggiuntivo"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-16T20:00:31.421877Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.06317364
+}
