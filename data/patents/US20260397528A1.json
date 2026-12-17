@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US20260397528A1",
+    "title": "Generating content items based on source document metadata using a generative neural network",
+    "abstract": "Methods, systems, and apparatus, including computer programs encoded on computer storage media, for generating content items based on source document metadata using a generative neural network. One of the methods include: receiving, from a user, a request to generate a content item using a generative neural network conditioned on a context input, wherein the context input comprises content derived from a source electronic document; obtaining metadata associated with the source electronic document; generating a prompt for the generative neural network based on the context input and the metadata associated with the source electronic document; processing the prompt using the generative neural network to generate the content item; and providing the content item for presentation to the user.",
+    "claims": [
+      "1 . A method performed by one or more computers, the method comprising: receiving a context input for a generative neural network, wherein the context input comprises content derived from a source electronic document; obtaining metadata associated with the source electronic document; generating a prompt for the generative neural network based on the context input and the metadata, the prompt comprising an indication that the source electronic document is excluded from training data on which the generative neural network has been trained; and generating a content item based on the prompt by using the generative neural network and at least an external tool.",
+      "2 . The method of claim 1 , wherein the external tool comprises a search engine.",
+      "3 . The method of claim 2 , wherein generating the content item based on the prompt by using the generative neural network and at least the external tool comprises: searching through one or more databases by using the search engine to retrieve data relevant to the derived content; and generating the content item by using the generative neural network to process at least the retrieved data.",
+      "4 . The method of claim 3 , wherein the search engine comprises an Internet search engine, and wherein the one or more databases comprise one or more databases available on the Internet.",
+      "5 . The method of claim 1 , wherein the metadata associated with the source electronic document comprises a publication date of the source electronic document.",
+      "6 . The method of claim 5 , wherein generating the prompt for the generative neural network based on the context input and the metadata comprises: obtaining a knowledge cutoff date of the generative neural network; generating an indication that the knowledge cutoff date predates the publication date of the source electronic document.",
+      "7 . The method of claim 1 , wherein the content derived from the source electronic document comprises content copied from the source electronic document.",
+      "8 . The method of claim 1 , wherein the content item includes one or more of: text data, image data, video data, or audio data.",
+      "9 . The method of claim 1 , further comprising providing the content item for presentation on a display device.",
+      "10 . The method of claim 9 , providing the content item for presentation to the user comprises providing the metadata together with the content item for presentation on the display device.",
+      "11 . A system comprising one or more computers and one or more storage devices storing instructions that, when executed by the one or more computers, cause the one or more computers to perform operations comprising: receiving a context input for a generative neural network, wherein the context input comprises content derived from a source electronic document; obtaining metadata associated with the source electronic document; generating a prompt for the generative neural network based on the context input and the metadata, the prompt comprising an indication that the source electronic document is excluded from training data on which the generative neural network has been trained; and generating a content item based on the prompt by using the generative neural network and at least an external tool.",
+      "12 . The system of claim 11 , wherein the external tool comprises a search engine.",
+      "13 . The system of claim 12 , wherein generating the content item based on the prompt by using the generative neural network and at least the external tool comprises: searching through one or more databases by using the search engine to retrieve data relevant to the derived content; and generating the content item by using the generative neural network to process at least the retrieved data.",
+      "14 . The system of claim 13 , wherein the search engine comprises an Internet search engine, and wherein the one or more databases comprise one or more databases available on the Internet.",
+      "15 . The system of claim 11 , wherein the metadata associated with the source electronic document comprises a publication date of the source electronic document.",
+      "16 . The system of claim 15 , wherein generating the prompt for the generative neural network based on the context input and the metadata comprises: obtaining a knowledge cutoff date of the generative neural network; generating an indication that the knowledge cutoff date predates the publication date of the source electronic document.",
+      "17 . The system of claim 11 , wherein the content derived from the source electronic document comprises content copied from the source electronic document.",
+      "18 . The system of claim 11 , wherein the content item includes one or more of: text data, image data, video data, or audio data.",
+      "19 . The system of claim 11 , wherein the operations further comprise providing the content item for presentation on a display device.",
+      "20 . One or more non-transitory computer storage media storing instructions that, when executed by one or more computers, cause the one or more computers to perform operations comprising: receiving a context input for a generative neural network, wherein the context input comprises content derived from a source electronic document; obtaining metadata associated with the source electronic document; generating a prompt for the generative neural network based on the context input and the metadata, the prompt comprising an indication that the source electronic document is excluded from training data on which the generative neural network has been trained; and generating a content item based on the prompt by using the generative neural network and at least an external tool."
+    ],
+    "independent_claims": [
+      "1 . A method performed by one or more computers, the method comprising: receiving a context input for a generative neural network, wherein the context input comprises content derived from a source electronic document; obtaining metadata associated with the source electronic document; generating a prompt for the generative neural network based on the context input and the metadata, the prompt comprising an indication that the source electronic document is excluded from training data on which the generative neural network has been trained; and generating a content item based on the prompt by using the generative neural network and at least an external tool.",
+      "11 . A system comprising one or more computers and one or more storage devices storing instructions that, when executed by the one or more computers, cause the one or more computers to perform operations comprising: receiving a context input for a generative neural network, wherein the context input comprises content derived from a source electronic document; obtaining metadata associated with the source electronic document; generating a prompt for the generative neural network based on the context input and the metadata, the prompt comprising an indication that the source electronic document is excluded from training data on which the generative neural network has been trained; and generating a content item based on the prompt by using the generative neural network and at least an external tool.",
+      "20 . One or more non-transitory computer storage media storing instructions that, when executed by one or more computers, cause the one or more computers to perform operations comprising: receiving a context input for a generative neural network, wherein the context input comprises content derived from a source electronic document; obtaining metadata associated with the source electronic document; generating a prompt for the generative neural network based on the context input and the metadata, the prompt comprising an indication that the source electronic document is excluded from training data on which the generative neural network has been trained; and generating a content item based on the prompt by using the generative neural network and at least an external tool."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Florian Nils Hartmann",
+      "Matthew Sharifi"
+    ],
+    "priority_date": null,
+    "filing_date": "2026-08-20",
+    "publication_date": "2026-12-10",
+    "status": "Pending",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/90",
+      "G06F16/93",
+      "G06F16/903",
+      "G06F16/9038"
+    ],
+    "family": [],
+    "cited_by_count": 0
+  },
+  "analysis": {
+    "title_it": "Generazione di contenuti tramite rete neurale usando metadati del documento sorgente",
+    "summary": "Il brevetto descrive un sistema che genera contenuti con una rete neurale generativa incorporando nel prompt non solo il contenuto fornito dall'utente, ma anche metadati del documento sorgente da cui quel contenuto è stato copiato o trasferito. I metadati includono data di pubblicazione, origine, autore e altre informazioni che il sistema ottiene automaticamente dall'operating system o tramite ricerca, per migliorare la qualità e pertinenza del contenuto generato.",
+    "theme": "selezione_fonti_ai",
+    "seo_relevance": 3,
+    "scope": "Applicazioni AI generative, non necessariamente Search web",
+    "what_it_claims": "La rivendicazione indipendente 1 copre un metodo che riceve un context input per una rete neurale generativa, dove il context input comprende contenuto derivato da un documento elettronico sorgente. Il sistema ottiene metadati associati al documento sorgente e genera un prompt che include un'indicazione che il documento sorgente è escluso dai dati di training su cui la rete neurale è stata addestrata. Il contenuto viene quindi generato usando la rete neurale e almeno uno strumento esterno.\n\nLe rivendicazioni dipendenti specificano che lo strumento esterno può essere un motore di ricerca (rivendicazione 2), in particolare un motore di ricerca Internet che recupera dati rilevanti da database disponibili online (rivendicazioni 3-4). La rivendicazione 5 specifica che i metadati possono includere la data di pubblicazione del documento sorgente. La rivendicazione 6 aggiunge che il sistema può ottenere la knowledge cutoff date della rete neurale e generare un'indicazione che questa data precede la data di pubblicazione del documento sorgente. La rivendicazione 7 precisa che il contenuto derivato può essere contenuto copiato dal documento sorgente. La rivendicazione 8 indica che il contenuto generato può includere dati testuali, immagine, video o audio. Le rivendicazioni 9-10 coprono la presentazione del contenuto generato su un display, eventualmente insieme ai metadati. Le rivendicazioni 11-20 riformulano le stesse protezioni come sistema e come media di storage non transitorio.",
+    "seo_reading": "La descrizione contempla diversi scenari applicativi. Nel paragrafo che descrive l'esempio con snippet di testo da una pagina web, si spiega che i metadati sulla data di creazione della pagina possono permettere alla rete neurale di generare risposte più pertinenti, specialmente quando il contenuto è successivo alla knowledge cutoff date del modello. In questo caso, la descrizione contempla che il sistema possa usare un motore di ricerca per recuperare informazioni aggiornate anziché affidarsi solo a informazioni obsolete disponibili durante il training.\n\nLa descrizione contempla che i metadati possano includere origine, data di creazione, data di pubblicazione, titolo, autore, versione, URL, hostname, dominio o indirizzo IP del documento sorgente. Per il contenuto derivato, i metadati possono includere data e ora della copia, posizione nel documento sorgente, contesto circostante e dimensione del contenuto.\n\nUn passaggio significativo spiega che quando i metadati indicano che lo snippet proviene da una fonte associata a un alto livello di accuratezza fattuale, la rete neurale può processare il context input normalmente. Se invece i metadati indicano bassa accuratezza fattuale, la rete neurale potrebbe generare un output che segnala la mancanza di accuratezza. Questo suggerirebbe che il sistema potrebbe valutare l'affidabilità delle fonti, anche se il brevetto non specifica come tale valutazione venga effettuata.\n\nLa descrizione contempla che il sistema possa ottenere i metadati dall'operating system del dispositivo o tramite un motore di ricerca che identifica un documento rilevante rispetto al contenuto derivato. Nel caso del motore di ricerca, il sistema cerca nel corpus per identificare un documento che soddisfi una soglia di rilevanza.\n\nPer la SEO, questo brevetto potrebbe indicare che Google stia sviluppando capacità per le sue AI generative di contestualizzare meglio le fonti da cui gli utenti copiano contenuti. Se implementato in Search o in AI Overview, potrebbe significare che la data di pubblicazione, l'autorevolezza percepita della fonte e altri metadati influenzerebbero come l'AI utilizza quel contenuto per generare risposte. Tuttavia, il brevetto non dimostra che questo meccanismo sia attivo in Search: l'ambito descritto riguarda applicazioni AI generiche dove gli utenti copiano contenuti da documenti.",
+    "limits": [
+      "Il brevetto è una domanda pendente (A1), non un brevetto concesso, e non fa parte di una famiglia con altre pubblicazioni verificabili.",
+      "L'ambito dichiarato riguarda applicazioni AI generative generiche, non specificamente Google Search o AI Overview: gli esempi includono dialog systems, code generation, image generation.",
+      "Il brevetto non specifica come il sistema valuti l'affidabilità o l'accuratezza fattuale delle fonti, né quali segnali utilizzi per tale valutazione.",
+      "Non dimostra che Google applichi questi metodi per selezionare o valutare fonti nelle risposte generative in Search, né che i metadati dei documenti influenzino il ranking o la selezione delle fonti."
+    ],
+    "implications": [
+      "Mantenere metadati accurati e accessibili sui propri contenuti (data di pubblicazione, autore, struttura) resta una buona pratica indipendentemente da questo brevetto, perché facilita l'attribuzione corretta.",
+      "Pubblicare contenuti su fonti con reputazione consolidata e segnali di affidabilità chiari (HTTPS, informazioni editoriali, trasparenza) rimane consigliabile per qualsiasi scenario di utilizzo da parte di sistemi automatici.",
+      "Considerare che i sistemi AI potrebbero in futuro contestualizzare meglio i contenuti copiati dagli utenti: fornire informazioni chiare su data, autore e contesto nei propri documenti è prudente.",
+      "Non modificare la strategia SEO assumendo che questo brevetto sia operativo: si tratta di una possibile direzione di sviluppo, non di una conferma di funzionalità attive."
+    ],
+    "key_terms": [
+      {
+        "term": "context input",
+        "explanation": "Input di contesto fornito dall'utente alla rete neurale generativa, che include contenuto derivato da un documento sorgente e fornisce il contesto per il contenuto da generare."
+      },
+      {
+        "term": "source electronic document",
+        "explanation": "Documento elettronico sorgente da cui l'utente ha copiato, trasferito o derivato il contenuto incluso nel context input, ad esempio una pagina web, un PDF, un'immagine o un file di codice."
+      },
+      {
+        "term": "metadata",
+        "explanation": "Metadati associati al documento sorgente o al contenuto derivato, come data di pubblicazione, origine, autore, URL, che il sistema ottiene automaticamente per arricchire il prompt."
+      },
+      {
+        "term": "knowledge cutoff date",
+        "explanation": "Data limite della conoscenza della rete neurale generativa, che rappresenta la data di pubblicazione più recente dei dati inclusi nel training set utilizzato per addestrare il modello."
+      },
+      {
+        "term": "external tool",
+        "explanation": "Strumento esterno utilizzato insieme alla rete neurale per generare il contenuto, tipicamente un motore di ricerca che recupera dati aggiornati da database online quando il contenuto sorgente è successivo alla knowledge cutoff date."
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-17T16:49:36.664624Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.07105344
+}
