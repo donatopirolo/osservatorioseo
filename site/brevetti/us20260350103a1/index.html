@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US20260350103A1: Estrazione di informazioni strutturate da pagine web tramite transformer — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un modello transformer per estrarre campi strutturati (titolo, prezzo, data, ecc.) da documenti web e altri documenti elettronici. Il sistema analizza simultaneamente la struttura DOM del documento (HTML, XML) e il testo attraverso pattern di attenzione multipli, consentendo l&#39;e" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us20260350103a1/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US20260350103A1: Estrazione di informazioni strutturate da pagine web tramite transformer — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un modello transformer per estrarre campi strutturati (titolo, prezzo, data, ecc.) da documenti web e altri documenti elettronici. Il sistema analizza simultaneamente la struttura DOM del documento (HTML, XML) e il testo attraverso pattern di attenzione multipli, consentendo l&#39;e" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us20260350103a1/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US20260350103A1",
+      "item": "https://www.osservatorioseo.com/brevetti/us20260350103a1/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US20260350103A1: Estrazione di informazioni strutturate da pagine web tramite transformer",
+  "description": "Il brevetto descrive un modello transformer per estrarre campi strutturati (titolo, prezzo, data, ecc.) da documenti web e altri documenti elettronici. Il sistema analizza simultaneamente la struttura DOM del documento (HTML, XML) e il testo attraverso pattern di attenzione multipli, consentendo l\u0027estrazione di informazioni anche da layout mai visti prima (zero-shot extraction).",
+  "articleBody": "Il brevetto descrive un modello transformer per estrarre campi strutturati (titolo, prezzo, data, ecc.) da documenti web e altri documenti elettronici. Il sistema analizza simultaneamente la struttura DOM del documento (HTML, XML) e il testo attraverso pattern di attenzione multipli, consentendo l\u0027estrazione di informazioni anche da layout mai visti prima (zero-shot extraction).\n\nLa rivendicazione indipendente 1 protegge un metodo per l\u0027estrazione di informazioni strutturate da documenti elettronici. Il metodo prevede l\u0027acquisizione di una sequenza di input associata a un documento elettronico strutturato, comprendente token strutturali mappati su una gerarchia ad albero del documento (come un DOM tree) e token di testo dalla sequenza testuale. Un modello transformer codifica questa sequenza generando una rappresentazione complessiva dei token che incorpora sia la gerarchia che il testo. Il transformer interrelaziona i token attraverso un layer di attenzione multi-direzionale che applica un pattern di attenzione relativa testo-a-testo, in cui ogni token testuale \u00e8 computazionalmente limitato ad attendere solo ai token circostanti entro un raggio di sequenza localizzato. Infine, il sistema estrae uno span di testo per i campi target dal documento basandosi sulla rappresentazione complessiva.\n\nLa rivendicazione 2 specifica che la gerarchia ad albero rappresenta un DOM tree graph e che il transformer interrelaziona i token strutturali tramite attenzione strutturale-a-strutturale su grafo di nodi. La rivendicazione 3 aggiunge che la sequenza di input pu\u00f2 comprendere un set di field token che rappresentano definizioni di intento per i campi target, con le informazioni di campo codificate congiuntamente. La rivendicazione 4 contempla che il transformer esegua anche cross-attention testo-a-strutturale che propaga contesto strutturale di alto livello dai token strutturali ai token testuali. La rivendicazione 5 descrive come i token strutturali vengano formulati al layer di input concatenando un tag embedding (che rappresenta un elemento di markup language) con un segment embedding che indica una modalit\u00e0 strutturale.\n\nLa rivendicazione 6 stabilisce che gli embedding per i token strutturali e testuali siano addestrabili in base a iperparametri selezionati durante il training, inclusi batch size, training epoch, optimizer type, learning rate schedule, initial learning rate o learning rate warmup step amount. La rivendicazione 7 protegge la capacit\u00e0 di zero-shot extraction: il modello viene addestrato su un primo documento con un primo layout di dominio, poi estrae span di testo da un secondo documento con un layout di dominio diverso mai visto, utilizzando un encoder strutturale condiviso globalmente tra domini. Le rivendicazioni 8-20 replicano questi elementi in forma di sistema di elaborazione e supporto di memorizzazione non transitorio.\n\nLa descrizione contempla un\u0027architettura a tre componenti: input layer, encoder e output layer (blocco 420-426, Figure 4B-C). L\u0027input layer costruisce tre tipi di token: field token (che rappresentano i campi da estrarre come \"title\", \"price\", \"date\"), token HTML o altri S-type (ogni nodo del DOM tree corrisponde a un token HTML, con l\u0027embedding che riassume il sottoalbero radicato in quel nodo), e text token (rappresentazioni di parole comuni nei modelli di linguaggio naturale). Ogni token viene convertito in un vettore di embedding d-dimensionale: i token di campo e testo concatenano word embedding e segment embedding, mentre i token HTML concatenano tag embedding e segment embedding.\n\nL\u0027encoder utilizza quattro pattern di attenzione distinti (descritti nella sezione \"Encoder\"): HTML-to-HTML attention (H2H) che modella relazioni tra token HTML tramite graph attention sul DOM tree, includendo connessioni con nodi padre, figli e fratelli; HTML-to-Text attention (H2T) dove ogni token HTML di nodo testuale attende a tutti i suoi token di testo con full attention; Text-to-HTML attention (T2H) che permette a ogni token testuale di comunicare con ogni token HTML, assorbendo rappresentazioni di alto livello; Text-to-Text attention (T2T) con relative position encoding, dove ogni token testuale attende solo ai token entro lo stesso text sequence e entro un raggio locale r, riducendo il costo computazionale quadratico. La descrizione specifica che con raggio r=1, ogni token attende solo a s\u00e9 stesso e ai token immediatamente adiacenti.\n\nLa descrizione contempla l\u0027applicazione a dataset WebSRC (3.214 pagine da 10 domini con 71 campi unici) e Common Crawl (pagine con annotazioni schema.org per Eventi, Prodotti e Film), come riportato in Table 1 (Figura 5). Gli esperimenti mostrano che il modello (chiamato \"WebFormer\" nella descrizione) potrebbe raggiungere miglioramenti di EM metric del 7.8% e 5.8% rispetto a baseline AVEQA e H-PLM su Products (Table 2, Figura 6A). La descrizione riporta che la capacit\u00e0 di zero-shot extraction consentirebbe al modello di ottenere EM scores intorno al 75% su campi generici come \"Name\" e \"Description\" senza training examples, mentre campi specifici di dominio come \"Location\" partirebbero da score vicini a 0 ma migliorerebbero drasticamente anche con uno o due esempi di training (Figura 10).\n\nPer la SEO, questo brevetto potrebbe indicare come Google elabori documenti strutturati per estrarre informazioni da presentare in Search, potenzialmente per featured snippet, knowledge panel o risposte dirette. L\u0027enfasi sulla comprensione congiunta di struttura HTML e testo suggerirebbe che markup semantico ben strutturato (DOM pulito, gerarchia logica) potrebbe facilitare l\u0027estrazione. La capacit\u00e0 di zero-shot extraction attraverso domini diversi indicherebbe che il sistema potrebbe generalizzare pattern appresi, rendendo meno critica la presenza di training data specifici per ogni sito. Tuttavia, la descrizione colloca esplicitamente l\u0027applicazione nell\u0027ambito di \"search query, analytics evaluation or other request\" senza specificare se si tratti di Google Search web o altri contesti (cloud documents, enterprise search).",
+  "wordCount": 869,
+  "datePublished": "2026-12-18T16:28:06.252988+00:00",
+  "dateModified": "2026-12-18T16:28:06.252988+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us20260350103a1/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Web page transformer for structure information extraction",
+    "identifier": "US20260350103A1",
+    "url": "https://patents.google.com/patent/US20260350103A1/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US20260350103A1</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; DOMANDA DI BREVETTO · US20260350103A1</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Estrazione di informazioni strutturate da pagine web tramite transformer</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Web page transformer for structure information extraction</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un modello transformer per estrarre campi strutturati (titolo, prezzo, data, ecc.) da documenti web e altri documenti elettronici. Il sistema analizza simultaneamente la struttura DOM del documento (HTML, XML) e il testo attraverso pattern di attenzione multipli, consentendo l&#39;estrazione di informazioni anche da layout mai visti prima (zero-shot extraction).</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Estrazione dati strutturati da documenti web, non Search ranking</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">05 Novembre 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2021-12-02</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Pending</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Passaggi, risposte dirette e snippet</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">20</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La rivendicazione indipendente 1 protegge un metodo per l&#39;estrazione di informazioni strutturate da documenti elettronici. Il metodo prevede l&#39;acquisizione di una sequenza di input associata a un documento elettronico strutturato, comprendente token strutturali mappati su una gerarchia ad albero del documento (come un DOM tree) e token di testo dalla sequenza testuale. Un modello transformer codifica questa sequenza generando una rappresentazione complessiva dei token che incorpora sia la gerarchia che il testo. Il transformer interrelaziona i token attraverso un layer di attenzione multi-direzionale che applica un pattern di attenzione relativa testo-a-testo, in cui ogni token testuale è computazionalmente limitato ad attendere solo ai token circostanti entro un raggio di sequenza localizzato. Infine, il sistema estrae uno span di testo per i campi target dal documento basandosi sulla rappresentazione complessiva.</p>
+      <p>La rivendicazione 2 specifica che la gerarchia ad albero rappresenta un DOM tree graph e che il transformer interrelaziona i token strutturali tramite attenzione strutturale-a-strutturale su grafo di nodi. La rivendicazione 3 aggiunge che la sequenza di input può comprendere un set di field token che rappresentano definizioni di intento per i campi target, con le informazioni di campo codificate congiuntamente. La rivendicazione 4 contempla che il transformer esegua anche cross-attention testo-a-strutturale che propaga contesto strutturale di alto livello dai token strutturali ai token testuali. La rivendicazione 5 descrive come i token strutturali vengano formulati al layer di input concatenando un tag embedding (che rappresenta un elemento di markup language) con un segment embedding che indica una modalità strutturale.</p>
+      <p>La rivendicazione 6 stabilisce che gli embedding per i token strutturali e testuali siano addestrabili in base a iperparametri selezionati durante il training, inclusi batch size, training epoch, optimizer type, learning rate schedule, initial learning rate o learning rate warmup step amount. La rivendicazione 7 protegge la capacità di zero-shot extraction: il modello viene addestrato su un primo documento con un primo layout di dominio, poi estrae span di testo da un secondo documento con un layout di dominio diverso mai visto, utilizzando un encoder strutturale condiviso globalmente tra domini. Le rivendicazioni 8-20 replicano questi elementi in forma di sistema di elaborazione e supporto di memorizzazione non transitorio.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla un&#39;architettura a tre componenti: input layer, encoder e output layer (blocco 420-426, Figure 4B-C). L&#39;input layer costruisce tre tipi di token: field token (che rappresentano i campi da estrarre come &#34;title&#34;, &#34;price&#34;, &#34;date&#34;), token HTML o altri S-type (ogni nodo del DOM tree corrisponde a un token HTML, con l&#39;embedding che riassume il sottoalbero radicato in quel nodo), e text token (rappresentazioni di parole comuni nei modelli di linguaggio naturale). Ogni token viene convertito in un vettore di embedding d-dimensionale: i token di campo e testo concatenano word embedding e segment embedding, mentre i token HTML concatenano tag embedding e segment embedding.</p>
+      <p>L&#39;encoder utilizza quattro pattern di attenzione distinti (descritti nella sezione &#34;Encoder&#34;): HTML-to-HTML attention (H2H) che modella relazioni tra token HTML tramite graph attention sul DOM tree, includendo connessioni con nodi padre, figli e fratelli; HTML-to-Text attention (H2T) dove ogni token HTML di nodo testuale attende a tutti i suoi token di testo con full attention; Text-to-HTML attention (T2H) che permette a ogni token testuale di comunicare con ogni token HTML, assorbendo rappresentazioni di alto livello; Text-to-Text attention (T2T) con relative position encoding, dove ogni token testuale attende solo ai token entro lo stesso text sequence e entro un raggio locale r, riducendo il costo computazionale quadratico. La descrizione specifica che con raggio r=1, ogni token attende solo a sé stesso e ai token immediatamente adiacenti.</p>
+      <p>La descrizione contempla l&#39;applicazione a dataset WebSRC (3.214 pagine da 10 domini con 71 campi unici) e Common Crawl (pagine con annotazioni schema.org per Eventi, Prodotti e Film), come riportato in Table 1 (Figura 5). Gli esperimenti mostrano che il modello (chiamato &#34;WebFormer&#34; nella descrizione) potrebbe raggiungere miglioramenti di EM metric del 7.8% e 5.8% rispetto a baseline AVEQA e H-PLM su Products (Table 2, Figura 6A). La descrizione riporta che la capacità di zero-shot extraction consentirebbe al modello di ottenere EM scores intorno al 75% su campi generici come &#34;Name&#34; e &#34;Description&#34; senza training examples, mentre campi specifici di dominio come &#34;Location&#34; partirebbero da score vicini a 0 ma migliorerebbero drasticamente anche con uno o due esempi di training (Figura 10).</p>
+      <p>Per la SEO, questo brevetto potrebbe indicare come Google elabori documenti strutturati per estrarre informazioni da presentare in Search, potenzialmente per featured snippet, knowledge panel o risposte dirette. L&#39;enfasi sulla comprensione congiunta di struttura HTML e testo suggerirebbe che markup semantico ben strutturato (DOM pulito, gerarchia logica) potrebbe facilitare l&#39;estrazione. La capacità di zero-shot extraction attraverso domini diversi indicherebbe che il sistema potrebbe generalizzare pattern appresi, rendendo meno critica la presenza di training data specifici per ogni sito. Tuttavia, la descrizione colloca esplicitamente l&#39;applicazione nell&#39;ambito di &#34;search query, analytics evaluation or other request&#34; senza specificare se si tratti di Google Search web o altri contesti (cloud documents, enterprise search).</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto è una domanda pendente (US20260350103A1), non ancora concessa, e fa parte di una famiglia con continuation (US12730846B2), quindi non costituisce evidenza indipendente di implementazione.</li>
+      <li>La descrizione non specifica se il sistema sia utilizzato in Google Search web: menziona genericamente &#34;search query, analytics evaluation or other request&#34; e gli esempi riguardano estrazione da pagine di e-commerce, eventi e film, non ranking o selezione di risultati di ricerca.</li>
+      <li>Gli esperimenti riportati utilizzano dataset pubblici (WebSRC, Common Crawl con annotazioni schema.org) e non dimostrano che Google applichi questo modello in produzione o che i segnali descritti influenzino il posizionamento.</li>
+      <li>L&#39;error analysis (sezione finale della descrizione) identifica problemi significativi: substring extraction, multiple occurrences, multi-object/value e range issues, suggerendo che il sistema potrebbe richiedere correzioni sostanziali per applicazioni reali.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Mantenere una struttura DOM pulita e semanticamente coerente: una gerarchia HTML logica con tag appropriati facilita qualsiasi sistema di estrazione informazioni, indipendentemente da questo brevetto.</li>
+      <li class="pl-2">Utilizzare markup strutturato come schema.org per campi chiave (prodotti, eventi, recensioni): i dati strutturati espliciti rimangono il modo più affidabile per comunicare informazioni a sistemi automatici.</li>
+      <li class="pl-2">Evitare layout eccessivamente complessi o annidamenti DOM profondi senza necessità: strutture più semplici sono più facilmente interpretabili da qualsiasi sistema di elaborazione automatica.</li>
+      <li class="pl-2">Assicurarsi che informazioni critiche (prezzi, date, nomi) siano presenti nel testo in forma chiara e non solo in attributi o script: i sistemi di estrazione testuale beneficiano di contenuto accessibile nel DOM.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">field token</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Token che rappresenta un campo specifico da estrarre dal documento, come &#34;title&#34;, &#34;price&#34; o &#34;date&#34;, codificato congiuntamente con la struttura e il testo</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">S type token</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Token associato alla struttura del documento (HTML, XML, ecc.), dove ogni nodo del DOM tree corrisponde a un token il cui embedding riassume il sottoalbero radicato in quel nodo</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">text-to-text relative attention pattern</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Pattern di attenzione in cui ogni token testuale attende solo ai token circostanti entro un raggio locale r nella sequenza, riducendo il costo computazionale quadratico</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">zero-shot extraction</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Capacità del modello di estrarre informazioni da documenti con layout di dominio mai visti durante il training, utilizzando un encoder strutturale condiviso globalmente tra domini</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">graph attention</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Meccanismo di attenzione che modella relazioni tra token strutturali attraverso il grafo del DOM tree, includendo connessioni con nodi padre, figli e fratelli</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">localized sequence radius</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Raggio limitato entro cui ogni token testuale può attendere ad altri token nella sequenza, definito dall&#39;iperparametro r (es. r=1 significa solo token adiacenti)</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; FAMIGLIA BREVETTUALE</h2>
+    <p class="text-sm text-on-surface-variant mb-4">Pubblicazioni collegate per priorità. Una continuation estende la tutela dello stesso trovato: non è una prova indipendente.</p>
+    <div class="flex flex-col divide-y divide-outline-variant border-t border-b border-outline-variant">
+      <a href="https://patents.google.com/patent/US12730846B2/en" rel="nofollow noopener" target="_blank" class="py-3 flex items-baseline gap-4 group hover:bg-surface-container-lowest transition-colors">
+        <span class="text-sm font-mono text-white shrink-0 w-44">US12730846B2</span>
+        <span class="flex-1 text-sm text-on-surface-variant group-hover:text-primary-container">Web page transformer for structure information extraction</span>
+        <span class="text-[10px] font-mono uppercase text-outline shrink-0">Continuation</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US20260350103A1/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 18 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>
