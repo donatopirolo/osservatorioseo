@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US20260310701A1: Sistema agente generativo per query multi-task di ricerca e sintesi — Brevetti Google</title>
+<meta name="description" content="Il brevetto descrive un sistema che utilizza modelli generativi con capacità agentiche per gestire query complesse che richiedono ricerca approfondita e sintesi. Il sistema elabora una query, genera un outline di ricerca suddiviso in topic e sub-topic, esegue ricerche multiple basate su questo outli" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us20260310701a1/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US20260310701A1: Sistema agente generativo per query multi-task di ricerca e sintesi — Brevetti Google" />
+<meta property="og:description" content="Il brevetto descrive un sistema che utilizza modelli generativi con capacità agentiche per gestire query complesse che richiedono ricerca approfondita e sintesi. Il sistema elabora una query, genera un outline di ricerca suddiviso in topic e sub-topic, esegue ricerche multiple basate su questo outli" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us20260310701a1/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US20260310701A1",
+      "item": "https://www.osservatorioseo.com/brevetti/us20260310701a1/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US20260310701A1: Sistema agente generativo per query multi-task di ricerca e sintesi",
+  "description": "Il brevetto descrive un sistema che utilizza modelli generativi con capacit\u00e0 agentiche per gestire query complesse che richiedono ricerca approfondita e sintesi. Il sistema elabora una query, genera un outline di ricerca suddiviso in topic e sub-topic, esegue ricerche multiple basate su questo outline e sintetizza le informazioni raccolte in una risposta strutturata. Il modello pu\u00f2 interfacciarsi con strumenti esterni, porre domande di chiarimento e rispondere a follow-up utilizzando il contesto preservato.",
+  "articleBody": "Il brevetto descrive un sistema che utilizza modelli generativi con capacit\u00e0 agentiche per gestire query complesse che richiedono ricerca approfondita e sintesi. Il sistema elabora una query, genera un outline di ricerca suddiviso in topic e sub-topic, esegue ricerche multiple basate su questo outline e sintetizza le informazioni raccolte in una risposta strutturata. Il modello pu\u00f2 interfacciarsi con strumenti esterni, porre domande di chiarimento e rispondere a follow-up utilizzando il contesto preservato.\n\nLa rivendicazione indipendente 1 copre un metodo che prevede: ottenere una search query; processarla con un modello generativo per generare un research outline composto da un overview topic prompt e una pluralit\u00e0 di sub-topic prompts; generare con il modello una pluralit\u00e0 di model-generated queries basate sull\u0027outline (una prima query per l\u0027overview e pi\u00f9 query per i sub-topic); eseguire ricerche multiple per determinare search results sets, ciascuno associato a una query generata; processare query originale, outline e almeno un sottoinsieme dei risultati con il modello generativo per generare una model-generated research synthesis che distilla le informazioni responsive ai prompt; fornire la sintesi per la visualizzazione.\n\nLe rivendicazioni dipendenti aggiungono dettagli rilevanti: la rivendicazione 2-4 introduce un compact generative model per determinare una query task classification che distingue tra general search task type, medical diagnostic task type e research task type, con pipeline differenziate per ciascuno. La rivendicazione 5-6 specifica che quando la query \u00e8 classificata come research task type viene trasmessa a un research query processing system. La rivendicazione 7 descrive il training del modello generativo: addestrato su chain-of-thought reasoning per scomporre task in sub-task, fine-tuned per generare research-focused outlines, e addestrato per interfacciarsi con external tools. La rivendicazione 8 copre la memorizzazione in cache dei risultati e della sintesi per gestire follow-up queries preservando il contesto. La rivendicazione 9-10 estende l\u0027input a text string pi\u00f9 input document e a query multimodali (immagine pi\u00f9 testo) processate da vision language model.\n\nLa rivendicazione indipendente 11 copre un sistema che: ottiene una query con multiple features; la processa con search engine per determinare search results; la classifica con un classification model per identificare un particular query type associato a research task con broad information request; in risposta processa query, subset dei risultati e un particular prompt con generative model per generare sub-topics e sub-topic queries; determina sub-topic search result sets; processa query, sub-topics e result sets per generare multi-part response con sub-topic headers e descriptions; fornisce la risposta in search results interface. Le rivendicazioni 12-13 introducono un first query classification model che determina se fornire la query al classification model e pu\u00f2 generare una first model-generated response basata sui risultati iniziali. La rivendicazione 14-15 prevede un selectable user interface element per attivare il processing generativo. La rivendicazione 17 specifica la struttura della multi-part response: introduction, conclusion, sub-topic headers e descriptions in formato strutturato. La rivendicazione 19 indica che i sub-topic search result sets possono essere determinati basandosi su knowledge graphs. La rivendicazione 20 descrive la presentazione: headers in grassetto, descriptions collapsabili, ciascuna con rispettivi search results.\n\nLa rivendicazione indipendente 21 copre un metodo che: ottiene search query via search interface; determina che \u00e8 associata a research-and-synthesis search task type; processa la query con generative model per generare model-generated question per ricevere additional information; fornisce la domanda all\u0027utente; ottiene additional input in risposta; processa query e input aggiuntivo per generare research outline con overview topic prompt, sub-topic prompts e search call associato a plurality of resources da interrogare; esegue first search basata su overview prompt e search call su first subset of resources; esegue plurality of second searches basate su sub-topic prompts su respective second subsets of resources; processa query, outline e risultati per generare model-generated research synthesis come detailed and organized distillation; genera model-generated response basata sulla sintesi; fornisce la risposta via search interface. La rivendicazione 22-23 copre follow-up queries: il sistema ottiene follow-up query, processa questa e la sintesi per generare second model-generated response, potendo determinare un particular resource associato al follow-up. La rivendicazione 24 specifica che la risposta include embedded citations con links a respective resources.\n\nLa descrizione contempla un sistema multi-pipeline (FIG. 9, blocco 900) in cui un AI handler classifier 908 e un breakdown classifier 914 determinano quale pipeline attivare. Il sistema pu\u00f2 generare clarifying questions prima di procedere (blocco 406 in FIG. 4, blocco 1006 in descrizione dettagliata) per ottenere contesto sufficiente. La descrizione menziona che il generative model pu\u00f2 essere un large language model fine-tuned per chain-of-thought processing e external tool interfacing, con capacit\u00e0 di invocare searches e interfacciarsi con altri modelli (paragrafo che descrive FIG. 4).\n\nLa descrizione contempla che il research outline pu\u00f2 includere identification of resources to interface with (paragrafo su FIG. 1), e che il sistema pu\u00f2 generare model-generated queries o database calls basati sulle entries dell\u0027outline. Il modello pu\u00f2 processare multimodal queries con vision language model (rivendicazione 10, descrizione FIG. 14B). La descrizione specifica che i sub-topic search result sets possono essere determinati based on one or more knowledge graphs (rivendicazione 19). Il sistema pu\u00f2 fornire train of thought reasoning per credibilit\u00e0 (paragrafo nella descrizione dettagliata su trasparenza).\n\nLa descrizione contempla diverse modalit\u00e0 di output: il model-generated response pu\u00f2 essere concise (couple of sentences or paragraphs), pu\u00f2 includere audio overview in podcast format generato via text-to-speech, o pu\u00f2 essere una model-generated webpage con images, texts, widgets, links pubblicata su webpage hosting platforms (paragrafo su model-generated response formats). La multi-part response pu\u00f2 includere expandable sections, structured format con introduction, headers in bold, collapsible descriptions (rivendicazione 20, FIG. 12).\n\nPer la SEO, questo potrebbe significare che Google stia sviluppando capacit\u00e0 per identificare query che richiedono ricerca approfondita (research-and-synthesis task type) e rispondere con sintesi strutturate generate da modelli che orchestrano ricerche multiple. Le fonti potrebbero essere selezionate in base a un research outline generato dal modello, con ricerche separate per topic principale e sub-topic. I contenuti potrebbero essere valutati per la loro capacit\u00e0 di rispondere a specifici sub-topic prompts generati dal sistema. Il sistema contempla l\u0027uso di knowledge graphs come fonte (rivendicazione 19), suggerendo che contenuti strutturati e ben collegati potrebbero avere vantaggio. La presenza di embedded citations (rivendicazione 24) indica che le fonti utilizzate verrebbero citate, potenzialmente con link.\n\nTuttavia, la descrizione non specifica criteri di ranking o selezione delle fonti oltre alla responsiveness ai prompts. Non \u00e8 chiaro quali segnali determinino quali resources interrogare nel search call, n\u00e9 come vengano selezionati i subset of search results da processare. La descrizione menziona che il sistema pu\u00f2 ridurre search time e redundant searches per l\u0027utente, ma dal punto di vista SEO questo potrebbe significare meno visibilit\u00e0 se le informazioni vengono sintetizzate senza click-through. Il fatto che sia una domanda di brevetto (A1) e che descriva capacit\u00e0 agentic avanzate suggerisce tecnologia in fase di sviluppo, non necessariamente in produzione.",
+  "wordCount": 1116,
+  "datePublished": "2026-12-19T15:35:23.274933+00:00",
+  "dateModified": "2026-12-19T15:35:23.274933+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us20260310701a1/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Generative Agentic System for Processing Multi-Task Queries",
+    "identifier": "US20260310701A1",
+    "url": "https://patents.google.com/patent/US20260310701A1/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US20260310701A1</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; DOMANDA DI BREVETTO · US20260310701A1</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Sistema agente generativo per query multi-task di ricerca e sintesi</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Generative Agentic System for Processing Multi-Task Queries</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto descrive un sistema che utilizza modelli generativi con capacità agentiche per gestire query complesse che richiedono ricerca approfondita e sintesi. Il sistema elabora una query, genera un outline di ricerca suddiviso in topic e sub-topic, esegue ricerche multiple basate su questo outline e sintetizza le informazioni raccolte in una risposta strutturata. Il modello può interfacciarsi con strumenti esterni, porre domande di chiarimento e rispondere a follow-up utilizzando il contesto preservato.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Google Search, risposte generative di ricerca</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">08 Ottobre 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2025-04-07</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Pending</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Risposte AI in Search: sintesi e scelta delle fonti</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★★☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">24</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La rivendicazione indipendente 1 copre un metodo che prevede: ottenere una search query; processarla con un modello generativo per generare un research outline composto da un overview topic prompt e una pluralità di sub-topic prompts; generare con il modello una pluralità di model-generated queries basate sull&#39;outline (una prima query per l&#39;overview e più query per i sub-topic); eseguire ricerche multiple per determinare search results sets, ciascuno associato a una query generata; processare query originale, outline e almeno un sottoinsieme dei risultati con il modello generativo per generare una model-generated research synthesis che distilla le informazioni responsive ai prompt; fornire la sintesi per la visualizzazione.</p>
+      <p>Le rivendicazioni dipendenti aggiungono dettagli rilevanti: la rivendicazione 2-4 introduce un compact generative model per determinare una query task classification che distingue tra general search task type, medical diagnostic task type e research task type, con pipeline differenziate per ciascuno. La rivendicazione 5-6 specifica che quando la query è classificata come research task type viene trasmessa a un research query processing system. La rivendicazione 7 descrive il training del modello generativo: addestrato su chain-of-thought reasoning per scomporre task in sub-task, fine-tuned per generare research-focused outlines, e addestrato per interfacciarsi con external tools. La rivendicazione 8 copre la memorizzazione in cache dei risultati e della sintesi per gestire follow-up queries preservando il contesto. La rivendicazione 9-10 estende l&#39;input a text string più input document e a query multimodali (immagine più testo) processate da vision language model.</p>
+      <p>La rivendicazione indipendente 11 copre un sistema che: ottiene una query con multiple features; la processa con search engine per determinare search results; la classifica con un classification model per identificare un particular query type associato a research task con broad information request; in risposta processa query, subset dei risultati e un particular prompt con generative model per generare sub-topics e sub-topic queries; determina sub-topic search result sets; processa query, sub-topics e result sets per generare multi-part response con sub-topic headers e descriptions; fornisce la risposta in search results interface. Le rivendicazioni 12-13 introducono un first query classification model che determina se fornire la query al classification model e può generare una first model-generated response basata sui risultati iniziali. La rivendicazione 14-15 prevede un selectable user interface element per attivare il processing generativo. La rivendicazione 17 specifica la struttura della multi-part response: introduction, conclusion, sub-topic headers e descriptions in formato strutturato. La rivendicazione 19 indica che i sub-topic search result sets possono essere determinati basandosi su knowledge graphs. La rivendicazione 20 descrive la presentazione: headers in grassetto, descriptions collapsabili, ciascuna con rispettivi search results.</p>
+      <p>La rivendicazione indipendente 21 copre un metodo che: ottiene search query via search interface; determina che è associata a research-and-synthesis search task type; processa la query con generative model per generare model-generated question per ricevere additional information; fornisce la domanda all&#39;utente; ottiene additional input in risposta; processa query e input aggiuntivo per generare research outline con overview topic prompt, sub-topic prompts e search call associato a plurality of resources da interrogare; esegue first search basata su overview prompt e search call su first subset of resources; esegue plurality of second searches basate su sub-topic prompts su respective second subsets of resources; processa query, outline e risultati per generare model-generated research synthesis come detailed and organized distillation; genera model-generated response basata sulla sintesi; fornisce la risposta via search interface. La rivendicazione 22-23 copre follow-up queries: il sistema ottiene follow-up query, processa questa e la sintesi per generare second model-generated response, potendo determinare un particular resource associato al follow-up. La rivendicazione 24 specifica che la risposta include embedded citations con links a respective resources.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla un sistema multi-pipeline (FIG. 9, blocco 900) in cui un AI handler classifier 908 e un breakdown classifier 914 determinano quale pipeline attivare. Il sistema può generare clarifying questions prima di procedere (blocco 406 in FIG. 4, blocco 1006 in descrizione dettagliata) per ottenere contesto sufficiente. La descrizione menziona che il generative model può essere un large language model fine-tuned per chain-of-thought processing e external tool interfacing, con capacità di invocare searches e interfacciarsi con altri modelli (paragrafo che descrive FIG. 4).</p>
+      <p>La descrizione contempla che il research outline può includere identification of resources to interface with (paragrafo su FIG. 1), e che il sistema può generare model-generated queries o database calls basati sulle entries dell&#39;outline. Il modello può processare multimodal queries con vision language model (rivendicazione 10, descrizione FIG. 14B). La descrizione specifica che i sub-topic search result sets possono essere determinati based on one or more knowledge graphs (rivendicazione 19). Il sistema può fornire train of thought reasoning per credibilità (paragrafo nella descrizione dettagliata su trasparenza).</p>
+      <p>La descrizione contempla diverse modalità di output: il model-generated response può essere concise (couple of sentences or paragraphs), può includere audio overview in podcast format generato via text-to-speech, o può essere una model-generated webpage con images, texts, widgets, links pubblicata su webpage hosting platforms (paragrafo su model-generated response formats). La multi-part response può includere expandable sections, structured format con introduction, headers in bold, collapsible descriptions (rivendicazione 20, FIG. 12).</p>
+      <p>Per la SEO, questo potrebbe significare che Google stia sviluppando capacità per identificare query che richiedono ricerca approfondita (research-and-synthesis task type) e rispondere con sintesi strutturate generate da modelli che orchestrano ricerche multiple. Le fonti potrebbero essere selezionate in base a un research outline generato dal modello, con ricerche separate per topic principale e sub-topic. I contenuti potrebbero essere valutati per la loro capacità di rispondere a specifici sub-topic prompts generati dal sistema. Il sistema contempla l&#39;uso di knowledge graphs come fonte (rivendicazione 19), suggerendo che contenuti strutturati e ben collegati potrebbero avere vantaggio. La presenza di embedded citations (rivendicazione 24) indica che le fonti utilizzate verrebbero citate, potenzialmente con link.</p>
+      <p>Tuttavia, la descrizione non specifica criteri di ranking o selezione delle fonti oltre alla responsiveness ai prompts. Non è chiaro quali segnali determinino quali resources interrogare nel search call, né come vengano selezionati i subset of search results da processare. La descrizione menziona che il sistema può ridurre search time e redundant searches per l&#39;utente, ma dal punto di vista SEO questo potrebbe significare meno visibilità se le informazioni vengono sintetizzate senza click-through. Il fatto che sia una domanda di brevetto (A1) e che descriva capacità agentic avanzate suggerisce tecnologia in fase di sviluppo, non necessariamente in produzione.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto non dimostra che questo sistema sia attivo in Google Search, né fornisce evidenze di deployment. È una domanda pendente (A1) del 2026 che descrive capacità potenziali.</li>
+      <li>Non specifica i criteri con cui vengono selezionate le risorse da interrogare nel search call, né i segnali di ranking per determinare quali search results includere nei subset processati dal modello.</li>
+      <li>Non chiarisce se e come i contenuti citati nelle sintesi ricevano traffico o visibilità, né quale impatto abbiano le embedded citations sulla distribuzione del valore tra le fonti.</li>
+      <li>La descrizione contempla uso in research tasks, ma non definisce soglie o caratteristiche precise per classificare una query come research-and-synthesis task type rispetto ad altri tipi.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Strutturare i contenuti in modo che rispondano chiaramente a domande specifiche su sub-topic di un argomento più ampio, facilitando l&#39;estrazione di informazioni per sintesi tematiche.</li>
+      <li class="pl-2">Investire in contenuti che forniscono informazioni organizzate e complete su topic complessi, con sezioni distinte per diversi aspetti dell&#39;argomento, aumentando la probabilità di essere fonti utili per ricerche approfondite.</li>
+      <li class="pl-2">Mantenere dati strutturati e collegamenti a knowledge graph dove appropriato, dato che la descrizione contempla l&#39;uso di knowledge graphs come fonte per i sub-topic search result sets.</li>
+      <li class="pl-2">Considerare che query complesse potrebbero generare sintesi che riducono la necessità di visitare più pagine, rendendo importante la distintività e il valore aggiunto dei contenuti oltre alle informazioni di base sintetizzabili.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">research-and-synthesis search task type</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Tipo di query classificata come richiedente ricerca approfondita e sintesi di informazioni su un topic ampio, che attiva pipeline dedicate con modelli generativi</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">research outline</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Struttura generata dal modello che include overview topic prompt, sub-topic prompts e search call, utilizzata per orchestrare ricerche multiple</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">model-generated research synthesis</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Distillazione organizzata delle informazioni estratte dai search results sets, responsive ai prompt dell&#39;outline, che costituisce la base della risposta</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">chain-of-thought reasoning</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Capacità del modello di scomporre task complessi in sub-task e processarli incrementalmente, ottenuta tramite training specifico</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">external tools</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Strumenti con cui il modello generativo può interfacciarsi per eseguire ricerche, accedere a database o eseguire operazioni specifiche durante il processo di ricerca</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">sub-topic prompts</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Prompt generati dal modello per identificare aspetti specifici di un topic più ampio, utilizzati per generare query dedicate e ricerche mirate</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">multi-part response</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Risposta strutturata con introduction, conclusion, sub-topic headers e descriptions, presentata in formato organizzato con sezioni espandibili/collassabili</dd>
+      </div>
+    </dl>
+  </section>
+
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US20260310701A1/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 19 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>

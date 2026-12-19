@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US20260377481A1",
+    "title": "Document Indexing, Retrieval, and Generation Pipelines for Retrieval Augmented Generation Systems",
+    "abstract": "Aspects of the disclosed technology are directed to machine-learned systems including retrieval augmented generation. Multimodal documents can be embedded using pre-existing document layout information. Document units are generated based on a pre-existing layout, and a multimodal embedding is generated for each unit using a machine-learned embedding model, incorporating document information and contextual information. These embeddings are stored in an embedding database. This approach improves the accuracy of retrieval and generation, particularly for documents containing interleaved text and images.",
+    "claims": [
+      "1 . A computer-implemented method for indexing information for machine-learned retrieval augmented generation, the method comprising, by a computing system comprising one or more computing devices: receiving a plurality of multimodal documents, each of the plurality of multimodal documents having a corresponding pre-existing document layout; generating, with one or more machine-learned generative models, contextual information for each of the plurality of multimodal documents; generating, for each of the plurality of multimodal documents, a set of document units based on the corresponding pre-existing document layout; generating, for each of the plurality of multimodal documents, with a machine-learned embedding model, a multimodal embedding for each document unit based on the document unit and at least a portion of the contextual information; and storing, for each of the plurality of multimodal documents, the multimodal embedding of each of the set of document units in an embedding database.",
+      "2 . The computer-implemented method of claim 1 , wherein: the corresponding pre-existing document layout of each of the plurality of multimodal documents includes a set of pre-existing document divisions; and the set of document units of each of the plurality of multimodal documents corresponds to the set of pre-existing document divisions.",
+      "3 . The computer-implemented method of claim 2 , wherein: the set of pre-existing document divisions of each of the plurality of multimodal documents includes a set of document pages.",
+      "4 . The computer-implemented method of claim 1 , wherein the contextual information includes at least one of a document level summary, a page level summary, and metadata.",
+      "5 . The computer-implemented method of claim 4 , wherein generating, with one or more machine-learned generative models, the contextual information for each of the plurality of multimodal documents comprises creating the document level summary and the page level summary by: tokenizing the plurality of multimodal documents into a plurality of multimodal document tokens, filtering the plurality of multimodal document tokens into a relevant token listing, and generating an output representing the document level summary and the page level summary.",
+      "6 . The computer-implemented method of claim 4 , wherein the metadata is user defined.",
+      "7 . The computer-implemented method of claim 4 , wherein generating the contextual information further comprises: receiving the plurality of multimodal documents; and generating, with the one or more machine-learned generative models, one or more hypothetical questions based on the plurality of multimodal documents.",
+      "8 . The computer-implemented method of claim 1 , wherein generating, for each of the plurality of multimodal documents, the set of document units, comprises: extracting image information from the plurality of multimodal documents; extracting textual information from the plurality of multimodal documents; and combining the image information and the textual information without altering the corresponding pre-existing document layout.",
+      "9 . A computer-implemented method for query response utilizing machine-learned retrieval augmented generation, the method comprising, by a computing system comprising one or more computing devices: providing an embedding database including a plurality of embeddings for a plurality of multimodal documents, each of the plurality of multimodal documents having a corresponding pre-existing document layout, the plurality of embeddings including, for each of the plurality of multimodal documents, a set of multimodal embeddings corresponding to a set of document units generated based on the corresponding pre-existing document layout, each multimodal embedding of the set of multimodal embeddings including document information and contextual information for a corresponding document unit of the set of document units; receiving a query; retrieving, from the embedding database, one or more of the plurality of embeddings; and providing a query response based on the one or more embeddings.",
+      "10 . The computer-implemented method of claim 9 , further comprising: transforming the query into a query vector embedding; providing the query vector embedding to the embedding database to search the plurality of embeddings; and retrieving a set of embeddings of the plurality of embeddings from the embedding database based on the query vector embedding; and reranking the set of embeddings to create a reranked plurality of search results.",
+      "11 . The computer-implemented method of claim 10 , further comprising: refining the reranked plurality of search results to create a refined plurality of search results, the refined plurality of search results being less in total than the reranked plurality of search results; providing the refined plurality of search results to a pre-trained large language model; and providing the query response based on the plurality of refined search results.",
+      "12 . The computer-implemented method of claim 11 , wherein: the corresponding pre-existing document layout of each of the plurality of multimodal documents includes a set of pre-existing document divisions.",
+      "13 . The computer-implemented method of claim 12 , wherein a length of each of the set of document units is a document page length.",
+      "14 . The computer-implemented method of claim 9 , wherein the contextual information includes one of a document level summary, a page level summary, and a metadata.",
+      "15 . The computer-implemented method of claim 14 , further comprising: generating the document level summary and the page level summary by: tokenizing the plurality of multimodal documents into a plurality of multimodal document tokens, filtering the plurality of multimodal document tokens into a relevant token listing, and generating an output representing the document level summary and the page level summary.",
+      "16 . The computer-implemented method of claim 14 , wherein the metadata is user defined.",
+      "17 . The computer-implemented method of claim 9 , wherein the query response includes multimodal in-line citations.",
+      "18 . The computer-implemented method of claim 9 , wherein the contextual information further comprises: receiving the plurality of multimodal documents; and generating one or more hypothetical questions based on plurality of multimodal documents.",
+      "19 . The computer-implemented method of claim 9 , wherein receiving a query further comprises query expansion with chain-of-thought prompts.",
+      "20 . The computer-implemented method of claim 11 , wherein refining the reranked plurality of search results to create the refined plurality of search results further comprises: determining an information source for one or more of the reranked plurality of search results; determining an information reliability score based at least in part on the information source for the one or more of the reranked plurality of search results; and producing the refined plurality of search results based at least in part on the information reliability score."
+    ],
+    "independent_claims": [
+      "1 . A computer-implemented method for indexing information for machine-learned retrieval augmented generation, the method comprising, by a computing system comprising one or more computing devices: receiving a plurality of multimodal documents, each of the plurality of multimodal documents having a corresponding pre-existing document layout; generating, with one or more machine-learned generative models, contextual information for each of the plurality of multimodal documents; generating, for each of the plurality of multimodal documents, a set of document units based on the corresponding pre-existing document layout; generating, for each of the plurality of multimodal documents, with a machine-learned embedding model, a multimodal embedding for each document unit based on the document unit and at least a portion of the contextual information; and storing, for each of the plurality of multimodal documents, the multimodal embedding of each of the set of document units in an embedding database.",
+      "9 . A computer-implemented method for query response utilizing machine-learned retrieval augmented generation, the method comprising, by a computing system comprising one or more computing devices: providing an embedding database including a plurality of embeddings for a plurality of multimodal documents, each of the plurality of multimodal documents having a corresponding pre-existing document layout, the plurality of embeddings including, for each of the plurality of multimodal documents, a set of multimodal embeddings corresponding to a set of document units generated based on the corresponding pre-existing document layout, each multimodal embedding of the set of multimodal embeddings including document information and contextual information for a corresponding document unit of the set of document units; receiving a query; retrieving, from the embedding database, one or more of the plurality of embeddings; and providing a query response based on the one or more embeddings."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Jui-Hsin Lai",
+      "Ka Wai Tsoi",
+      "Chen Du",
+      "Ilaï Deutel"
+    ],
+    "priority_date": "2025-05-23",
+    "filing_date": "2026-05-26",
+    "publication_date": "2026-11-26",
+    "status": "Pending",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/90",
+      "G06F16/93",
+      "G06F16/20",
+      "G06F16/24",
+      "G06F16/245",
+      "G06F16/2457",
+      "G06F16/24578",
+      "G06F16/901",
+      "G06F16/903",
+      "G06F16/90335"
+    ],
+    "family": [],
+    "cited_by_count": 0
+  },
+  "analysis": {
+    "title_it": "Indicizzazione e recupero di documenti multimodali per sistemi RAG",
+    "summary": "Il brevetto descrive un sistema di Retrieval Augmented Generation (RAG) che indicizza documenti multimodali (testo e immagini) mantenendo il layout originale del documento, tipicamente a livello di pagina. Durante l'indicizzazione, genera informazioni contestuali (riassunti, metadati, domande ipotetiche) che vengono incorporate negli embedding insieme al contenuto. Il sistema recupera e classifica i risultati anche in base a un punteggio di affidabilità della fonte prima di generare risposte con citazioni inline.",
+    "theme": "selezione_fonti_ai",
+    "seo_relevance": 3,
+    "scope": "Sistemi RAG generici, non specificamente Google Search",
+    "what_it_claims": "La rivendicazione indipendente 1 copre un metodo per indicizzare informazioni per sistemi RAG machine-learned. Il metodo riceve una pluralità di documenti multimodali, ciascuno con un layout preesistente. Genera informazioni contestuali per ciascun documento usando modelli generativi machine-learned. Crea un insieme di unità documentali basate sul layout preesistente. Genera un embedding multimodale per ciascuna unità documentale usando un modello di embedding machine-learned, basato sull'unità documentale e almeno una porzione delle informazioni contestuali. Memorizza gli embedding multimodali in un database di embedding.\n\nLa rivendicazione 2 specifica che il layout preesistente include un insieme di divisioni documentali preesistenti e le unità documentali corrispondono a tali divisioni. La rivendicazione 3 indica che le divisioni preesistenti possono includere pagine del documento. La rivendicazione 4 definisce che le informazioni contestuali includono almeno uno tra riassunto a livello di documento, riassunto a livello di pagina e metadati. La rivendicazione 5 descrive la generazione dei riassunti tramite tokenizzazione dei documenti multimodali, filtraggio dei token in un elenco rilevante e generazione di un output rappresentante i riassunti. La rivendicazione 6 specifica che i metadati possono essere definiti dall'utente. La rivendicazione 7 aggiunge che la generazione delle informazioni contestuali può includere la generazione di domande ipotetiche basate sui documenti multimodali. La rivendicazione 8 descrive la generazione delle unità documentali come estrazione di informazioni visive e testuali combinate senza alterare il layout preesistente.\n\nLa rivendicazione indipendente 9 copre un metodo per rispondere a query utilizzando RAG machine-learned. Fornisce un database di embedding contenente embedding multimodali per documenti multimodali, ciascuno con layout preesistente, dove gli embedding includono informazioni documentali e contestuali per unità documentali generate dal layout. Riceve una query, recupera uno o più embedding dal database e fornisce una risposta basata sugli embedding recuperati.\n\nLa rivendicazione 10 aggiunge la trasformazione della query in un query vector embedding, la ricerca nel database e il reranking dei risultati. La rivendicazione 11 introduce un passaggio di raffinamento che riduce i risultati reranked prima di fornirli a un LLM pre-addestrato per generare la risposta. Le rivendicazioni 12-13 ribadiscono che le unità documentali possono corrispondere a pagine. La rivendicazione 14 specifica i tipi di informazioni contestuali. La rivendicazione 17 indica che la risposta può includere citazioni inline multimodali. La rivendicazione 19 menziona l'espansione della query con prompt chain-of-thought. La rivendicazione 20, particolarmente rilevante per la SEO, descrive il raffinamento dei risultati determinando una fonte informativa per i risultati reranked, calcolando un punteggio di affidabilità informativa basato almeno in parte sulla fonte e producendo i risultati raffinati basati sul punteggio di affidabilità.",
+    "seo_reading": "La descrizione contempla un sistema RAG che affronta limitazioni dei sistemi esistenti, in particolare la perdita di contesto semantico dovuta alla suddivisione arbitraria dei documenti in chunk. Il sistema proposto mantiene il contesto semantico indicizzando a livello di pagina anziché tramite chunking casuale (blocco [0019], [0020]).\n\nLa descrizione contempla la generazione di informazioni contestuali tramite modelli generativi pre-addestrati, inclusi riassunti a livello di documento e pagina, metadati definiti dall'utente e domande ipotetiche che il documento potrebbe rispondere (blocchi [0021], [0022], FIG. 5). Le domande ipotetiche vengono generate da un hypothetical query generation model 506 e incorporate negli embedding per migliorare il matching durante il recupero (blocco [0084]-[0086]). La descrizione menziona l'uso di un punteggio di fattualità e un confronto con soglia per decidere se conservare o scartare le informazioni contestuali generate (blocco [0075]).\n\nIl processo di recupero contempla diverse fasi di filtraggio. Un reranker 208 riordina i risultati iniziali usando modelli più computazionalmente intensivi come cross-encoder che processano congiuntamente query e unità documentale (blocco [0069]). Un refiner 210 determina una fonte informativa per i risultati, calcola un information reliability score basato sulla fonte e produce risultati raffinati (blocco [0070]). La descrizione specifica che questo punteggio può includere un factuality score che incorpora il contesto della fonte informativa (blocco [0071]). Fonti con maggiore traffico web o accuratezza storica ricevono punteggi più alti; fonti come riviste scientifiche e paper di ricerca sono citate come esempi di fonti ad alta accuratezza (blocco [0066]).\n\nLa descrizione contempla un processo di generation provenance 214 dove un LLM pre-addestrato verifica le affermazioni generate confrontandole con le fonti nei risultati raffinati (blocco [0072]). Quando l'information reliability score soddisfa una soglia, il sistema fornisce citazioni inline multimodali nella risposta (blocco [0073], rivendicazione 17). Le citazioni possono includere riferimenti a immagini specifiche o sezioni all'interno dei documenti (blocco [0051]).\n\nPer la SEO, questo potrebbe significare che in sistemi RAG simili, l'affidabilità percepita di una fonte potrebbe influenzare la probabilità che il contenuto venga utilizzato nelle risposte generate e riceva citazioni visibili. Tuttavia, il brevetto non specifica metriche precise per calcolare l'information reliability score oltre a menzionare traffico web e accuratezza storica come fattori. Non è chiaro quanto peso abbiano fattori tradizionali di ranking SEO rispetto a segnali specifici per RAG. Il sistema privilegerebbe contenuti ben strutturati a livello di pagina con contesto semantico chiaro, dato che l'indicizzazione preserva il layout originale. Contenuti che facilitano la generazione di riassunti accurati e domande ipotetiche pertinenti potrebbero avere migliori performance nel matching.",
+    "limits": [
+      "Il brevetto è una domanda pendente (A1), non un brevetto concesso, quindi la protezione legale non è ancora definitiva e le rivendicazioni potrebbero cambiare.",
+      "L'ambito dichiarato riguarda sistemi RAG generici per documenti multimodali, non specificamente la ricerca web di Google. Non vi è evidenza nel testo che questo sistema sia implementato in Google Search.",
+      "Il brevetto non specifica algoritmi concreti per calcolare l'information reliability score oltre a riferimenti generici a traffico web e accuratezza storica. Non fornisce pesi o formule per combinare questi fattori.",
+      "Non dimostra che preservare il layout a livello di pagina produca risultati migliori rispetto ad altre tecniche di chunking semantico in scenari reali, né fornisce metriche comparative di performance."
+    ],
+    "implications": [
+      "Strutturare contenuti con layout di pagina coerenti e semanticamente completi, dove informazioni correlate (testo e immagini) appaiono insieme, facilita l'elaborazione da parte di sistemi che rispettano la struttura documentale.",
+      "Mantenere coerenza e accuratezza fattuale nei contenuti, supportata da fonti verificabili, rimane fondamentale indipendentemente dai sistemi di recupero, poiché l'affidabilità informativa è un criterio di qualità universale.",
+      "Creare contenuti che rispondano chiaramente a domande specifiche e che possano essere facilmente riassunti a livello di pagina o sezione migliora l'utilizzabilità generale del contenuto per diversi sistemi di elaborazione.",
+      "Investire in segnali di autorevolezza della fonte (come citazioni da fonti autorevoli, accuratezza storica verificabile) ha valore intrinseco per la qualità del contenuto, a prescindere dall'implementazione di specifici algoritmi RAG."
+    ],
+    "key_terms": [
+      {
+        "term": "document units",
+        "explanation": "Porzioni di un documento create rispettando il layout preesistente, tipicamente corrispondenti a pagine intere, usate come unità base per l'indicizzazione invece di chunk arbitrari"
+      },
+      {
+        "term": "contextual information",
+        "explanation": "Informazioni aggiuntive generate per arricchire gli embedding documentali, includendo riassunti a livello di documento e pagina, metadati e domande ipotetiche"
+      },
+      {
+        "term": "information reliability score",
+        "explanation": "Punteggio calcolato per valutare l'affidabilità di una fonte informativa, basato su fattori come traffico web e accuratezza storica, usato per filtrare i risultati prima della generazione"
+      },
+      {
+        "term": "multimodal embedding",
+        "explanation": "Rappresentazione vettoriale che incorpora sia informazioni documentali (testo e immagini) sia informazioni contestuali in uno spazio di embedding unificato"
+      },
+      {
+        "term": "hypothetical questions",
+        "explanation": "Domande generate automaticamente da un modello che rappresentano query a cui un'unità documentale potrebbe rispondere, usate per migliorare il matching durante il recupero"
+      },
+      {
+        "term": "generation provenance",
+        "explanation": "Processo di verifica delle affermazioni generate da un LLM confrontandole con le fonti nei risultati recuperati per determinare se includere citazioni"
+      },
+      {
+        "term": "reranker",
+        "explanation": "Componente che riordina i risultati iniziali del recupero usando modelli più sofisticati per migliorare la rilevanza, tipicamente cross-encoder che processano congiuntamente query e documento"
+      },
+      {
+        "term": "refiner",
+        "explanation": "Componente che filtra i risultati reranked riducendone il numero totale basandosi su criteri di qualità come l'information reliability score"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-19T15:33:54.913975Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.13644612
+}
