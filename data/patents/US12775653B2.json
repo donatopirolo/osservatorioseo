@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US12775653B2",
+    "title": "Generative AI search formats",
+    "abstract": "Systems and methods for providing information responsive to a user search are provided. Such a method includes receiving a search query from a client device and generating a plurality of categories associated with the search query using a first artificial intelligence (AI) model. The method also includes selecting a plurality of sponsored content options that are responsive to the search query and, for each category, generating respective freeform descriptive text for the category using a second AI model. The method also includes causing the client device to present a user interface that includes (i) the respective freeform descriptive text for each category and (ii) links to third party information resources associated with the selected plurality of sponsored content options. An arrangement of the links within the user interface indicates which of the plurality of sponsored content options correspond to which of the plurality of categories.",
+    "claims": [
+      "1 . A computer-implemented method for providing information responsive to a user search, the method comprising: receiving, by one or more processors of a computing system, a search query from a client device; generating, by the one or more processors, a plurality of categories associated with the search query using a first artificial intelligence (AI) model; selecting, by the one or more processors, a plurality of sponsored content options that are responsive to the search query; for each category of the plurality of categories, generating, by the one or more processors, respective freeform descriptive text for the category using a second AI model; and causing, by the one or more processors, the client device to present a user interface that includes (i) the respective freeform descriptive text for each category of the plurality of categories, and (ii) links to third party information resources associated with the selected plurality of sponsored content options, wherein an arrangement of the links within the user interface indicates which of the plurality of sponsored content options correspond to which of the plurality of categories.",
+      "2 . The computer-implemented method of claim 1 , wherein for each category of the plurality of categories, the links to the third party information resources are included inline with the respective freeform descriptive text.",
+      "3 . The computer-implemented method of claim 1 , further comprising: retrieving, by the one or more processors and for each category of the plurality of categories, text associated with the third party information resources from one or more databases, wherein generating the respective freeform descriptive text is based at least in part on the text associated with the third party information resources.",
+      "4 . The computer-implemented method of claim 1 , further comprising: generating, by the one or more processors, introductory descriptive text for each category of the plurality of categories, wherein the user interface includes the introductory descriptive text for each category.",
+      "5 . The computer-implemented method of claim 4 , wherein generating the introductory descriptive text includes using a third AI model to generate the introductory descriptive text.",
+      "6 . The computer-implemented method of claim 1 , wherein generating the respective freeform descriptive text includes filtering language of the respective freeform descriptive text.",
+      "7 . The computer-implemented method of claim 6 , wherein filtering the language of the respective freeform descriptive text includes: detecting one or more promotional words in the language; and modifying the respective freeform descriptive text to replace the detected one or more promotional words with one or more neutral words.",
+      "8 . The computer-implemented method of claim 1 , wherein the first AI model includes a first large language model (LLM) and the second AI model includes a second LLM.",
+      "9 . A computing system comprising: one or more processors; and a computer-readable medium storing instructions that, when executed, cause the one or more processors to: receive a search query from a client device; generate a plurality of categories associated with the search query using a first artificial intelligence (AI) model; select a plurality of sponsored content options that are responsive to the search query; for each category of the plurality of categories, generate respective freeform descriptive text for the category using a second AI model; and cause the client device to present a user interface that includes (i) the respective freeform descriptive text for each category of the plurality of categories, and (ii) links to third party information resources associated with the selected plurality of sponsored content options, wherein an arrangement of the links within the user interface indicates which of the plurality of sponsored content options correspond to which of the plurality of categories.",
+      "10 . The computing system of claim 9 , wherein for each category of the plurality of categories, the links to the third party information resources are included inline with the respective freeform descriptive text.",
+      "11 . The computing system of claim 9 , wherein the computer-readable medium stores further instructions that, when executed, cause the one or more processors to: retrieve, for each category of the plurality of categories, text associated with the third party information resources from one or more databases, wherein generating the respective freeform descriptive text is based at least in part on the text associated with the third party information resources.",
+      "12 . The computing system of claim 9 , wherein the computer-readable medium stores further instructions that, when executed, cause the one or more processors to: generate introductory descriptive text for each category of the plurality of categories, wherein the user interface includes the introductory descriptive text for each category.",
+      "13 . The computing system of claim 12 , wherein generating the introductory descriptive text includes using a third AI model to generate the introductory descriptive text.",
+      "14 . The computing system of claim 9 , wherein generating the respective freeform descriptive text includes filtering language of the respective freeform descriptive text.",
+      "15 . The computing system of claim 14 , wherein filtering the language of the respective freeform descriptive text includes: detecting one or more promotional words in the language; and modifying the respective freeform descriptive text to replace the detected one or more promotional words with one or more neutral words.",
+      "16 . The computing system of claim 9 , wherein the first AI model includes a first large language model (LLM) and the second AI model includes a second LLM.",
+      "17 . A non-transitory computer-readable medium storing instructions that, when executed by one or more processors of a computing system, cause the one or more processors to: receive a search query from a client device; generate a plurality of categories associated with the search query using a first artificial intelligence (AI) model; select a plurality of sponsored content options that are responsive to the search query; for each category of the plurality of categories, generate respective freeform descriptive text for the category using a second AI model; and cause the client device to present a user interface that includes (i) the respective freeform descriptive text for each category of the plurality of categories, and (ii) links to third party information resources associated with the selected plurality of sponsored content options, wherein an arrangement of the links within the user interface indicates which of the plurality of sponsored content options correspond to which of the plurality of categories.",
+      "18 . The non-transitory computer-readable medium of claim 17 , wherein for each category of the plurality of categories, the links to the third party information resources are included inline with the respective freeform descriptive text.",
+      "19 . The non-transitory computer-readable medium of claim 17 , wherein the non-transitory computer-readable medium stores further instructions that, when executed by the one or more processors, cause the one or more processors to: retrieve, for each category of the plurality of categories, text associated with the third party information resources from one or more databases, wherein generating the respective freeform descriptive text is based at least in part on the text associated with the third party information resources.",
+      "20 . The non-transitory computer-readable medium of claim 17 , wherein the non-transitory computer-readable medium stores further instructions that, when executed by the one or more processors, cause the one or more processors to: generate introductory descriptive text for each category of the plurality of categories, wherein the user interface includes the introductory descriptive text for each category."
+    ],
+    "independent_claims": [
+      "1 . A computer-implemented method for providing information responsive to a user search, the method comprising: receiving, by one or more processors of a computing system, a search query from a client device; generating, by the one or more processors, a plurality of categories associated with the search query using a first artificial intelligence (AI) model; selecting, by the one or more processors, a plurality of sponsored content options that are responsive to the search query; for each category of the plurality of categories, generating, by the one or more processors, respective freeform descriptive text for the category using a second AI model; and causing, by the one or more processors, the client device to present a user interface that includes (i) the respective freeform descriptive text for each category of the plurality of categories, and (ii) links to third party information resources associated with the selected plurality of sponsored content options, wherein an arrangement of the links within the user interface indicates which of the plurality of sponsored content options correspond to which of the plurality of categories.",
+      "9 . A computing system comprising: one or more processors; and a computer-readable medium storing instructions that, when executed, cause the one or more processors to: receive a search query from a client device; generate a plurality of categories associated with the search query using a first artificial intelligence (AI) model; select a plurality of sponsored content options that are responsive to the search query; for each category of the plurality of categories, generate respective freeform descriptive text for the category using a second AI model; and cause the client device to present a user interface that includes (i) the respective freeform descriptive text for each category of the plurality of categories, and (ii) links to third party information resources associated with the selected plurality of sponsored content options, wherein an arrangement of the links within the user interface indicates which of the plurality of sponsored content options correspond to which of the plurality of categories.",
+      "17 . A non-transitory computer-readable medium storing instructions that, when executed by one or more processors of a computing system, cause the one or more processors to: receive a search query from a client device; generate a plurality of categories associated with the search query using a first artificial intelligence (AI) model; select a plurality of sponsored content options that are responsive to the search query; for each category of the plurality of categories, generate respective freeform descriptive text for the category using a second AI model; and cause the client device to present a user interface that includes (i) the respective freeform descriptive text for each category of the plurality of categories, and (ii) links to third party information resources associated with the selected plurality of sponsored content options, wherein an arrangement of the links within the user interface indicates which of the plurality of sponsored content options correspond to which of the plurality of categories."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Bhavika Goyal",
+      "Senthil Hariramasamy",
+      "Timothy Benjamin Whalin",
+      "Hanny Kamal",
+      "Ethan Milo Mann",
+      "Chester Ee Paul Lian"
+    ],
+    "priority_date": "2024-07-01",
+    "filing_date": "2025-06-27",
+    "publication_date": "2026-10-27",
+    "status": "Active",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/30",
+      "G06F16/33",
+      "G06F16/338",
+      "G06F16/35",
+      "G06Q30/00",
+      "G06Q30/02",
+      "G06Q30/0241"
+    ],
+    "family": [],
+    "cited_by_count": 1
+  },
+  "analysis": {
+    "title_it": "Formati di ricerca AI generativa per contenuti sponsorizzati",
+    "summary": "Il brevetto descrive un sistema che utilizza modelli AI per generare categorie a partire da una query di ricerca e produrre testo descrittivo in forma libera per ciascuna categoria, includendo link a contenuti sponsorizzati. L'obiettivo è presentare agli utenti risultati sponsorizzati organizzati per categorie con descrizioni generate automaticamente, facilitando la comprensione della rilevanza delle opzioni pubblicitarie.",
+    "theme": "selezione_fonti_ai",
+    "seo_relevance": 3,
+    "scope": "Google Search, contenuti sponsorizzati (Ads)",
+    "what_it_claims": "La rivendicazione indipendente 1 copre un metodo implementato da computer che riceve una query di ricerca da un dispositivo client, genera una pluralità di categorie associate alla query utilizzando un primo modello AI, seleziona una pluralità di opzioni di contenuto sponsorizzato responsive alla query, genera per ciascuna categoria un testo descrittivo in forma libera utilizzando un secondo modello AI, e causa la presentazione di un'interfaccia utente che include il testo descrittivo per ciascuna categoria e link a risorse informative di terze parti associate alle opzioni di contenuto sponsorizzato selezionate, dove la disposizione dei link indica quali opzioni corrispondono a quali categorie.\n\nLa rivendicazione 2 specifica che i link alle risorse di terze parti possono essere inclusi inline con il rispettivo testo descrittivo in forma libera. La rivendicazione 3 aggiunge che il metodo può includere il recupero di testo associato alle risorse informative di terze parti da uno o più database, e che la generazione del testo descrittivo si basa almeno in parte su tale testo recuperato. La rivendicazione 4 contempla la generazione di testo descrittivo introduttivo per ciascuna categoria, incluso nell'interfaccia utente. La rivendicazione 5 specifica che tale testo introduttivo può essere generato usando un terzo modello AI.\n\nLa rivendicazione 6 copre il filtraggio del linguaggio del testo descrittivo in forma libera. La rivendicazione 7 dettaglia che il filtraggio può includere il rilevamento di una o più parole promozionali nel linguaggio e la modifica del testo per sostituire le parole promozionali rilevate con parole neutre. La rivendicazione 8 specifica che il primo modello AI può includere un primo large language model e il secondo modello AI può includere un secondo LLM. Le rivendicazioni 9-20 coprono implementazioni analoghe sotto forma di sistema computazionale e supporto di memorizzazione non transitorio.",
+    "seo_reading": "La descrizione contempla l'uso di modelli AI generativi, inclusi LLM, per generare categorie commerciali o di utilizzo a partire da query di ricerca. Il sistema può generare le categorie prima di selezionare contenuti sponsorizzati, oppure selezionare prima i contenuti e poi raggrupparli in categorie mediante clustering del contenuto di terze parti recuperato. La descrizione menziona che il categorization model 160 può operare non solo sulla query ma anche su un text prompt, potenzialmente generato o ottimizzato da altri modelli o dal training module 154 usando dati storici.\n\nIl text generation model 164 genera descrizioni in forma libera che possono includere link inline a opzioni sponsorizzate, rappresentati come parole evidenziate associate a nomi di aziende, brand o prodotti. In implementazioni alternative, il modello genera porzioni di testo dedicate ciascuna a una specifica opzione sponsorizzata, con link associati all'intero elemento grafico contenente il testo. La descrizione contempla anche la generazione di introductory descriptive text per fornire ulteriore guida agli utenti.\n\nIl filter module 166 può rimuovere o sostituire linguaggio promozionale, poco intuitivo, osceno o altrimenti ristretto, ad esempio sostituendo termini come \"best\" o \"popular\" con alternative neutre. Questo filtraggio può avvenire dopo la generazione del testo o essere incorporato nell'addestramento del text generation model 164 stesso. La descrizione menziona l'uso di training data 168 che include dati associati a categorizzazioni passate, risorse informative di terze parti, descrizioni in forma libera e dati storici.\n\nPer la SEO, questo brevetto potrebbe indicare un'evoluzione nell'organizzazione dei risultati sponsorizzati in Search, dove contenuti pubblicitari potrebbero essere presentati raggruppati per categorie generate automaticamente con descrizioni AI. Se applicato, ciò potrebbe significare che la rilevanza e la qualità delle landing page associate a contenuti sponsorizzati diventerebbero ancora più importanti, poiché il sistema potrebbe utilizzare il testo di tali pagine per generare le descrizioni. Tuttavia, l'ambito dichiarato è esplicitamente quello dei contenuti sponsorizzati, non dei risultati organici, limitando la rilevanza diretta per la SEO organica.",
+    "limits": [
+      "Il brevetto riguarda esplicitamente contenuti sponsorizzati e la loro presentazione, non i risultati di ricerca organici, quindi non dimostra alcun impatto diretto sul ranking organico.",
+      "Non fornisce evidenza che questi metodi siano attualmente implementati in Google Search o in quale misura potrebbero influenzare la visibilità dei contenuti non sponsorizzati.",
+      "La descrizione non specifica quali segnali o metriche vengano utilizzati per determinare la qualità o rilevanza delle landing page associate ai contenuti sponsorizzati, né come questi potrebbero relazionarsi a fattori di ranking organico.",
+      "Trattandosi di un brevetto concesso nel 2026 con priorità del 2024, rappresenta tecnologia molto recente senza storia di applicazione verificabile."
+    ],
+    "implications": [
+      "Mantenere landing page di alta qualità con contenuto chiaro e ben strutturato rimane fondamentale, poiché sistemi AI potrebbero analizzare tali pagine per generare descrizioni in contesti sia sponsorizzati che potenzialmente organici.",
+      "Evitare linguaggio eccessivamente promozionale o iperbole nelle pagine di destinazione, privilegiando descrizioni fattuali e neutre che resistano a processi di filtraggio automatico.",
+      "Assicurarsi che il contenuto delle pagine sia semanticamente coerente e facilmente categorizzabile, facilitando eventuali sistemi di clustering o categorizzazione automatica.",
+      "Considerare che l'organizzazione per categorie dei risultati potrebbe diventare più prevalente, rendendo importante che i contenuti siano chiaramente posizionabili in categorie rilevanti per le query target."
+    ],
+    "key_terms": [
+      {
+        "term": "freeform descriptive text",
+        "explanation": "Testo descrittivo in forma libera generato da modelli AI per riassumere categorie e presentare opzioni di contenuto sponsorizzato in linguaggio naturale"
+      },
+      {
+        "term": "sponsored content options",
+        "explanation": "Opzioni di contenuto sponsorizzato selezionate in risposta a una query di ricerca, associate a risorse informative di terze parti come landing page"
+      },
+      {
+        "term": "inline links",
+        "explanation": "Collegamenti ipertestuali incorporati direttamente nel testo descrittivo, tipicamente rappresentati come parole evidenziate associate a nomi di aziende o prodotti"
+      },
+      {
+        "term": "filter module",
+        "explanation": "Componente che rileva e modifica linguaggio ristretto nel testo generato, ad esempio sostituendo parole promozionali con termini neutri"
+      },
+      {
+        "term": "categorization model",
+        "explanation": "Modello AI utilizzato per generare categorie associate a una query di ricerca, potenzialmente un LLM o altra architettura generativa"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-20T15:47:21.385771Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.07064772
+}
