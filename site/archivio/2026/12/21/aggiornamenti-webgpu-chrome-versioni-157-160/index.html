@@ -32,9 +32,9 @@
   "@context": "https://schema.org",
   "@type": "NewsArticle",
   "headline": "Aggiornamenti WebGPU in Chrome (versioni 157-160)",
-  "description": "Il rilascio introduce il supporto per le operazioni atomiche min e max a 64-bit tramite la feature `atomic-vec2u-min-max` in WGSL. Questa aggiunta permette l\u0027implementazione di buffer di visibilit\u00e0 e algoritmi di rasterizzazione software direttamente nel browser, ottimizzando la gestione dei frammenti grafici.",
-  "articleBody": "Chrome introduce nelle versioni 157-160 il supporto per operazioni atomiche min/max a 64 bit tramite la feature `atomic-vec2u-min-max` in WGSL. Questa implementazione consente di gestire buffer di visibilit\u00e0 e algoritmi di rasterizzazione software direttamente nel browser, con impatti diretti sulla gestione dei frammenti grafici e sulle performance di rendering.\n\nLe operazioni atomiche a 64 bit permettono di implementare visibility buffer pi\u00f9 efficienti, una tecnica di rendering che riduce il sovraccarico di memoria e migliora le prestazioni grafiche nelle applicazioni web complesse. Per i siti che utilizzano WebGL o WebGPU per visualizzazioni 3D, mappe interattive, configuratori di prodotto o data visualization avanzate, questa feature sblocca ottimizzazioni prima possibili solo in ambienti nativi.\n\nChrome 157-160 introduce anche unsafe features accessibili tramite chrome://gpu, un flag per forzare l\u0027adapter WebGPU specifico, e la possibilit\u00e0 per le app Android WebView di disabilitare WebGPU. Quest\u0027ultimo punto \u00e8 rilevante per chi gestisce contenuti embedded in app native: il rendering WebGPU pu\u00f2 essere opt-out a livello di applicazione, modificando potenzialmente l\u0027esperienza utente su mobile.\n\nL\u0027impatto SEO diretto riguarda principalmente i Core Web Vitals. Le operazioni atomiche pi\u00f9 efficienti riducono il carico computazionale per il rendering di elementi grafici complessi, migliorando potenzialmente LCP e INP su pagine che utilizzano canvas, WebGL o visualizzazioni interattive pesanti. Per e-commerce con configuratori 3D o publisher con infografiche interattive, questo si traduce in tempi di rendering pi\u00f9 rapidi.\n\nLa possibilit\u00e0 di opt-out WebGPU in Android WebView introduce una variabile di frammentazione. Se un\u0027app disabilita WebGPU, il fallback a WebGL o canvas 2D pu\u00f2 degradare le performance. Chi distribuisce contenuti tramite webview deve verificare che i fallback siano ottimizzati e non penalizzino metriche di performance monitorate da Google.\n\nLa feature `atomic-vec2u-min-max` richiede supporto esplicito e non \u00e8 retrocompatibile con browser pi\u00f9 vecchi. L\u0027adozione deve essere progressiva, con feature detection robusta e fallback garantiti. Per siti con traffico significativo da browser non-Chrome o versioni datate, l\u0027implementazione va testata su una matrice di device reale, non solo su emulatori.\n\nL\u0027accesso a unsafe features tramite chrome://gpu \u00e8 destinato principalmente a sviluppatori e testing, ma apre scenari di debugging pi\u00f9 granulari per chi lavora su ottimizzazioni di rendering avanzate. La possibilit\u00e0 di forzare adapter specifici consente test pi\u00f9 controllati su hardware diverso, utile per validare performance su GPU di fascia bassa comuni in mercati emergenti.",
-  "wordCount": 377,
+  "description": "Il rilascio introduce il supporto per le operazioni atomiche min e max a 64-bit tramite la feature `atomic-vec2u-min-max` in WGSL. Questa aggiunta permette l\u0027implementazione di buffer di visibilit\u00e0 e algoritmi di rasterizzazione software direttamente nel browser.",
+  "articleBody": "Chrome introduce nelle versioni 157-160 il supporto per operazioni atomiche min/max a 64 bit tramite la feature `atomic-vec2u-min-max` in WGSL. Questa implementazione consente di gestire buffer di visibilit\u00e0 e algoritmi di rasterizzazione software direttamente nel browser.\n\nL\u0027uso tipico indicato dalla fonte \u00e8 un visibility buffer per la rasterizzazione software: profondit\u00e0 e identificativo del triangolo (32 bit ciascuno) vengono scritti con una sola operazione atomica per il frammento pi\u00f9 vicino. La feature copre solo min e max, perch\u00e9 non tutti i dispositivi supportano le altre operazioni atomiche a 64 bit, e riguarda WebGPU, non WebGL.\n\nTra le altre novit\u00e0, chrome://gpu elenca anche le feature WebGPU non sicure quando Chrome \u00e8 avviato con `--enable-unsafe-webgpu`; un nuovo flag fa usare a WebGPU il backend OpenGL ES, per provare la modalit\u00e0 di compatibilit\u00e0; le app Android possono disattivare WebGPU per una singola istanza di WebView con `setWebGraphicsEnabled()`. Quest\u0027ultimo metodo disattiva anche WebGL 1 e WebGL 2; di default la grafica web resta attiva.\n\nLa fonte non parla di SEO n\u00e9 di Core Web Vitals e non pubblica misure di prestazioni: un eventuale effetto su LCP o INP va misurato caso per caso.\n\nSe un\u0027app disattiva la grafica web in una WebView, `navigator.gpu.requestAdapter()` restituisce null e anche WebGL non \u00e8 disponibile: un fallback da WebGPU a WebGL non basta. Chi distribuisce contenuti tramite WebView deve prevedere un\u0027alternativa che non usi n\u00e9 WebGPU n\u00e9 WebGL.\n\nLa feature `atomic-vec2u-min-max` richiede supporto esplicito e non \u00e8 retrocompatibile con browser pi\u00f9 vecchi. L\u0027adozione deve essere progressiva, con feature detection robusta e fallback garantiti. Per siti con traffico significativo da browser non-Chrome o versioni datate, l\u0027implementazione va testata su una matrice di device reale, non solo su emulatori.\n\nL\u0027elenco delle feature non sicure in chrome://gpu e il flag `chrome://flags/#force-webgpu-adapter` servono a sviluppo e test. Il flag, disponibile su Android, Linux e Windows, non simula GPU di fascia bassa: permette di verificare la modalit\u00e0 di compatibilit\u00e0 su dispositivi che userebbero normalmente un adapter Vulkan o D3D.",
+  "wordCount": 325,
   "datePublished": "2026-12-21T07:56:42.329318+00:00",
   "dateModified": "2026-12-21T07:56:42.329318+00:00",
   "image": ["https://www.osservatorioseo.com/logo-512.png"],
@@ -122,28 +122,28 @@
       "name": "Le operazioni atomiche a 64 bit migliorano i Core Web Vitals anche su siti senza rendering 3D?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, l\u0027impatto \u00e8 limitato a pagine che utilizzano WebGPU per rendering grafico complesso: canvas 3D, mappe interattive, visualizzazioni dati pesanti. Siti con contenuti statici o interazioni DOM standard non vedono benefici diretti da questa feature."
+        "text": "La fonte non indica alcun effetto sui Core Web Vitals. La feature riguarda solo gli shader WebGPU che la richiedono in modo esplicito: i siti che non usano WebGPU non ne sono toccati."
       }
     },    {
       "@type": "Question",
       "name": "L\u0027opt-out WebGPU in Android WebView pu\u00f2 penalizzare il ranking se i contenuti sono embedded in app?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Google misura Core Web Vitals anche su webview se il contenuto \u00e8 accessibile via URL pubblico. Se l\u0027app disabilita WebGPU e il fallback degrada LCP o INP oltre soglie, il ranking pu\u00f2 essere impattato. Testa i fallback su device reali con opt-out attivo."
+        "text": "La fonte non parla di ranking. Dice solo che un\u0027app pu\u00f2 disattivare WebGPU, WebGL 1 e WebGL 2 in una WebView. Conviene prevedere un fallback che non usi queste API, per gli utenti dell\u0027app."
       }
     },    {
       "@type": "Question",
       "name": "\u00c8 necessario implementare subito le operazioni atomiche a 64 bit per restare competitivi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Solo se il sito usa gi\u00e0 WebGPU per rendering critico e compete su query dove frazioni di secondo su LCP fanno differenza. Per la maggior parte dei siti, l\u0027adozione pu\u00f2 essere graduale, prioritizzando prima l\u0027ottimizzazione di fallback e compatibilit\u00e0 cross-browser."
+        "text": "No. Ha senso valutarle solo se il sito usa gi\u00e0 WebGPU con algoritmi che richiedono operazioni atomiche a 64 bit, come la rasterizzazione software. Per la maggior parte dei siti, l\u0027adozione pu\u00f2 essere graduale, prioritizzando prima l\u0027ottimizzazione di fallback e compatibilit\u00e0 cross-browser."
       }
     },    {
       "@type": "Question",
       "name": "Come verificare se un\u0027app Android WebView ha disabilitato WebGPU sui miei contenuti?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Implementa logging lato client che rilevi la disponibilit\u00e0 di `navigator.gpu`. Se undefined su Android WebView ma presente su Chrome mobile stesso device, l\u0027app ha attivato l\u0027opt-out. Monitora la percentuale di utenti impattati tramite analytics."
+        "text": "Controlla il risultato di `navigator.gpu.requestAdapter()`: con la grafica web disattivata restituisce null e registra un avviso in console. Il valore null da solo non prova l\u0027opt-out: va confrontato con la disponibilit\u00e0 di WebGL, che viene disattivato insieme a WebGPU."
       }
     }  ]
 }
@@ -203,19 +203,19 @@
     <p class="text-sm text-outline font-mono uppercase">Fonte: <a class="text-primary-container hover:underline" href="https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en" target="_blank" rel="noopener">Chrome Developers Blog</a></p>  </header>
 
   <section class="prose prose-invert mb-10">
-    <p class="text-lg leading-relaxed text-on-surface">Il rilascio introduce il supporto per le operazioni atomiche min e max a 64-bit tramite la feature `atomic-vec2u-min-max` in WGSL. Questa aggiunta permette l&#39;implementazione di buffer di visibilità e algoritmi di rasterizzazione software direttamente nel browser, ottimizzando la gestione dei frammenti grafici.</p>
+    <p class="text-lg leading-relaxed text-on-surface">Il rilascio introduce il supporto per le operazioni atomiche min e max a 64-bit tramite la feature `atomic-vec2u-min-max` in WGSL. Questa aggiunta permette l&#39;implementazione di buffer di visibilità e algoritmi di rasterizzazione software direttamente nel browser.</p>
   </section>
 
   <section class="mb-10">
     <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; ANALISI APPROFONDITA</h2>
     <div class="prose prose-invert max-w-none text-on-surface leading-relaxed space-y-4">
-      <p>Chrome introduce nelle versioni 157-160 il supporto per operazioni atomiche min/max a 64 bit tramite la feature `atomic-vec2u-min-max` in WGSL. Questa implementazione consente di gestire buffer di visibilità e algoritmi di rasterizzazione software direttamente nel browser, con impatti diretti sulla gestione dei frammenti grafici e sulle performance di rendering.</p>
-      <p>Le operazioni atomiche a 64 bit permettono di implementare visibility buffer più efficienti, una tecnica di rendering che riduce il sovraccarico di memoria e migliora le prestazioni grafiche nelle applicazioni web complesse. Per i siti che utilizzano WebGL o WebGPU per visualizzazioni 3D, mappe interattive, configuratori di prodotto o data visualization avanzate, questa feature sblocca ottimizzazioni prima possibili solo in ambienti nativi.</p>
-      <p>Chrome 157-160 introduce anche unsafe features accessibili tramite chrome://gpu, un flag per forzare l&#39;adapter WebGPU specifico, e la possibilità per le app Android WebView di disabilitare WebGPU. Quest&#39;ultimo punto è rilevante per chi gestisce contenuti embedded in app native: il rendering WebGPU può essere opt-out a livello di applicazione, modificando potenzialmente l&#39;esperienza utente su mobile.</p>
-      <p>L&#39;impatto SEO diretto riguarda principalmente i Core Web Vitals. Le operazioni atomiche più efficienti riducono il carico computazionale per il rendering di elementi grafici complessi, migliorando potenzialmente LCP e INP su pagine che utilizzano canvas, WebGL o visualizzazioni interattive pesanti. Per e-commerce con configuratori 3D o publisher con infografiche interattive, questo si traduce in tempi di rendering più rapidi.</p>
-      <p>La possibilità di opt-out WebGPU in Android WebView introduce una variabile di frammentazione. Se un&#39;app disabilita WebGPU, il fallback a WebGL o canvas 2D può degradare le performance. Chi distribuisce contenuti tramite webview deve verificare che i fallback siano ottimizzati e non penalizzino metriche di performance monitorate da Google.</p>
+      <p>Chrome introduce nelle versioni 157-160 il supporto per operazioni atomiche min/max a 64 bit tramite la feature `atomic-vec2u-min-max` in WGSL. Questa implementazione consente di gestire buffer di visibilità e algoritmi di rasterizzazione software direttamente nel browser.</p>
+      <p>L&#39;uso tipico indicato dalla fonte è un visibility buffer per la rasterizzazione software: profondità e identificativo del triangolo (32 bit ciascuno) vengono scritti con una sola operazione atomica per il frammento più vicino. La feature copre solo min e max, perché non tutti i dispositivi supportano le altre operazioni atomiche a 64 bit, e riguarda WebGPU, non WebGL.</p>
+      <p>Tra le altre novità, chrome://gpu elenca anche le feature WebGPU non sicure quando Chrome è avviato con `--enable-unsafe-webgpu`; un nuovo flag fa usare a WebGPU il backend OpenGL ES, per provare la modalità di compatibilità; le app Android possono disattivare WebGPU per una singola istanza di WebView con `setWebGraphicsEnabled()`. Quest&#39;ultimo metodo disattiva anche WebGL 1 e WebGL 2; di default la grafica web resta attiva.</p>
+      <p>La fonte non parla di SEO né di Core Web Vitals e non pubblica misure di prestazioni: un eventuale effetto su LCP o INP va misurato caso per caso.</p>
+      <p>Se un&#39;app disattiva la grafica web in una WebView, `navigator.gpu.requestAdapter()` restituisce null e anche WebGL non è disponibile: un fallback da WebGPU a WebGL non basta. Chi distribuisce contenuti tramite WebView deve prevedere un&#39;alternativa che non usi né WebGPU né WebGL.</p>
       <p>La feature `atomic-vec2u-min-max` richiede supporto esplicito e non è retrocompatibile con browser più vecchi. L&#39;adozione deve essere progressiva, con feature detection robusta e fallback garantiti. Per siti con traffico significativo da browser non-Chrome o versioni datate, l&#39;implementazione va testata su una matrice di device reale, non solo su emulatori.</p>
-      <p>L&#39;accesso a unsafe features tramite chrome://gpu è destinato principalmente a sviluppatori e testing, ma apre scenari di debugging più granulari per chi lavora su ottimizzazioni di rendering avanzate. La possibilità di forzare adapter specifici consente test più controllati su hardware diverso, utile per validare performance su GPU di fascia bassa comuni in mercati emergenti.</p>
+      <p>L&#39;elenco delle feature non sicure in chrome://gpu e il flag `chrome://flags/#force-webgpu-adapter` servono a sviluppo e test. Il flag, disponibile su Android, Linux e Windows, non simula GPU di fascia bassa: permette di verificare la modalità di compatibilità su dispositivi che userebbero normalmente un adapter Vulkan o D3D.</p>
     </div>
   </section>
 
@@ -224,19 +224,19 @@
     <ul class="space-y-3">
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>I siti con rendering 3D, mappe interattive o data visualization complesse possono ridurre i tempi di elaborazione grafica, migliorando LCP e INP misurati da CrUX e quindi potenzialmente il ranking su query competitive.</span>
+        <span>Chi usa WebGPU per la rasterizzazione software può valutare la nuova feature; la fonte non riporta guadagni di prestazioni né effetti su Core Web Vitals o ranking.</span>
       </li>
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>La frammentazione introdotta dall&#39;opt-out WebGPU in Android WebView richiede test specifici: se i contenuti sono embedded in app native, verificare che i fallback non degradino le performance oltre soglie accettabili per i Core Web Vitals.</span>
+        <span>Se i contenuti sono incorporati in app Android, occorre considerare che l&#39;app può disattivare insieme WebGPU, WebGL 1 e WebGL 2: serve un fallback che non dipenda da nessuno dei tre.</span>
       </li>
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>L&#39;adozione di `atomic-vec2u-min-max` richiede feature detection esplicita e fallback robusti: implementazioni naive possono rompere l&#39;esperienza su browser non supportati, impattando bounce rate e engagement.</span>
+        <span>L&#39;adozione di `atomic-vec2u-min-max` richiede feature detection esplicita e fallback robusti: implementazioni naive possono rompere l&#39;esperienza su browser non supportati.</span>
       </li>
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>Per chi ottimizza su mercati con device di fascia bassa, la possibilità di forzare adapter WebGPU specifici consente test più realistici su GPU limitate, evitando sorprese post-deploy su performance reali.</span>
+        <span>Il flag che forza il backend OpenGL ES consente di provare la modalità di compatibilità di WebGPU anche su dispositivi che normalmente userebbero Vulkan o D3D.</span>
       </li>
     </ul>
   </section>
@@ -246,15 +246,15 @@
     <div class="space-y-4">
 <div class="p-5 border-l-4 bg-[#0e0e0e] border-primary-container">
         <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">COSA FARE</p>
-        <p class="text-on-surface leading-relaxed">Un e-commerce con configuratore 3D di prodotti (es. mobili, auto) può implementare visibility buffer tramite operazioni atomiche a 64 bit, riducendo il tempo di rendering del configuratore da 800ms a 400ms su mobile mid-range, migliorando LCP e riducendo il rischio di penalizzazioni da Page Experience.</p>
+        <p class="text-on-surface leading-relaxed">Esempio ipotetico: un configuratore 3D che esegue rasterizzazione software in WebGPU può usare `atomicStoreMin()` per conservare, per ogni pixel, il frammento più vicino. L&#39;eventuale guadagno va misurato, perché la fonte non fornisce dati.</p>
       </div>
 <div class="p-5 border-l-4 bg-[#1b1b1b] border-[#f5a623]">
         <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">COSA EVITARE</p>
-        <p class="text-on-surface leading-relaxed">Evitare di implementare WebGPU senza fallback testati su WebGL: un publisher che introduce grafici interattivi con WebGPU su Chrome 160+ ma senza fallback adeguato vede bounce rate +35% su utenti con browser datati o Android WebView con opt-out attivo.</p>
+        <p class="text-on-surface leading-relaxed">Evitare di implementare WebGPU senza un&#39;alternativa: in una WebView con la grafica web disattivata non funziona nemmeno WebGL, quindi un grafico interattivo dovrebbe prevedere, per esempio, un&#39;immagine statica o una tabella.</p>
       </div>
 <div class="p-5 border-l-4 bg-[#1f1f1f] border-[#919191]">
         <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">SCENARIO</p>
-        <p class="text-on-surface leading-relaxed">Un sito di mappe interattive testa le nuove feature atomiche su device con GPU Mali-G52 (comune su Android mid-range) forzando l&#39;adapter tramite flag: scopre che il rendering è 20% più lento rispetto a desktop, ottimizza i buffer e previene degradazione su traffico mobile reale.</p>
+        <p class="text-on-surface leading-relaxed">Esempio ipotetico: un sito di mappe interattive attiva il flag &#34;Use WebGPU adapter&#34; per verificare che il rendering funzioni anche in modalità di compatibilità, con il backend OpenGL ES.</p>
       </div>
     </div>
   </section>
@@ -264,10 +264,10 @@
     <ol class="space-y-2 list-decimal list-inside text-on-surface leading-relaxed marker:text-primary-container marker:font-mono">
       <li class="pl-2">Verifica la versione Chrome installata su device di test: apri chrome://version e conferma di essere su Chrome 157 o superiore.</li>
       <li class="pl-2">Accedi a chrome://gpu e controlla che WebGPU sia abilitato e che l&#39;adapter rilevato corrisponda all&#39;hardware atteso.</li>
-      <li class="pl-2">Implementa feature detection per `atomic-vec2u-min-max` nel codice WGSL e verifica che il fallback a operazioni standard funzioni su Chrome 156 e precedenti.</li>
-      <li class="pl-2">Testa il rendering su Android WebView con e senza opt-out WebGPU: crea build di test dell&#39;app con flag disabilitato e misura delta di performance su PageSpeed Insights mobile.</li>
+      <li class="pl-2">Verifica il supporto con `adapter.features.has(&#34;atomic-vec2u-min-max&#34;)`, richiedi la feature in `requestDevice()` e abilitala nello shader con `enable atomic_vec2u_min_max;`. Controlla che il fallback funzioni dove la feature manca.</li>
+      <li class="pl-2">Testa la pagina in una WebView Android con la grafica web attiva e poi disattivata tramite `setWebGraphicsEnabled()`, verificando che il fallback non richieda WebGL.</li>
       <li class="pl-2">Misura LCP e INP su pagine con rendering WebGPU prima e dopo l&#39;implementazione delle operazioni atomiche a 64 bit, usando CrUX API o RUM per dati field reali.</li>
-      <li class="pl-2">Forza adapter WebGPU di fascia bassa tramite flag e verifica che le performance rimangano sopra soglie accettabili (LCP &lt;2.5s, INP &lt;200ms) su GPU comuni in mercati target.</li>
+      <li class="pl-2">Attiva `chrome://flags/#force-webgpu-adapter` su Android, Linux o Windows e verifica il comportamento dell&#39;applicazione in modalità di compatibilità.</li>
     </ol>
   </section>
 
@@ -280,7 +280,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">No, l&#39;impatto è limitato a pagine che utilizzano WebGPU per rendering grafico complesso: canvas 3D, mappe interattive, visualizzazioni dati pesanti. Siti con contenuti statici o interazioni DOM standard non vedono benefici diretti da questa feature.</p>
+          <p class="text-on-surface-variant leading-relaxed">La fonte non indica alcun effetto sui Core Web Vitals. La feature riguarda solo gli shader WebGPU che la richiedono in modo esplicito: i siti che non usano WebGPU non ne sono toccati.</p>
         </div>
       </details>
       <details class="group faq-item">
@@ -289,7 +289,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">Google misura Core Web Vitals anche su webview se il contenuto è accessibile via URL pubblico. Se l&#39;app disabilita WebGPU e il fallback degrada LCP o INP oltre soglie, il ranking può essere impattato. Testa i fallback su device reali con opt-out attivo.</p>
+          <p class="text-on-surface-variant leading-relaxed">La fonte non parla di ranking. Dice solo che un&#39;app può disattivare WebGPU, WebGL 1 e WebGL 2 in una WebView. Conviene prevedere un fallback che non usi queste API, per gli utenti dell&#39;app.</p>
         </div>
       </details>
       <details class="group faq-item">
@@ -298,7 +298,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">Solo se il sito usa già WebGPU per rendering critico e compete su query dove frazioni di secondo su LCP fanno differenza. Per la maggior parte dei siti, l&#39;adozione può essere graduale, prioritizzando prima l&#39;ottimizzazione di fallback e compatibilità cross-browser.</p>
+          <p class="text-on-surface-variant leading-relaxed">No. Ha senso valutarle solo se il sito usa già WebGPU con algoritmi che richiedono operazioni atomiche a 64 bit, come la rasterizzazione software. Per la maggior parte dei siti, l&#39;adozione può essere graduale, prioritizzando prima l&#39;ottimizzazione di fallback e compatibilità cross-browser.</p>
         </div>
       </details>
       <details class="group faq-item">
@@ -307,7 +307,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">Implementa logging lato client che rilevi la disponibilità di `navigator.gpu`. Se undefined su Android WebView ma presente su Chrome mobile stesso device, l&#39;app ha attivato l&#39;opt-out. Monitora la percentuale di utenti impattati tramite analytics.</p>
+          <p class="text-on-surface-variant leading-relaxed">Controlla il risultato di `navigator.gpu.requestAdapter()`: con la grafica web disattivata restituisce null e registra un avviso in console. Il valore null da solo non prova l&#39;opt-out: va confrontato con la disponibilità di WebGL, che viene disattivato insieme a WebGPU.</p>
         </div>
       </details>
     </div>
@@ -317,9 +317,9 @@
     <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; IL PUNTO DELLA REDAZIONE</h2>
     <p class="text-on-surface leading-relaxed italic">L&#39;introduzione di operazioni atomiche a 64 bit in WebGPU è tecnicamente rilevante ma riguarda una nicchia ristretta: siti con rendering grafico avanzato. Per la maggior parte dei progetti SEO, l&#39;impatto diretto è nullo. Chi gestisce e-commerce con configuratori 3D o publisher con data visualization complesse dovrebbe valutare l&#39;adozione, ma solo dopo aver verificato che i Core Web Vitals attuali siano già ottimizzati su aspetti più basilari (immagini, JavaScript, layout shift).
 
-L&#39;opt-out WebGPU in Android WebView è il vero elemento di attenzione. Se distribuisci contenuti tramite app native, la frammentazione introdotta può creare scenari di performance imprevedibili. Testa i fallback su device reali, non su emulatori: le differenze tra GPU possono essere drammatiche e i dati CrUX field riflettono l&#39;esperienza reale, non quella di laboratorio.
+L&#39;opt-out WebGPU in Android WebView è il vero elemento di attenzione. Se distribuisci contenuti tramite app native, la frammentazione introdotta può creare scenari di performance imprevedibili. L&#39;opt-out spegne anche WebGL, quindi il fallback non può basarsi su quello: va provato in una WebView reale con la grafica web disattivata.
 
-Non rincorrere l&#39;adozione di feature avanzate se i fondamentali non sono solidi. WebGPU è potente ma complesso: implementazioni affrettate senza fallback robusti rischiano di degradare l&#39;esperienza su una porzione significativa di utenti, con impatti negativi su engagement e ranking più pesanti dei benefici teorici su performance.</p>
+Non rincorrere l&#39;adozione di feature avanzate se i fondamentali non sono solidi. WebGPU è potente ma complesso: implementazioni affrettate senza fallback robusti rischiano di degradare l&#39;esperienza su una porzione significativa di utenti.</p>
   </section>
 
 

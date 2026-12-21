@@ -13,7 +13,9 @@ pages:
     selector: "main article, main"
     type: html
     category: google_docs_change
-    importance: 5
+    # 4 e non 5: e' un elenco di modifiche spesso minori. A parita' di punti
+    # in top 10 passano prima i documenti specifici (es. Quality Rater Guidelines).
+    importance: 4
 
   - id: google_spam_policies
     name: "Google Spam Policies"

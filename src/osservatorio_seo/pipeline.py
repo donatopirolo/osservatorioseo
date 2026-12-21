@@ -189,7 +189,7 @@ class Pipeline:
         deep_cost = await self._enrich_critical_items(items, raw_by_url, premium_writer)
         ai_cost += deep_cost
 
-        ranker = Ranker()
+        ranker = Ranker({p.id: p.importance for p in doc_pages})
         ranked = ranker.rank(items)
 
         stats = FeedStats(

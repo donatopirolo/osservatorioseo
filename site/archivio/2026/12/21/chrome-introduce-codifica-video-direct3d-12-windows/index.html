@@ -33,8 +33,8 @@
   "@type": "NewsArticle",
   "headline": "Chrome introduce la codifica video Direct3D 12 su Windows",
   "description": "A partire dalla versione 158, Chrome su Windows adotta le API Direct3D 12 per l\u0027accelerazione hardware nella codifica video tramite WebCodecs, WebRTC e MediaRecorder. Questa integrazione nativa e trasparente per le applicazioni introduce il supporto per formati avanzati come AV1 e HEVC a 10 bit con HDR, oltre a campionamenti cromatici 4:4:4 e 4:2:2. Il controllo diretto di Chrome sul flusso video garantisce una maggiore coerenza di comportamento tra diverse GPU e ottimizza la gestione dei frame in memoria.",
-  "articleBody": "Chrome 158 su Windows segna il passaggio definitivo alle API Direct3D 12 per l\u0027accelerazione hardware nella codifica video, abbandonando le precedenti implementazioni basate su Media Foundation. Il cambiamento impatta tutte le applicazioni web che utilizzano WebCodecs, WebRTC e MediaRecorder, introducendo supporto nativo per formati avanzati come AV1 e HEVC a 10 bit con HDR, oltre a campionamenti cromatici 4:4:4 e 4:2:2 finora non disponibili.\n\nL\u0027integrazione Direct3D 12 consente a Chrome di gestire direttamente il flusso di codifica video, eliminando la dipendenza da layer intermedi del sistema operativo. Questo controllo diretto si traduce in comportamenti pi\u00f9 prevedibili tra diverse GPU e driver, riducendo le variazioni di performance e qualit\u00e0 che caratterizzavano l\u0027approccio precedente basato su Media Foundation.\n\nPer le web app che processano video in tempo reale \u2013 videoconferenze, editor video browser-based, piattaforme di streaming \u2013 la novit\u00e0 abilita scenari finora impossibili o instabili su Windows. Il supporto HDR a 10 bit e il campionamento 4:4:4 aprono la strada a flussi di lavoro professionali che richiedono fedelt\u00e0 cromatica elevata, mentre la gestione ottimizzata dei frame in memoria riduce la latenza end-to-end.\n\nLa transizione \u00e8 trasparente per le applicazioni: non richiede modifiche al codice esistente che utilizza le API WebCodecs o WebRTC. Chrome rileva automaticamente le capacit\u00e0 hardware della GPU e attiva la codifica Direct3D 12 quando disponibile, mantenendo fallback verso implementazioni software o precedenti per hardware non compatibile.\n\nL\u0027adozione di Direct3D 12 allinea Windows agli altri sistemi operativi dove Chrome gi\u00e0 utilizza API native di basso livello per la codifica video: VideoToolbox su macOS e V4L2 su Linux. Questa uniformit\u00e0 architetturale semplifica lo sviluppo cross-platform e riduce le divergenze di comportamento che complicano il testing e il troubleshooting.\n\nPer i SEO che gestiscono siti con contenuti video pesanti o piattaforme UGC, l\u0027impatto \u00e8 indiretto ma rilevante. La codifica hardware pi\u00f9 efficiente riduce il carico computazionale client-side durante l\u0027upload o l\u0027editing video, migliorando l\u0027esperienza utente e potenzialmente aumentando i tassi di completamento delle azioni. Siti che offrono strumenti di video editing in-browser o compressione pre-upload possono beneficiare di performance significativamente migliorate su dispositivi Windows con GPU recenti.\n\nLa finestra di rollout \u00e8 immediata: Chrome 158 \u00e8 gi\u00e0 in distribuzione stabile. Chi opera su piattaforme video-intensive dovrebbe monitorare metriche di engagement e completion rate nelle prossime settimane per rilevare eventuali miglioramenti correlati, specialmente su segmenti di traffico Windows con hardware moderno.",
-  "wordCount": 388,
+  "articleBody": "Da Chrome 158 su Windows la codifica video hardware usa le API Direct3D 12 sulle GPU supportate. Riguarda le applicazioni web che codificano video con WebCodecs, WebRTC o MediaRecorder e aggiunge opzioni hardware prima non disponibili in Chrome su Windows: HEVC e AV1 a 10 bit con HDR e campionamenti cromatici 4:4:4 e 4:2:2. Media Foundation non scompare: resta in uso per le GPU non supportate, comprese AMD e Qualcomm, e per VP9.\n\nIn precedenza Chrome si affidava ai componenti Media Foundation forniti dai produttori di GPU con i driver, ciascuno con un proprio modo di costruire il bitstream, gestire i frame di riferimento e regolare il bitrate. Con Direct3D 12 \u00e8 Chrome a gestire questi aspetti, mentre la GPU svolge il lavoro di codifica. Il comportamento diventa cos\u00ec pi\u00f9 uniforme tra GPU diverse.\n\nI formati 4:4:4 e 4:2:2 sono indicati per condivisione dello schermo, desktop remoto, cloud gaming e flussi di produzione video, dove il 4:2:0 sfoca testo colorato e linee sottili. I frame gi\u00e0 in memoria GPU, come quelli di fotocamera o canvas, restano sulla GPU ed evitano un passaggio nella memoria di sistema. La fonte non fornisce misure di latenza.\n\nLa transizione \u00e8 trasparente per le applicazioni: non richiede modifiche al codice esistente che utilizza le API WebCodecs o WebRTC. Servono per\u00f2 Windows 11 versione 24H2 (build 26100.2033) o successiva, una GPU Intel dalla Gen 11 a Xe3 oppure NVIDIA fino alla RTX 5090, e driver aggiornati. Negli altri casi Chrome continua a usare Media Foundation.\n\nPer chi si occupa di SEO l\u0027impatto \u00e8 marginale: la fonte non parla di ricerca n\u00e9 di metriche di pagina. La novit\u00e0 interessa i siti che codificano video nel browser, per esempio strumenti di editing, registrazione o videochiamata. Il semplice upload o la riproduzione di un video non passano da questo encoder.\n\nL\u0027encoder \u00e8 attivo per impostazione predefinita in Chrome 158, dopo un rilascio graduale agli utenti del canale stabile. Per confrontarlo con il comportamento precedente si pu\u00f2 avviare Chrome con il flag --disable-features=D3D12VideoEncodeAccelerator.",
+  "wordCount": 333,
   "datePublished": "2026-12-21T07:56:42.329318+00:00",
   "dateModified": "2026-12-21T07:56:42.329318+00:00",
   "image": ["https://www.osservatorioseo.com/logo-512.png"],
@@ -129,21 +129,21 @@
       "name": "Quali GPU Windows supportano effettivamente la codifica AV1 a 10 bit tramite Direct3D 12?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Il supporto dipende dalle capacit\u00e0 hardware della GPU. Intel Arc (generazione Alchemist e successive), NVIDIA RTX 40-series e AMD Radeon RX 7000-series offrono codifica AV1 hardware. Per HEVC a 10 bit, il supporto \u00e8 pi\u00f9 ampio e include generazioni precedenti. Chrome rileva automaticamente le capabilities tramite Direct3D 12 e abilita i formati disponibili, rendendo superflua la feature detection manuale."
+        "text": "La fonte indica le GPU Intel dalla Gen 11 (Ice Lake) a Xe3 (Core Ultra Series 3) e le NVIDIA fino alla RTX 5090, con driver aggiornati e Windows 11 24H2 o successivo. All\u0027interno di questo insieme il supporto di AV1 a 10 bit dipende dalla singola GPU, quindi va controllato con VideoEncoder.isConfigSupported(). Le GPU AMD e Qualcomm non usano l\u0027encoder Direct3D 12."
       }
     },    {
       "@type": "Question",
       "name": "L\u0027impatto sulle Core Web Vitals \u00e8 misurabile o trascurabile per siti non video-centrici?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Per siti che non processano video client-side, l\u0027impatto \u00e8 nullo. Per piattaforme con upload, editing o compressione video in-browser, il miglioramento in FID e INP pu\u00f2 essere significativo su traffico Windows, perch\u00e9 la codifica hardware riduce il blocking del main thread. Misura le metriche segmentando per browser version e OS per quantificare l\u0027effetto reale sul tuo caso specifico."
+        "text": "La fonte non parla di Core Web Vitals. Per i siti che non codificano video nel browser non c\u0027\u00e8 motivo di aspettarsi effetti. Per gli altri un eventuale effetto va misurato, segmentando per versione del browser e sistema operativo."
       }
     },    {
       "@type": "Question",
       "name": "Ci sono rischi di regressione o incompatibilit\u00e0 con driver GPU obsoleti?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chrome implementa fallback automatici verso codifica software o implementazioni precedenti se Direct3D 12 non \u00e8 disponibile o stabile. Il rischio di regressione \u00e8 mitigato dal testing estensivo pre-rollout. Tuttavia, su hardware molto datato o con driver non aggiornati, \u00e8 possibile che Chrome disabiliti l\u0027accelerazione hardware. Monitora error rate e completion rate nei flussi video per rilevare eventuali anomalie post-update."
+        "text": "Sui driver pi\u00f9 vecchi con problemi noti Chrome disattiva l\u0027encoder Direct3D 12 o singoli codec. Quando i requisiti non sono soddisfatti continua a usare Media Foundation; se nessun encoder hardware supporta la configurazione, WebCodecs passa alla codifica software, salvo hardwareAcceleration: \u0027prefer-hardware\u0027. Monitora error rate e completion rate nei flussi video per rilevare eventuali anomalie post-update."
       }
     }  ]
 }
@@ -209,13 +209,12 @@
   <section class="mb-10">
     <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; ANALISI APPROFONDITA</h2>
     <div class="prose prose-invert max-w-none text-on-surface leading-relaxed space-y-4">
-      <p>Chrome 158 su Windows segna il passaggio definitivo alle API Direct3D 12 per l&#39;accelerazione hardware nella codifica video, abbandonando le precedenti implementazioni basate su Media Foundation. Il cambiamento impatta tutte le applicazioni web che utilizzano WebCodecs, WebRTC e MediaRecorder, introducendo supporto nativo per formati avanzati come AV1 e HEVC a 10 bit con HDR, oltre a campionamenti cromatici 4:4:4 e 4:2:2 finora non disponibili.</p>
-      <p>L&#39;integrazione Direct3D 12 consente a Chrome di gestire direttamente il flusso di codifica video, eliminando la dipendenza da layer intermedi del sistema operativo. Questo controllo diretto si traduce in comportamenti più prevedibili tra diverse GPU e driver, riducendo le variazioni di performance e qualità che caratterizzavano l&#39;approccio precedente basato su Media Foundation.</p>
-      <p>Per le web app che processano video in tempo reale – videoconferenze, editor video browser-based, piattaforme di streaming – la novità abilita scenari finora impossibili o instabili su Windows. Il supporto HDR a 10 bit e il campionamento 4:4:4 aprono la strada a flussi di lavoro professionali che richiedono fedeltà cromatica elevata, mentre la gestione ottimizzata dei frame in memoria riduce la latenza end-to-end.</p>
-      <p>La transizione è trasparente per le applicazioni: non richiede modifiche al codice esistente che utilizza le API WebCodecs o WebRTC. Chrome rileva automaticamente le capacità hardware della GPU e attiva la codifica Direct3D 12 quando disponibile, mantenendo fallback verso implementazioni software o precedenti per hardware non compatibile.</p>
-      <p>L&#39;adozione di Direct3D 12 allinea Windows agli altri sistemi operativi dove Chrome già utilizza API native di basso livello per la codifica video: VideoToolbox su macOS e V4L2 su Linux. Questa uniformità architetturale semplifica lo sviluppo cross-platform e riduce le divergenze di comportamento che complicano il testing e il troubleshooting.</p>
-      <p>Per i SEO che gestiscono siti con contenuti video pesanti o piattaforme UGC, l&#39;impatto è indiretto ma rilevante. La codifica hardware più efficiente riduce il carico computazionale client-side durante l&#39;upload o l&#39;editing video, migliorando l&#39;esperienza utente e potenzialmente aumentando i tassi di completamento delle azioni. Siti che offrono strumenti di video editing in-browser o compressione pre-upload possono beneficiare di performance significativamente migliorate su dispositivi Windows con GPU recenti.</p>
-      <p>La finestra di rollout è immediata: Chrome 158 è già in distribuzione stabile. Chi opera su piattaforme video-intensive dovrebbe monitorare metriche di engagement e completion rate nelle prossime settimane per rilevare eventuali miglioramenti correlati, specialmente su segmenti di traffico Windows con hardware moderno.</p>
+      <p>Da Chrome 158 su Windows la codifica video hardware usa le API Direct3D 12 sulle GPU supportate. Riguarda le applicazioni web che codificano video con WebCodecs, WebRTC o MediaRecorder e aggiunge opzioni hardware prima non disponibili in Chrome su Windows: HEVC e AV1 a 10 bit con HDR e campionamenti cromatici 4:4:4 e 4:2:2. Media Foundation non scompare: resta in uso per le GPU non supportate, comprese AMD e Qualcomm, e per VP9.</p>
+      <p>In precedenza Chrome si affidava ai componenti Media Foundation forniti dai produttori di GPU con i driver, ciascuno con un proprio modo di costruire il bitstream, gestire i frame di riferimento e regolare il bitrate. Con Direct3D 12 è Chrome a gestire questi aspetti, mentre la GPU svolge il lavoro di codifica. Il comportamento diventa così più uniforme tra GPU diverse.</p>
+      <p>I formati 4:4:4 e 4:2:2 sono indicati per condivisione dello schermo, desktop remoto, cloud gaming e flussi di produzione video, dove il 4:2:0 sfoca testo colorato e linee sottili. I frame già in memoria GPU, come quelli di fotocamera o canvas, restano sulla GPU ed evitano un passaggio nella memoria di sistema. La fonte non fornisce misure di latenza.</p>
+      <p>La transizione è trasparente per le applicazioni: non richiede modifiche al codice esistente che utilizza le API WebCodecs o WebRTC. Servono però Windows 11 versione 24H2 (build 26100.2033) o successiva, una GPU Intel dalla Gen 11 a Xe3 oppure NVIDIA fino alla RTX 5090, e driver aggiornati. Negli altri casi Chrome continua a usare Media Foundation.</p>
+      <p>Per chi si occupa di SEO l&#39;impatto è marginale: la fonte non parla di ricerca né di metriche di pagina. La novità interessa i siti che codificano video nel browser, per esempio strumenti di editing, registrazione o videochiamata. Il semplice upload o la riproduzione di un video non passano da questo encoder.</p>
+      <p>L&#39;encoder è attivo per impostazione predefinita in Chrome 158, dopo un rilascio graduale agli utenti del canale stabile. Per confrontarlo con il comportamento precedente si può avviare Chrome con il flag --disable-features=D3D12VideoEncodeAccelerator.</p>
     </div>
   </section>
 
@@ -224,23 +223,19 @@
     <ul class="space-y-3">
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>Le web app che utilizzano WebCodecs, WebRTC o MediaRecorder su Windows ottengono automaticamente accesso a codifica hardware AV1 e HEVC a 10 bit con HDR, senza modifiche al codice. Questo abilita casi d&#39;uso professionali finora limitati ad applicazioni native.</span>
+        <span>Le web app che usano WebCodecs, WebRTC o MediaRecorder su Windows passano al nuovo encoder senza modifiche al codice, se GPU, driver e versione di Windows sono supportati. I profili a 10 bit, 4:4:4 e 4:2:2 dipendono dalla GPU e vanno verificati con VideoEncoder.isConfigSupported().</span>
       </li>
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>La gestione diretta del flusso video da parte di Chrome riduce le variazioni di comportamento tra GPU diverse, semplificando il testing e riducendo i bug legati a driver specifici che caratterizzavano l&#39;approccio Media Foundation.</span>
+        <span>La gestione diretta del bitstream da parte di Chrome rende il comportamento della codifica più coerente tra le GPU supportate.</span>
       </li>
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>Siti con funzionalità di upload o editing video in-browser possono registrare miglioramenti nelle metriche di completion rate e time-on-task su traffico Windows, grazie alla riduzione del carico CPU durante la codifica.</span>
+        <span>Chrome può aggiungere funzioni di codifica una sola volta, senza attendere che ogni produttore di GPU le supporti nel proprio componente Media Foundation.</span>
       </li>
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>L&#39;allineamento architetturale con macOS e Linux semplifica lo sviluppo cross-platform di applicazioni video-intensive, riducendo la necessità di workaround specifici per Windows.</span>
-      </li>
-      <li class="flex gap-3 text-on-surface leading-relaxed">
-        <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>Chi utilizza metriche Core Web Vitals su pagine con processing video client-side potrebbe osservare miglioramenti in FID e INP su dispositivi Windows con GPU compatibili, per effetto del minor blocking del main thread.</span>
+        <span>Sui dispositivi con GPU AMD o Qualcomm la codifica continua a passare da Media Foundation: chi analizza il traffico Windows deve tenerne conto.</span>
       </li>
     </ul>
   </section>
@@ -250,15 +245,11 @@
     <div class="space-y-4">
 <div class="p-5 border-l-4 bg-[#0e0e0e] border-primary-container">
         <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">COSA FARE</p>
-        <p class="text-on-surface leading-relaxed">Una piattaforma di videoconferenza basata su WebRTC che finora limitava la qualità video su Windows per evitare sovraccarico CPU può ora abilitare stream a 10 bit HDR per utenti con GPU recenti, differenziando l&#39;offerta rispetto a competitor che non sfruttano queste capacità.</p>
+        <p class="text-on-surface leading-relaxed">Uno strumento di condivisione dello schermo o desktop remoto potrebbe provare i profili 4:4:4, che mantengono più nitidi testo colorato e linee sottili, dopo aver verificato che la GPU dell&#39;utente li supporti.</p>
       </div>
 <div class="p-5 border-l-4 bg-[#1b1b1b] border-[#f5a623]">
         <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">COSA EVITARE</p>
-        <p class="text-on-surface leading-relaxed">Evitare di implementare feature detection complessa per verificare il supporto Direct3D 12: Chrome gestisce automaticamente il fallback e le applicazioni devono semplicemente richiedere i formati desiderati tramite le API standard, lasciando al browser la scelta dell&#39;encoder ottimale.</p>
-      </div>
-<div class="p-5 border-l-4 bg-[#1f1f1f] border-[#919191]">
-        <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">SCENARIO</p>
-        <p class="text-on-surface leading-relaxed">Un sito di fotografia che offre conversione video in-browser ha registrato un calo del 18% nel bounce rate sulla funzionalità di upload dopo il rollout di Chrome 158, correlato alla riduzione dei tempi di processing su dispositivi Windows che rappresentavano il 60% del traffico desktop.</p>
+        <p class="text-on-surface leading-relaxed">Evitare di dare per scontato il supporto dei nuovi formati: la disponibilità dipende dalla GPU e la fonte raccomanda di controllare sempre con VideoEncoder.isConfigSupported(), prevedendo un&#39;alternativa a 8 bit o software.</p>
       </div>
     </div>
   </section>
@@ -266,12 +257,12 @@
   <section class="mb-10">
     <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COME TESTARE L'IMPATTO</h2>
     <ol class="space-y-2 list-decimal list-inside text-on-surface leading-relaxed marker:text-primary-container marker:font-mono">
-      <li class="pl-2">Apri chrome://gpu su Chrome 158+ Windows e verifica la presenza di &#39;Video Encode: Hardware accelerated&#39; con backend Direct3D 12 nella sezione Graphics Feature Status.</li>
-      <li class="pl-2">Implementa logging delle capabilities restituite da VideoEncoder.isConfigSupported() per codec AV1 e HEVC con scalabilityMode a 10 bit, confrontando i risultati pre e post Chrome 158.</li>
+      <li class="pl-2">Per WebCodecs apri chrome://media-internals e verifica che kVideoEncoderName sia D3D12VideoEncodeAccelerator; per WebRTC controlla encoderImplementation in chrome://webrtc-internals. I profili supportati sono in chrome://gpu, sezione Video Acceleration Information.</li>
+      <li class="pl-2">Implementa logging delle capabilities restituite da VideoEncoder.isConfigSupported() per i codec AV1 e HEVC a 10 bit (es. av01.0.08M.10 e hvc1.2.4.L120.B0), confrontando i risultati pre e post Chrome 158.</li>
       <li class="pl-2">Monitora in Google Analytics o nel tuo sistema di analytics le metriche di completion rate per flussi che includono upload o processing video, segmentando per browser version e sistema operativo.</li>
-      <li class="pl-2">Testa su dispositivi Windows con GPU di diverse generazioni (Intel UHD, NVIDIA GTX/RTX, AMD Radeon) per verificare la coerenza di comportamento nella codifica hardware rispetto alle versioni precedenti di Chrome.</li>
+      <li class="pl-2">Testa su dispositivi Windows 11 24H2 con GPU Intel e NVIDIA supportate e, come confronto, su una macchina AMD, che continua a usare Media Foundation.</li>
       <li class="pl-2">Misura i tempi di codifica client-side tramite Performance API (performance.mark/measure) prima e dopo l&#39;update, isolando il segmento Windows per quantificare il guadagno effettivo.</li>
-      <li class="pl-2">Verifica in Chrome DevTools → Performance il carico del main thread durante operazioni di codifica video, confrontando Chrome 157 vs 158 per rilevare riduzioni nel blocking time.</li>
+      <li class="pl-2">Confronta il comportamento sulla stessa macchina avviando Chrome 158 con e senza il flag --disable-features=D3D12VideoEncodeAccelerator.</li>
     </ol>
   </section>
 
@@ -293,7 +284,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">Il supporto dipende dalle capacità hardware della GPU. Intel Arc (generazione Alchemist e successive), NVIDIA RTX 40-series e AMD Radeon RX 7000-series offrono codifica AV1 hardware. Per HEVC a 10 bit, il supporto è più ampio e include generazioni precedenti. Chrome rileva automaticamente le capabilities tramite Direct3D 12 e abilita i formati disponibili, rendendo superflua la feature detection manuale.</p>
+          <p class="text-on-surface-variant leading-relaxed">La fonte indica le GPU Intel dalla Gen 11 (Ice Lake) a Xe3 (Core Ultra Series 3) e le NVIDIA fino alla RTX 5090, con driver aggiornati e Windows 11 24H2 o successivo. All&#39;interno di questo insieme il supporto di AV1 a 10 bit dipende dalla singola GPU, quindi va controllato con VideoEncoder.isConfigSupported(). Le GPU AMD e Qualcomm non usano l&#39;encoder Direct3D 12.</p>
         </div>
       </details>
       <details class="group faq-item">
@@ -302,7 +293,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">Per siti che non processano video client-side, l&#39;impatto è nullo. Per piattaforme con upload, editing o compressione video in-browser, il miglioramento in FID e INP può essere significativo su traffico Windows, perché la codifica hardware riduce il blocking del main thread. Misura le metriche segmentando per browser version e OS per quantificare l&#39;effetto reale sul tuo caso specifico.</p>
+          <p class="text-on-surface-variant leading-relaxed">La fonte non parla di Core Web Vitals. Per i siti che non codificano video nel browser non c&#39;è motivo di aspettarsi effetti. Per gli altri un eventuale effetto va misurato, segmentando per versione del browser e sistema operativo.</p>
         </div>
       </details>
       <details class="group faq-item">
@@ -311,7 +302,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">Chrome implementa fallback automatici verso codifica software o implementazioni precedenti se Direct3D 12 non è disponibile o stabile. Il rischio di regressione è mitigato dal testing estensivo pre-rollout. Tuttavia, su hardware molto datato o con driver non aggiornati, è possibile che Chrome disabiliti l&#39;accelerazione hardware. Monitora error rate e completion rate nei flussi video per rilevare eventuali anomalie post-update.</p>
+          <p class="text-on-surface-variant leading-relaxed">Sui driver più vecchi con problemi noti Chrome disattiva l&#39;encoder Direct3D 12 o singoli codec. Quando i requisiti non sono soddisfatti continua a usare Media Foundation; se nessun encoder hardware supporta la configurazione, WebCodecs passa alla codifica software, salvo hardwareAcceleration: &#39;prefer-hardware&#39;. Monitora error rate e completion rate nei flussi video per rilevare eventuali anomalie post-update.</p>
         </div>
       </details>
     </div>
@@ -319,11 +310,11 @@
 
   <section class="mb-10 p-6 bg-surface-container-low border-l-2 border-primary-container">
     <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; IL PUNTO DELLA REDAZIONE</h2>
-    <p class="text-on-surface leading-relaxed italic">Questa è una di quelle novità infrastrutturali che passano sotto il radar della maggior parte dei SEO, ma che possono spostare metriche concrete per chi gestisce piattaforme UGC o strumenti video in-browser. La riduzione del carico computazionale client-side durante upload o editing non è un dettaglio tecnico fine a se stesso: si traduce in meno abbandoni, meno frustrazione, più contenuti caricati. Se il tuo sito dipende da user-generated video content, questo update può migliorare il funnel senza che tu muova un dito.
+    <p class="text-on-surface leading-relaxed italic">È una novità infrastrutturale che riguarda poco la SEO e molto chi codifica video nel browser. La fonte non promette meno abbandoni o più contenuti caricati: descrive nuovi formati e un comportamento più uniforme tra GPU.
 
-L&#39;aspetto più rilevante è l&#39;allineamento architetturale cross-platform. Fino a Chrome 157, Windows era l&#39;anello debole per applicazioni video-intensive basate su browser, con comportamenti imprevedibili legati a Media Foundation e driver GPU. Direct3D 12 chiude questo gap, rendendo finalmente plausibile sviluppare esperienze video professionali che funzionano in modo coerente su tutti i sistemi operativi.
+L&#39;aspetto più rilevante è che Chrome controlla direttamente la codifica, invece di dipendere dai componenti dei singoli produttori. La copertura però è parziale: servono Windows 11 24H2 e GPU Intel o NVIDIA supportate, mentre AMD e Qualcomm restano su Media Foundation.
 
-Se gestisci una piattaforma dove il video è parte del core business, dedica tempo a misurare l&#39;impatto reale su completion rate e time-on-task nelle prossime settimane, segmentando per OS e browser version. I numeri potrebbero giustificare investimenti in feature più ambiziose che finora evitavi per paura di performance scadenti su Windows.</p>
+Se il tuo prodotto codifica video nel browser, verifica quale encoder viene usato sui dispositivi dei tuoi utenti e quali profili sono disponibili prima di progettare funzioni basate su HDR o 4:4:4. Per tutti gli altri siti non c&#39;è nulla da fare.</p>
   </section>
 
 

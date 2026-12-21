@@ -393,6 +393,7 @@ class Publisher:
         self._site_data_dir = Path(site_data_dir) if site_data_dir else None
         self._doc_change_cache: list[dc.DocChangeRecord] | None = None
         self._doc_page_names: dict[str, tuple[str, str]] = {}
+        self._doc_page_importance: dict[str, int] = {}
 
     def publish(self, feed: Feed) -> Feed:
         self._data_dir.mkdir(parents=True, exist_ok=True)
@@ -1633,6 +1634,7 @@ class Publisher:
     # --- Modifiche del Doc Watcher (/modifiche/) ---
 
     def _set_doc_pages(self, doc_pages: list[DocWatcherPage]) -> None:
+        self._doc_page_importance = {p.id: p.importance for p in doc_pages}
         names = {p.id: (p.name, p.url) for p in doc_pages}
         if names != self._doc_page_names:
             self._doc_page_names = names
@@ -2299,7 +2301,7 @@ class Publisher:
         if not combined_items:
             return
 
-        ranker = Ranker()
+        ranker = Ranker(self._doc_page_importance)
         ranked = ranker.rank(combined_items)
         items_by_id = {i.id: i for i in combined_items}
 

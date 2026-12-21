@@ -1,6 +1,6 @@
 from datetime import UTC, datetime, timedelta
 
-from osservatorio_seo.models import Item, Source
+from osservatorio_seo.models import DocChange, Item, Source
 from osservatorio_seo.ranker import Ranker
 
 
@@ -105,3 +105,21 @@ def test_ai_overviews_bonus_matches_google_updates() -> None:
         mk_item("aio", 5, 9, category="ai_overviews_llm_seo"),
     ]
     assert Ranker().rank(items).top10 == ["aio", "models"]
+
+
+def test_doc_changes_tie_broken_by_page_importance() -> None:
+    items = []
+    for page_id in ("minor_a", "minor_b", "minor_c", "guidelines"):
+        item = mk_item(page_id, 4, 10, category="google_docs_change", is_doc_change=True)
+        item.doc_change = DocChange(
+            page_id=page_id,
+            previous_hash="a",
+            current_hash="b",
+            lines_added=1,
+            lines_removed=0,
+            diff_url="https://example.com/",
+        )
+        items.append(item)
+    items += [mk_item(f"news{i}", 3, 8) for i in range(10)]
+    top10 = Ranker({"guidelines": 5, "minor_a": 3}).rank(items).top10
+    assert top10[:3] == ["guidelines", "minor_a", "minor_b"]

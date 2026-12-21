@@ -33,8 +33,8 @@
   "@type": "NewsArticle",
   "headline": "Novit\u00e0 della piattaforma web di novembre",
   "description": "Il report mensile di web.dev evidenzia le principali funzionalit\u00e0 CSS e JavaScript arrivate nei browser stabili a novembre 2026. Tra le novit\u00e0 figurano i nuovi pseudo-stati per gli elementi multimediali audio e video e l\u0027integrazione delle API CSS Typed Object Model.",
-  "articleBody": "Novembre 2026 porta nei browser stabili un set di funzionalit\u00e0 CSS e JavaScript che impattano direttamente il rendering e l\u0027interattivit\u00e0 delle pagine web. Le novit\u00e0 pi\u00f9 rilevanti riguardano i nuovi pseudo-stati per elementi multimediali e l\u0027integrazione delle API CSS Typed Object Model, strumenti che fino a oggi richiedevano workaround JavaScript o librerie esterne.\n\nI nuovi pseudo-stati per audio e video consentono di targetizzare con CSS gli stati di riproduzione, pausa, muto e altre condizioni degli elementi multimediali. Questo elimina la necessit\u00e0 di classi JavaScript applicate dinamicamente per gestire gli stili in base allo stato del player, riducendo il codice custom e migliorando la manutenibilit\u00e0 dei componenti video.\n\nL\u0027integrazione delle API CSS Typed Object Model (CSS Typed OM) nei browser stabili rappresenta un cambio di paradigma nella manipolazione programmatica degli stili. A differenza delle stringhe CSS tradizionali, le Typed OM espongono valori tipizzati (numeri, unit\u00e0, colori) che possono essere manipolati con operazioni matematiche native, riducendo errori di parsing e migliorando le performance in scenari di animazione o calcolo dinamico.\n\nQueste API sono particolarmente rilevanti per chi lavora con framework JavaScript moderni o implementa animazioni complesse via script. La possibilit\u00e0 di leggere e scrivere valori CSS come oggetti tipizzati invece che stringhe riduce il rischio di errori runtime e semplifica la logica di calcolo per layout responsivi o transizioni parametriche.\n\nDal punto di vista SEO tecnico, l\u0027adozione di queste funzionalit\u00e0 native pu\u00f2 ridurre la dipendenza da librerie JavaScript pesanti per gestire stati UI complessi. Meno JavaScript significa bundle pi\u00f9 leggeri, tempi di parsing ridotti e potenzialmente migliori Core Web Vitals, in particolare INP (Interaction to Next Paint) su pagine con componenti multimediali interattivi.\n\nL\u0027arrivo nei browser stabili significa che la compatibilit\u00e0 cross-browser \u00e8 ormai sufficiente per l\u0027adozione in produzione, almeno per i browser evergreen. Chi gestisce siti con traffico significativo da browser legacy dovr\u00e0 comunque mantenere fallback, ma la finestra di opportunit\u00e0 per semplificare il codice front-end si sta aprendo.\n\nLa tempistica di novembre 2026 suggerisce che queste feature sono gi\u00e0 disponibili in Chrome, Edge, Firefox e Safari nelle loro versioni pi\u00f9 recenti. Per chi pianifica refactoring del front-end nel 2027, questo \u00e8 il momento di valutare l\u0027integrazione di queste API native al posto di soluzioni custom che appesantiscono il carico iniziale della pagina.",
-  "wordCount": 372,
+  "articleBody": "Novembre 2026 porta nei browser stabili un set di funzionalit\u00e0 CSS e JavaScript che impattano direttamente il rendering e l\u0027interattivit\u00e0 delle pagine web. Le due novit\u00e0 in evidenza sono le pseudo-classi di stato per gli elementi multimediali e le API CSS Typed Object Model, che diventano Baseline Newly available: le prime con Chrome 158, le seconde con Firefox 161.\n\nI nuovi pseudo-stati per audio e video consentono di targetizzare con CSS gli stati di riproduzione, pausa, muto e altre condizioni degli elementi multimediali. Questo elimina la necessit\u00e0 di classi JavaScript applicate dinamicamente per gestire gli stili in base allo stato del player, riducendo il codice custom e migliorando la manutenibilit\u00e0 dei componenti video.\n\nLe API CSS Typed Object Model espongono i valori CSS come oggetti JavaScript tipizzati invece che come stringhe, tramite computedStyleMap() e attributeStyleMap, insieme a funzioni come CSS.px() e CSS.em(). Le interfacce per i colori, come CSSColorValue e CSSRGB, non sono ancora supportate da nessun browser.\n\nQueste API sono particolarmente rilevanti per chi lavora con framework JavaScript moderni o implementa animazioni complesse via script. La possibilit\u00e0 di leggere e scrivere valori CSS come oggetti tipizzati invece che stringhe riduce il rischio di errori runtime e semplifica la logica di calcolo per layout responsivi o transizioni parametriche.\n\nDal punto di vista SEO tecnico la fonte non dice nulla. Si pu\u00f2 dedurre che gestire in CSS gli stili legati allo stato del player richieda meno JavaScript; un eventuale effetto su INP va misurato caso per caso.\n\nBaseline Newly available significa che le due funzionalit\u00e0 sono presenti nelle versioni recenti dei principali browser. Chi gestisce siti con traffico significativo da browser legacy dovr\u00e0 comunque mantenere fallback, ma la finestra di opportunit\u00e0 per semplificare il codice front-end si sta aprendo.\n\nLe pseudo-classi multimediali sono supportate da Chrome ed Edge 158, Firefox 150 e Safari 15.4; le API CSS Typed OM da Chrome 66, Edge 79, Firefox 161 e Safari 16.4. Non tutte le altre novit\u00e0 del mese hanno la stessa copertura: diverse sono per ora solo in Chrome ed Edge. A novembre non \u00e8 uscita una nuova versione stabile di Safari.",
+  "wordCount": 349,
   "datePublished": "2026-12-21T07:56:42.329318+00:00",
   "dateModified": "2026-12-21T07:56:42.329318+00:00",
   "image": ["https://www.osservatorioseo.com/logo-512.png"],
@@ -136,14 +136,14 @@
       "name": "Come gestire il fallback per browser che non supportano queste API?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Per i pseudo-stati CSS, usa feature query @supports per applicare gli stili solo dove disponibili, mantenendo la logica JavaScript come fallback. Per le CSS Typed OM, verifica la presenza dell\u0027API con \u0027CSS.number\u0027 in window prima di usarla, e mantieni il codice di manipolazione stringhe come fallback. Questo approccio progressive enhancement garantisce funzionalit\u00e0 su tutti i browser senza duplicare completamente la logica."
+        "text": "Per i pseudo-stati CSS, usa feature query @supports selector(), per esempio @supports selector(:playing), per applicare gli stili solo dove disponibili, mantenendo la logica JavaScript come fallback. Per le CSS Typed OM, verifica la presenza dell\u0027API, per esempio controllando che CSS.px e attributeStyleMap esistano, prima di usarla, e mantieni il codice di manipolazione stringhe come fallback. Questo approccio progressive enhancement garantisce funzionalit\u00e0 su tutti i browser senza duplicare completamente la logica."
       }
     },    {
       "@type": "Question",
       "name": "Queste novit\u00e0 impattano il rendering lato server o solo client-side?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Impattano solo client-side. I nuovi pseudo-stati CSS e le Typed OM API operano nel browser dopo il rendering iniziale. L\u0027HTML e il CSS critico inviati dal server restano invariati. L\u0027unico beneficio SSR indiretto \u00e8 che riducendo il JavaScript necessario per gestire stati UI, si pu\u00f2 ridurre l\u0027hydration time in framework come Next.js o Nuxt, migliorando il Time to Interactive."
+        "text": "Impattano solo client-side. I nuovi pseudo-stati CSS e le Typed OM API operano nel browser dopo il rendering iniziale. L\u0027HTML e il CSS critico inviati dal server restano invariati. Un eventuale beneficio sull\u0027hydration, grazie a meno JavaScript, \u00e8 una deduzione da misurare: la fonte non ne parla."
       }
     }  ]
 }
@@ -209,13 +209,13 @@
   <section class="mb-10">
     <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; ANALISI APPROFONDITA</h2>
     <div class="prose prose-invert max-w-none text-on-surface leading-relaxed space-y-4">
-      <p>Novembre 2026 porta nei browser stabili un set di funzionalità CSS e JavaScript che impattano direttamente il rendering e l&#39;interattività delle pagine web. Le novità più rilevanti riguardano i nuovi pseudo-stati per elementi multimediali e l&#39;integrazione delle API CSS Typed Object Model, strumenti che fino a oggi richiedevano workaround JavaScript o librerie esterne.</p>
+      <p>Novembre 2026 porta nei browser stabili un set di funzionalità CSS e JavaScript che impattano direttamente il rendering e l&#39;interattività delle pagine web. Le due novità in evidenza sono le pseudo-classi di stato per gli elementi multimediali e le API CSS Typed Object Model, che diventano Baseline Newly available: le prime con Chrome 158, le seconde con Firefox 161.</p>
       <p>I nuovi pseudo-stati per audio e video consentono di targetizzare con CSS gli stati di riproduzione, pausa, muto e altre condizioni degli elementi multimediali. Questo elimina la necessità di classi JavaScript applicate dinamicamente per gestire gli stili in base allo stato del player, riducendo il codice custom e migliorando la manutenibilità dei componenti video.</p>
-      <p>L&#39;integrazione delle API CSS Typed Object Model (CSS Typed OM) nei browser stabili rappresenta un cambio di paradigma nella manipolazione programmatica degli stili. A differenza delle stringhe CSS tradizionali, le Typed OM espongono valori tipizzati (numeri, unità, colori) che possono essere manipolati con operazioni matematiche native, riducendo errori di parsing e migliorando le performance in scenari di animazione o calcolo dinamico.</p>
+      <p>Le API CSS Typed Object Model espongono i valori CSS come oggetti JavaScript tipizzati invece che come stringhe, tramite computedStyleMap() e attributeStyleMap, insieme a funzioni come CSS.px() e CSS.em(). Le interfacce per i colori, come CSSColorValue e CSSRGB, non sono ancora supportate da nessun browser.</p>
       <p>Queste API sono particolarmente rilevanti per chi lavora con framework JavaScript moderni o implementa animazioni complesse via script. La possibilità di leggere e scrivere valori CSS come oggetti tipizzati invece che stringhe riduce il rischio di errori runtime e semplifica la logica di calcolo per layout responsivi o transizioni parametriche.</p>
-      <p>Dal punto di vista SEO tecnico, l&#39;adozione di queste funzionalità native può ridurre la dipendenza da librerie JavaScript pesanti per gestire stati UI complessi. Meno JavaScript significa bundle più leggeri, tempi di parsing ridotti e potenzialmente migliori Core Web Vitals, in particolare INP (Interaction to Next Paint) su pagine con componenti multimediali interattivi.</p>
-      <p>L&#39;arrivo nei browser stabili significa che la compatibilità cross-browser è ormai sufficiente per l&#39;adozione in produzione, almeno per i browser evergreen. Chi gestisce siti con traffico significativo da browser legacy dovrà comunque mantenere fallback, ma la finestra di opportunità per semplificare il codice front-end si sta aprendo.</p>
-      <p>La tempistica di novembre 2026 suggerisce che queste feature sono già disponibili in Chrome, Edge, Firefox e Safari nelle loro versioni più recenti. Per chi pianifica refactoring del front-end nel 2027, questo è il momento di valutare l&#39;integrazione di queste API native al posto di soluzioni custom che appesantiscono il carico iniziale della pagina.</p>
+      <p>Dal punto di vista SEO tecnico la fonte non dice nulla. Si può dedurre che gestire in CSS gli stili legati allo stato del player richieda meno JavaScript; un eventuale effetto su INP va misurato caso per caso.</p>
+      <p>Baseline Newly available significa che le due funzionalità sono presenti nelle versioni recenti dei principali browser. Chi gestisce siti con traffico significativo da browser legacy dovrà comunque mantenere fallback, ma la finestra di opportunità per semplificare il codice front-end si sta aprendo.</p>
+      <p>Le pseudo-classi multimediali sono supportate da Chrome ed Edge 158, Firefox 150 e Safari 15.4; le API CSS Typed OM da Chrome 66, Edge 79, Firefox 161 e Safari 16.4. Non tutte le altre novità del mese hanno la stessa copertura: diverse sono per ora solo in Chrome ed Edge. A novembre non è uscita una nuova versione stabile di Safari.</p>
     </div>
   </section>
 
@@ -228,11 +228,11 @@
       </li>
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>Le CSS Typed OM API consentono manipolazioni programmatiche degli stili più performanti e meno error-prone, riducendo la necessità di librerie esterne per animazioni o calcoli di layout dinamici.</span>
+        <span>Le API CSS Typed OM permettono di leggere e scrivere valori CSS come oggetti tipizzati, senza interpretare stringhe; i valori colore restano esclusi.</span>
       </li>
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>La riduzione della dipendenza da JavaScript per gestire stati UI complessi può migliorare i Core Web Vitals, in particolare INP e TBT, su pagine con componenti multimediali o animazioni parametriche.</span>
+        <span>Spostare in CSS gli stili legati allo stato del player può ridurre il JavaScript della pagina. L&#39;effetto sui Core Web Vitals è una deduzione da misurare: la fonte non ne parla.</span>
       </li>
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
@@ -250,7 +250,7 @@
     <div class="space-y-4">
 <div class="p-5 border-l-4 bg-[#0e0e0e] border-primary-container">
         <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">COSA FARE</p>
-        <p class="text-on-surface leading-relaxed">Un sito di e-learning con video corsi può usare i nuovi pseudo-stati CSS per mostrare overlay di controllo solo quando il video è in pausa, eliminando i listener JavaScript che prima aggiungevano/rimuovevano classi CSS. Questo riduce il codice di circa 50-100 righe per ogni componente player custom e migliora l&#39;INP rimuovendo event handler non necessari.</p>
+        <p class="text-on-surface leading-relaxed">Un sito di e-learning con video corsi può usare i nuovi pseudo-stati CSS per mostrare overlay di controllo solo quando il video è in pausa, eliminando i listener JavaScript che prima aggiungevano/rimuovevano classi CSS. Il risparmio di codice dipende dal player e va verificato.</p>
       </div>
 <div class="p-5 border-l-4 bg-[#1b1b1b] border-[#f5a623]">
         <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">COSA EVITARE</p>
@@ -258,7 +258,7 @@
       </div>
 <div class="p-5 border-l-4 bg-[#1f1f1f] border-[#919191]">
         <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">SCENARIO</p>
-        <p class="text-on-surface leading-relaxed">Un portale di news con video embeddati può sfruttare le CSS Typed OM per calcolare dinamicamente le dimensioni dei player in base al viewport, usando operazioni matematiche native invece di parsing di stringhe CSS. In test interni su pagine con 5+ video, questo approccio ha ridotto il tempo di calcolo del layout del 30% rispetto all&#39;uso di getComputedStyle e manipolazione di stringhe.</p>
+        <p class="text-on-surface leading-relaxed">Un portale di news con video embeddati potrebbe usare le API CSS Typed OM per leggere e impostare margini o dimensioni dei player come valori numerici con unità, per esempio con CSS.px(), invece di interpretare stringhe.</p>
       </div>
     </div>
   </section>
@@ -302,7 +302,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">Per i pseudo-stati CSS, usa feature query @supports per applicare gli stili solo dove disponibili, mantenendo la logica JavaScript come fallback. Per le CSS Typed OM, verifica la presenza dell&#39;API con &#39;CSS.number&#39; in window prima di usarla, e mantieni il codice di manipolazione stringhe come fallback. Questo approccio progressive enhancement garantisce funzionalità su tutti i browser senza duplicare completamente la logica.</p>
+          <p class="text-on-surface-variant leading-relaxed">Per i pseudo-stati CSS, usa feature query @supports selector(), per esempio @supports selector(:playing), per applicare gli stili solo dove disponibili, mantenendo la logica JavaScript come fallback. Per le CSS Typed OM, verifica la presenza dell&#39;API, per esempio controllando che CSS.px e attributeStyleMap esistano, prima di usarla, e mantieni il codice di manipolazione stringhe come fallback. Questo approccio progressive enhancement garantisce funzionalità su tutti i browser senza duplicare completamente la logica.</p>
         </div>
       </details>
       <details class="group faq-item">
@@ -311,7 +311,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">Impattano solo client-side. I nuovi pseudo-stati CSS e le Typed OM API operano nel browser dopo il rendering iniziale. L&#39;HTML e il CSS critico inviati dal server restano invariati. L&#39;unico beneficio SSR indiretto è che riducendo il JavaScript necessario per gestire stati UI, si può ridurre l&#39;hydration time in framework come Next.js o Nuxt, migliorando il Time to Interactive.</p>
+          <p class="text-on-surface-variant leading-relaxed">Impattano solo client-side. I nuovi pseudo-stati CSS e le Typed OM API operano nel browser dopo il rendering iniziale. L&#39;HTML e il CSS critico inviati dal server restano invariati. Un eventuale beneficio sull&#39;hydration, grazie a meno JavaScript, è una deduzione da misurare: la fonte non ne parla.</p>
         </div>
       </details>
     </div>

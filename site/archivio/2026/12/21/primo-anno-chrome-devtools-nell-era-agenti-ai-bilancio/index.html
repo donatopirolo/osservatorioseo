@@ -33,8 +33,8 @@
   "@type": "NewsArticle",
   "headline": "Il primo anno di Chrome DevTools nell\u0027era degli agenti AI: un bilancio",
   "description": "Google traccia il bilancio del primo anno di integrazione delle funzionalit\u00e0 agentiche in Chrome DevTools. Gli strumenti offrono ora supporto tramite server MCP e interfaccia CLI per consentire agli agenti di codifica di ispezionare DOM, console e attivit\u00e0 di rete direttamente nel browser. Vengono inoltre introdotte nuove opzioni di assistenza AI e commenti di contesto per supervisionare il lavoro degli agenti.",
-  "articleBody": "Chrome DevTools ha completato il primo anno di integrazione con agenti AI, introducendo tre componenti tecnici che cambiano il modo in cui gli strumenti di sviluppo interagiscono con sistemi di codifica automatizzati. L\u0027implementazione si basa su server MCP (Model Context Protocol) e interfaccia CLI, permettendo agli agenti di ispezionare DOM, console e network activity senza passare attraverso l\u0027interfaccia grafica.\n\nIl protocollo MCP rappresenta il layer di comunicazione standardizzato tra agenti AI e DevTools. Gli agenti possono ora interrogare lo stato del browser, leggere errori di console, analizzare waterfall di rete e manipolare il DOM attraverso comandi programmatici. L\u0027interfaccia CLI espone queste funzionalit\u00e0 in modalit\u00e0 headless, rendendo possibile l\u0027automazione di task di debugging e ottimizzazione che prima richiedevano intervento manuale.\n\nLa funzionalit\u00e0 di agent context comments introduce un sistema di annotazioni nel codice che permette di tracciare le modifiche apportate dagli agenti. Ogni intervento automatizzato viene documentato con metadati contestuali: timestamp, reasoning dell\u0027agente, riferimenti alle metriche che hanno innescato l\u0027azione. Questo layer di trasparenza risponde alla necessit\u00e0 di supervisionare modifiche automatiche su codebase di produzione.\n\nLa ricostruzione dell\u0027assistenza AI nativa in DevTools si concentra su task ripetitivi legati a performance e accessibilit\u00e0. L\u0027assistente pu\u00f2 ora suggerire fix per Core Web Vitals, identificare resource blocking, proporre ottimizzazioni di lazy loading e validare markup semantico. L\u0027integrazione con Lighthouse API permette di correlare i suggerimenti AI con metriche misurabili.\n\nPer chi lavora su technical SEO, l\u0027aspetto rilevante \u00e8 la possibilit\u00e0 di automatizzare audit che prima richiedevano ispezione manuale. Un agente pu\u00f2 scansionare centinaia di URL, verificare presenza e correttezza di structured data, identificare chain di redirect, mappare risorse bloccanti per il rendering. Il tutto documentato in formato machine-readable, pronto per essere integrato in pipeline CI/CD.\n\nL\u0027architettura MCP apre scenari di monitoring continuo: agenti che verificano in tempo reale se deploy di nuove feature introducono regressioni su CLS o LCP, che controllano se modifiche al DOM rompono selector critici per il rendering, che validano se lazy loading di immagini rispetta le soglie ottimali. La CLI permette di scriptare questi controlli e integrarli in workflow di QA automatizzato.\n\nLa documentazione tecnica pubblicata da Chrome include esempi di implementazione per i casi d\u0027uso pi\u00f9 comuni in ambito performance: automazione di Lighthouse audit su set di URL, estrazione automatica di coverage CSS/JS, monitoring di long task che impattano INP. Gli agent context comments diventano particolarmente utili quando un agente modifica attributi di lazy loading o riordina script per ottimizzare il critical path.",
-  "wordCount": 404,
+  "articleBody": "Chrome DevTools ha completato il primo anno di integrazione con agenti AI, introducendo tre componenti tecnici che cambiano il modo in cui gli strumenti di sviluppo interagiscono con sistemi di codifica automatizzati. L\u0027implementazione si basa su server MCP (Model Context Protocol) e interfaccia CLI, permettendo agli agenti di ispezionare DOM, console e network activity senza passare attraverso l\u0027interfaccia grafica.\n\nIl protocollo MCP rappresenta il layer di comunicazione standardizzato tra agenti AI e DevTools. Gli agenti possono ora interrogare lo stato del browser, leggere errori di console, analizzare waterfall di rete e manipolare il DOM attraverso comandi programmatici. L\u0027interfaccia CLI d\u00e0 accesso agli stessi strumenti da qualsiasi terminale o container CI, consuma meno token e permette di salvare i passaggi in script ripetibili.\n\nGli agent context comments servono a chi sviluppa per guidare l\u0027agente. Con il comando /inspect-in-devtools si apre la pagina in DevTools e si lasciano commenti su un nodo del DOM, una richiesta di rete o una traccia di performance, da inviare all\u0027agente. Anche le modifiche CSS fatte nel pannello Styles vengono accodate come commenti.\n\nL\u0027assistenza AI dentro DevTools \u00e8 stata ricostruita: usa Gemini 3.8 Flash, in distribuzione graduale fino a gennaio, e recupera da sola i dati necessari dai pannelli Elements, Sources, Network, Storage e Performance. Chiede il permesso prima di leggere dati sensibili come il local storage. Con \u00abCopy to coding agent\u00bb i risultati passano all\u0027agente di codifica.\n\nPer chi lavora su technical SEO l\u0027interesse \u00e8 una deduzione, perch\u00e9 la fonte parla di sviluppo web: gli stessi strumenti potrebbero servire a controllare dati strutturati, redirect o risorse bloccanti su un gruppo di URL, scrivendo script appositi.\n\nLa fonte suggerisce di usare MCP per l\u0027indagine aperta e la CLI per i flussi ripetibili: l\u0027agente ricostruisce un problema con MCP e salva i passaggi in uno script da rilanciare. Sulla stessa base si potrebbero costruire controlli di regressione su LCP e CLS, ma la fonte non ne descrive.\n\nTra le funzioni citate ci sono i dati CrUX nei riepiloghi delle tracce di performance, gli audit Lighthouse con controlli falliti e nodi DOM, l\u0027analisi della memoria e l\u0027emulazione di dispositivi. Gli agent context comments si provano da Chrome 159.",
+  "wordCount": 359,
   "datePublished": "2026-12-21T07:56:42.329318+00:00",
   "dateModified": "2026-12-21T07:56:42.329318+00:00",
   "image": ["https://www.osservatorioseo.com/logo-512.png"],
@@ -122,28 +122,28 @@
       "name": "Gli agenti AI possono sostituire completamente l\u0027audit manuale di technical SEO?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, non ancora. Gli agenti automatizzano task ripetitivi e basati su regole (validazione schema, verifica attributi, analisi waterfall), ma mancano di contesto di business per prioritizzare fix o valutare trade-off tra performance e funzionalit\u00e0. Restano strumenti di efficienza, non di strategia. La supervisione umana tramite context comments \u00e8 essenziale per evitare ottimizzazioni che rompono conversioni."
+        "text": "No, non ancora. Gli agenti automatizzano task ripetitivi e basati su regole (validazione schema, verifica attributi, analisi waterfall), ma mancano di contesto di business per prioritizzare fix o valutare trade-off tra performance e funzionalit\u00e0. Restano strumenti di efficienza, non di strategia. La supervisione umana resta necessaria per evitare ottimizzazioni che rompono funzioni importanti."
       }
     },    {
       "@type": "Question",
       "name": "Il protocollo MCP \u00e8 compatibile con tool di terze parti o \u00e8 limitato a Chrome DevTools?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "MCP \u00e8 un protocollo aperto progettato per interoperabilit\u00e0. Tool di terze parti possono implementare client MCP per comunicare con DevTools. Questo apre la strada a piattaforme SEO enterprise che integrano agenti specializzati per audit automatizzati, senza dover costruire parser custom per ogni metrica o API di Chrome."
+        "text": "MCP \u00e8 un protocollo aperto progettato per interoperabilit\u00e0. La fonte cita plugin ufficiali per Claude Code, Cursor, Codex, Antigravity e altri agenti di codifica; non parla di piattaforme SEO."
       }
     },    {
       "@type": "Question",
       "name": "Quali sono i rischi di sicurezza nel dare ad agenti accesso diretto a DevTools in produzione?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Gli agenti con accesso MCP possono leggere DOM, console, network activity: dati sensibili come token, cookie, payload API sono esposti. L\u0027uso in produzione richiede sandboxing rigoroso, permessi granulari e logging completo delle azioni. La documentazione Chrome raccomanda di limitare l\u0027accesso degli agenti a ambienti di staging o build isolate, mai direttamente su traffico utente reale."
+        "text": "Gli agenti con accesso MCP possono leggere DOM, console, network activity: dati sensibili come token, cookie, payload API sono esposti. La fonte segnala contesti del browser con archiviazione isolata, liste di URL consentiti o bloccati, limiti alle cartelle accessibili e timeout di inattivit\u00e0. Come cautela generale conviene lavorare in staging con account di prova."
       }
     },    {
       "@type": "Question",
       "name": "Come si integra l\u0027assistenza AI ricostruita con workflow esistenti basati su Lighthouse CI?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "L\u0027assistenza AI in DevTools usa Lighthouse API come fonte di metriche, quindi i dati sono compatibili. Gli script Lighthouse CI possono essere estesi per invocare suggerimenti AI via CLI, arricchendo i report con fix contestuali. L\u0027output resta in formato JSON standard, integrabile in dashboard esistenti senza riscrivere pipeline di monitoring."
+        "text": "La fonte non descrive un\u0027integrazione con Lighthouse CI. Gli audit Lighthouse sono tra gli strumenti di Chrome DevTools for agents, disponibili via MCP e CLI, mentre l\u0027assistenza AI \u00e8 una funzione interna a DevTools che passa i risultati all\u0027agente con \u00abCopy to coding agent\u00bb. Un collegamento con Lighthouse CI andrebbe costruito e provato a parte."
       }
     }  ]
 }
@@ -210,12 +210,12 @@
     <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; ANALISI APPROFONDITA</h2>
     <div class="prose prose-invert max-w-none text-on-surface leading-relaxed space-y-4">
       <p>Chrome DevTools ha completato il primo anno di integrazione con agenti AI, introducendo tre componenti tecnici che cambiano il modo in cui gli strumenti di sviluppo interagiscono con sistemi di codifica automatizzati. L&#39;implementazione si basa su server MCP (Model Context Protocol) e interfaccia CLI, permettendo agli agenti di ispezionare DOM, console e network activity senza passare attraverso l&#39;interfaccia grafica.</p>
-      <p>Il protocollo MCP rappresenta il layer di comunicazione standardizzato tra agenti AI e DevTools. Gli agenti possono ora interrogare lo stato del browser, leggere errori di console, analizzare waterfall di rete e manipolare il DOM attraverso comandi programmatici. L&#39;interfaccia CLI espone queste funzionalità in modalità headless, rendendo possibile l&#39;automazione di task di debugging e ottimizzazione che prima richiedevano intervento manuale.</p>
-      <p>La funzionalità di agent context comments introduce un sistema di annotazioni nel codice che permette di tracciare le modifiche apportate dagli agenti. Ogni intervento automatizzato viene documentato con metadati contestuali: timestamp, reasoning dell&#39;agente, riferimenti alle metriche che hanno innescato l&#39;azione. Questo layer di trasparenza risponde alla necessità di supervisionare modifiche automatiche su codebase di produzione.</p>
-      <p>La ricostruzione dell&#39;assistenza AI nativa in DevTools si concentra su task ripetitivi legati a performance e accessibilità. L&#39;assistente può ora suggerire fix per Core Web Vitals, identificare resource blocking, proporre ottimizzazioni di lazy loading e validare markup semantico. L&#39;integrazione con Lighthouse API permette di correlare i suggerimenti AI con metriche misurabili.</p>
-      <p>Per chi lavora su technical SEO, l&#39;aspetto rilevante è la possibilità di automatizzare audit che prima richiedevano ispezione manuale. Un agente può scansionare centinaia di URL, verificare presenza e correttezza di structured data, identificare chain di redirect, mappare risorse bloccanti per il rendering. Il tutto documentato in formato machine-readable, pronto per essere integrato in pipeline CI/CD.</p>
-      <p>L&#39;architettura MCP apre scenari di monitoring continuo: agenti che verificano in tempo reale se deploy di nuove feature introducono regressioni su CLS o LCP, che controllano se modifiche al DOM rompono selector critici per il rendering, che validano se lazy loading di immagini rispetta le soglie ottimali. La CLI permette di scriptare questi controlli e integrarli in workflow di QA automatizzato.</p>
-      <p>La documentazione tecnica pubblicata da Chrome include esempi di implementazione per i casi d&#39;uso più comuni in ambito performance: automazione di Lighthouse audit su set di URL, estrazione automatica di coverage CSS/JS, monitoring di long task che impattano INP. Gli agent context comments diventano particolarmente utili quando un agente modifica attributi di lazy loading o riordina script per ottimizzare il critical path.</p>
+      <p>Il protocollo MCP rappresenta il layer di comunicazione standardizzato tra agenti AI e DevTools. Gli agenti possono ora interrogare lo stato del browser, leggere errori di console, analizzare waterfall di rete e manipolare il DOM attraverso comandi programmatici. L&#39;interfaccia CLI dà accesso agli stessi strumenti da qualsiasi terminale o container CI, consuma meno token e permette di salvare i passaggi in script ripetibili.</p>
+      <p>Gli agent context comments servono a chi sviluppa per guidare l&#39;agente. Con il comando /inspect-in-devtools si apre la pagina in DevTools e si lasciano commenti su un nodo del DOM, una richiesta di rete o una traccia di performance, da inviare all&#39;agente. Anche le modifiche CSS fatte nel pannello Styles vengono accodate come commenti.</p>
+      <p>L&#39;assistenza AI dentro DevTools è stata ricostruita: usa Gemini 3.8 Flash, in distribuzione graduale fino a gennaio, e recupera da sola i dati necessari dai pannelli Elements, Sources, Network, Storage e Performance. Chiede il permesso prima di leggere dati sensibili come il local storage. Con «Copy to coding agent» i risultati passano all&#39;agente di codifica.</p>
+      <p>Per chi lavora su technical SEO l&#39;interesse è una deduzione, perché la fonte parla di sviluppo web: gli stessi strumenti potrebbero servire a controllare dati strutturati, redirect o risorse bloccanti su un gruppo di URL, scrivendo script appositi.</p>
+      <p>La fonte suggerisce di usare MCP per l&#39;indagine aperta e la CLI per i flussi ripetibili: l&#39;agente ricostruisce un problema con MCP e salva i passaggi in uno script da rilanciare. Sulla stessa base si potrebbero costruire controlli di regressione su LCP e CLS, ma la fonte non ne descrive.</p>
+      <p>Tra le funzioni citate ci sono i dati CrUX nei riepiloghi delle tracce di performance, gli audit Lighthouse con controlli falliti e nodi DOM, l&#39;analisi della memoria e l&#39;emulazione di dispositivi. Gli agent context comments si provano da Chrome 159.</p>
     </div>
   </section>
 
@@ -224,23 +224,19 @@
     <ul class="space-y-3">
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>Gli audit tecnici SEO su larga scala possono essere automatizzati via CLI: validazione structured data, verifica rendering, analisi waterfall di rete su centinaia di URL senza intervento manuale.</span>
+        <span>Parte dei controlli tecnici SEO potrebbe essere automatizzata via CLI con script propri, per esempio la verifica del rendering o delle richieste di rete. È una deduzione: la fonte non cita audit SEO.</span>
       </li>
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>Il monitoring di Core Web Vitals può essere integrato in pipeline CI/CD: agenti verificano in automatico se nuovi deploy introducono regressioni su LCP, CLS o INP prima che il codice vada in produzione.</span>
+        <span>La CLI funziona anche nei container CI: chi vuole può costruire controlli di performance prima del rilascio, definendo da sé metriche e soglie.</span>
       </li>
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>La tracciabilità delle modifiche automatiche tramite context comments diventa critica per chi usa agenti in produzione: ogni ottimizzazione deve essere documentata con reasoning e metriche di riferimento.</span>
+        <span>Con gli agent context comments la persona indica all&#39;agente l&#39;elemento, la richiesta o la traccia su cui intervenire, senza incollare HTML o file HAR nella conversazione.</span>
       </li>
       <li class="flex gap-3 text-on-surface leading-relaxed">
         <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>L&#39;integrazione MCP standardizza il protocollo di comunicazione tra agenti e browser: tool di terze parti possono ora costruire agenti specializzati per technical SEO che parlano direttamente con DevTools.</span>
-      </li>
-      <li class="flex gap-3 text-on-surface leading-relaxed">
-        <span class="text-primary-container font-mono shrink-0">▸</span>
-        <span>Chi gestisce siti enterprise può delegare ad agenti task ripetitivi come verifica di canonical, controllo di hreflang, validazione di meta robots su migliaia di pagine, liberando tempo per analisi strategiche.</span>
+        <span>La scelta tra MCP e CLI incide sui costi: il server MCP espone più di 35 strumenti e aggiunge token a ogni turno, la CLI li consuma solo quando esegue i comandi.</span>
       </li>
     </ul>
   </section>
@@ -250,15 +246,15 @@
     <div class="space-y-4">
 <div class="p-5 border-l-4 bg-[#0e0e0e] border-primary-container">
         <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">COSA FARE</p>
-        <p class="text-on-surface leading-relaxed">Un agente configurato via MCP scansiona 500 URL di un e-commerce dopo un deploy, verifica che tutti i product schema siano validi, che le immagini hero abbiano fetchpriority=&#39;high&#39;, che non ci siano chain di redirect. Genera un report machine-readable con gli URL che presentano anomalie, pronto per essere integrato in Slack o Jira.</p>
+        <p class="text-on-surface leading-relaxed">Ipotesi d&#39;uso: dopo un deploy, uno script basato sulla CLI apre un campione di URL di un e-commerce e un agente controlla dati strutturati, fetchpriority dell&#39;immagine principale ed errori in console, poi elenca le anomalie da verificare a mano.</p>
       </div>
 <div class="p-5 border-l-4 bg-[#1b1b1b] border-[#f5a623]">
         <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">COSA EVITARE</p>
-        <p class="text-on-surface leading-relaxed">Evitare di delegare completamente ad agenti la modifica di critical rendering path senza supervisione umana. Un agente potrebbe ottimizzare LCP spostando script in defer, ma rompere funzionalità JavaScript critiche per la conversione. I context comments aiutano a fare rollback informato, ma la validazione finale resta manuale.</p>
+        <p class="text-on-surface leading-relaxed">Evitare di delegare completamente ad agenti la modifica di critical rendering path senza supervisione umana. Un agente potrebbe ottimizzare LCP spostando script in defer, ma rompere funzionalità JavaScript critiche per la conversione. I context comments permettono di indicargli il punto da correggere, ma la validazione finale resta manuale.</p>
       </div>
 <div class="p-5 border-l-4 bg-[#1f1f1f] border-[#919191]">
         <p class="text-[10px] text-outline uppercase font-mono tracking-widest mb-2">SCENARIO</p>
-        <p class="text-on-surface leading-relaxed">Un&#39;agenzia SEO usa CLI di DevTools per automatizzare audit mensili su 50 clienti: l&#39;agente esegue Lighthouse su homepage e top landing page, estrae metriche CWV, confronta con baseline del mese precedente, flagga regressioni superiori al 10%. Il tempo di audit passa da 2 giorni a 3 ore, con dati più consistenti.</p>
+        <p class="text-on-surface leading-relaxed">Un&#39;agenzia SEO potrebbe usare la CLI per ripetere ogni mese gli stessi controlli Lighthouse su homepage e principali landing page dei clienti e confrontarli con il mese precedente.</p>
       </div>
     </div>
   </section>
@@ -266,11 +262,11 @@
   <section class="mb-10">
     <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COME TESTARE L'IMPATTO</h2>
     <ol class="space-y-2 list-decimal list-inside text-on-surface leading-relaxed marker:text-primary-container marker:font-mono">
-      <li class="pl-2">Installa Chrome DevTools CLI seguendo la documentazione ufficiale e verifica che il comando &#39;chrome-devtools&#39; sia disponibile nel PATH.</li>
-      <li class="pl-2">Configura un server MCP locale seguendo gli esempi nel repository GitHub di Chrome e testa la connessione con un semplice comando di ispezione DOM su una pagina di test.</li>
-      <li class="pl-2">Scrivi uno script che usa la CLI per eseguire Lighthouse audit su 10 URL del tuo sito e salva i risultati in JSON: verifica che metriche CWV siano estratte correttamente.</li>
+      <li class="pl-2">Installa Chrome DevTools for agents seguendo la guida introduttiva ufficiale e verifica che la CLI risponda dal terminale.</li>
+      <li class="pl-2">Configura il server MCP seguendo la guida introduttiva o il plugin ufficiale per il tuo agente e testa la connessione con un semplice comando di ispezione DOM su una pagina di test.</li>
+      <li class="pl-2">Usa la CLI per eseguire un audit Lighthouse su 10 URL del tuo sito e controlla i problemi segnalati; per le metriche di performance registra una traccia, che può includere i dati CrUX.</li>
       <li class="pl-2">Configura un agente (es. Claude con MCP) per ispezionare la console di una pagina con errori JavaScript noti: verifica che l&#39;agente identifichi gli errori e proponga fix contestuali.</li>
-      <li class="pl-2">Implementa agent context comments in un branch di test: fai modificare a un agente attributi di lazy loading su alcune immagini e verifica che i commenti documentino reasoning e metriche.</li>
+      <li class="pl-2">Con Chrome 159 o successivo esegui /inspect-in-devtools su una pagina locale, lascia qualche commento in Elements o Network e verifica come risponde l&#39;agente.</li>
       <li class="pl-2">Integra uno script CLI in pipeline CI/CD che blocca il deploy se LCP supera 2.5s o CLS supera 0.1 su pagine critiche: testa con un deploy che introduce regressioni intenzionali.</li>
     </ol>
   </section>
@@ -284,7 +280,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">No, non ancora. Gli agenti automatizzano task ripetitivi e basati su regole (validazione schema, verifica attributi, analisi waterfall), ma mancano di contesto di business per prioritizzare fix o valutare trade-off tra performance e funzionalità. Restano strumenti di efficienza, non di strategia. La supervisione umana tramite context comments è essenziale per evitare ottimizzazioni che rompono conversioni.</p>
+          <p class="text-on-surface-variant leading-relaxed">No, non ancora. Gli agenti automatizzano task ripetitivi e basati su regole (validazione schema, verifica attributi, analisi waterfall), ma mancano di contesto di business per prioritizzare fix o valutare trade-off tra performance e funzionalità. Restano strumenti di efficienza, non di strategia. La supervisione umana resta necessaria per evitare ottimizzazioni che rompono funzioni importanti.</p>
         </div>
       </details>
       <details class="group faq-item">
@@ -293,7 +289,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">MCP è un protocollo aperto progettato per interoperabilità. Tool di terze parti possono implementare client MCP per comunicare con DevTools. Questo apre la strada a piattaforme SEO enterprise che integrano agenti specializzati per audit automatizzati, senza dover costruire parser custom per ogni metrica o API di Chrome.</p>
+          <p class="text-on-surface-variant leading-relaxed">MCP è un protocollo aperto progettato per interoperabilità. La fonte cita plugin ufficiali per Claude Code, Cursor, Codex, Antigravity e altri agenti di codifica; non parla di piattaforme SEO.</p>
         </div>
       </details>
       <details class="group faq-item">
@@ -302,7 +298,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">Gli agenti con accesso MCP possono leggere DOM, console, network activity: dati sensibili come token, cookie, payload API sono esposti. L&#39;uso in produzione richiede sandboxing rigoroso, permessi granulari e logging completo delle azioni. La documentazione Chrome raccomanda di limitare l&#39;accesso degli agenti a ambienti di staging o build isolate, mai direttamente su traffico utente reale.</p>
+          <p class="text-on-surface-variant leading-relaxed">Gli agenti con accesso MCP possono leggere DOM, console, network activity: dati sensibili come token, cookie, payload API sono esposti. La fonte segnala contesti del browser con archiviazione isolata, liste di URL consentiti o bloccati, limiti alle cartelle accessibili e timeout di inattività. Come cautela generale conviene lavorare in staging con account di prova.</p>
         </div>
       </details>
       <details class="group faq-item">
@@ -311,7 +307,7 @@
           <span class="text-primary-container font-mono text-lg shrink-0 select-none faq-marker">+</span>
         </summary>
         <div class="pb-5 pr-8">
-          <p class="text-on-surface-variant leading-relaxed">L&#39;assistenza AI in DevTools usa Lighthouse API come fonte di metriche, quindi i dati sono compatibili. Gli script Lighthouse CI possono essere estesi per invocare suggerimenti AI via CLI, arricchendo i report con fix contestuali. L&#39;output resta in formato JSON standard, integrabile in dashboard esistenti senza riscrivere pipeline di monitoring.</p>
+          <p class="text-on-surface-variant leading-relaxed">La fonte non descrive un&#39;integrazione con Lighthouse CI. Gli audit Lighthouse sono tra gli strumenti di Chrome DevTools for agents, disponibili via MCP e CLI, mentre l&#39;assistenza AI è una funzione interna a DevTools che passa i risultati all&#39;agente con «Copy to coding agent». Un collegamento con Lighthouse CI andrebbe costruito e provato a parte.</p>
         </div>
       </details>
     </div>
@@ -321,7 +317,7 @@
     <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; IL PUNTO DELLA REDAZIONE</h2>
     <p class="text-on-surface leading-relaxed italic">L&#39;integrazione di agenti AI in DevTools segna un cambio di paradigma per chi fa technical SEO su larga scala: task che richiedevano ore di ispezione manuale diventano scriptabili e ripetibili. Ma l&#39;entusiasmo va temperato con pragmatismo. Gli agenti eccellono in task deterministici (validazione schema, verifica attributi), falliscono in contesti che richiedono giudizio di business (quale fix prioritizzare, quale trade-off accettare tra performance e funzionalità).
 
-Il vero valore sta nell&#39;automazione di QA continua: integrare agenti in CI/CD per bloccare deploy che degradano CWV è un use case concreto, misurabile, che riduce debito tecnico. Ma delegare ottimizzazioni di rendering path senza supervisione è rischioso. I context comments sono un passo avanti per la tracciabilità, ma non sostituiscono code review umana su modifiche critiche.
+Il vero valore sta nell&#39;automazione di QA continua: integrare agenti in CI/CD per bloccare deploy che degradano CWV è un use case concreto, misurabile, che riduce debito tecnico. Ma delegare ottimizzazioni di rendering path senza supervisione è rischioso. I context comments aiutano a dare indicazioni precise all&#39;agente, ma non sostituiscono la code review umana sulle modifiche critiche.
 
 Chi gestisce siti enterprise dovrebbe sperimentare con MCP su ambienti di staging, automatizzare audit ripetitivi, ma mantenere gate umani su modifiche che impattano conversion funnel. Gli agenti sono moltiplicatori di efficienza, non sostituti di competenza strategica.</p>
   </section>

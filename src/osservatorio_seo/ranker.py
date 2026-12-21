@@ -28,9 +28,18 @@ class RankedOutput(NamedTuple):
 
 
 class Ranker:
+    def __init__(self, doc_page_importance: dict[str, int] | None = None) -> None:
+        """``doc_page_importance``: id -> importanza da config/doc_watcher.yml.
+
+        Serve solo a parita' di punteggio tra modifiche alla documentazione:
+        con tre soli posti in top 10, le Quality Rater Guidelines devono
+        passare prima di una pagina minore.
+        """
+        self._doc_page_importance = doc_page_importance or {}
+
     def rank(self, items: list[Item]) -> RankedOutput:
         scored = [(item, self._score(item)) for item in items]
-        scored.sort(key=lambda t: t[1], reverse=True)
+        scored.sort(key=lambda t: (t[1], self._doc_priority(t[0])), reverse=True)
 
         top10 = [item.id for item in self._select_top([item for item, _ in scored])]
 
@@ -39,6 +48,11 @@ class Ranker:
             by_cat[item.category].append(item.id)
 
         return RankedOutput(top10=top10, categories=dict(by_cat))
+
+    def _doc_priority(self, item: Item) -> int:
+        if item.doc_change is None:
+            return 0
+        return self._doc_page_importance.get(item.doc_change.page_id, 0)
 
     @staticmethod
     def _select_top(ranked: list[Item]) -> list[Item]:
