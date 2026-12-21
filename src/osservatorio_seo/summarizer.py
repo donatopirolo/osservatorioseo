@@ -123,8 +123,7 @@ class SummarizerBudgetExceededError(SummarizerError):
 
 # Rough pricing per milione di token (input / output) in USD
 MODEL_PRICING: dict[str, tuple[float, float]] = {
-    "google/gemini-2.5-flash": (0.30, 2.50),
-    "google/gemini-2.5-flash-lite": (0.10, 0.40),
+    "google/gemini-3.5-flash-lite": (0.30, 2.50),
     "anthropic/claude-haiku-4.5": (1.0, 5.0),
     "openai/gpt-5-mini": (0.25, 2.0),
 }
@@ -142,7 +141,7 @@ class Summarizer:
     def __init__(
         self,
         api_key: str,
-        primary_model: str = "google/gemini-2.5-flash",
+        primary_model: str = "google/gemini-3.5-flash-lite",
         fallback_models: list[str] | None = None,
         max_retries_per_model: int = 2,
         max_cost_eur: float | None = None,

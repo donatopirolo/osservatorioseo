@@ -3,9 +3,9 @@ name: Daily watchdog
 # Daily Refresh parte solo quando lo sveglia il Cloudflare Worker
 # (workers/cron-trigger): se il Worker si ferma, il workflow non parte e
 # quindi non puo' nemmeno aprire la sua issue di errore. Questo controllo gira
-# col cron di GitHub, indipendente dal Worker, e apre una issue se oggi nessun
-# run di Daily Refresh ha eseguito davvero il refresh (i run scartati dal
-# controllo dell'ora non contano).
+# col cron di GitHub, indipendente dal Worker, e apre una issue se nessun run di
+# Daily Refresh ha portato a termine il refresh (i run scartati dal controllo
+# dell'ora, falliti o interrotti non contano).
 
 on:
   schedule:
@@ -23,33 +23,50 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
-      - name: Verifica che oggi il refresh sia partito
+      - name: Verifica che il refresh sia riuscito
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
-          TODAY=$(TZ=Europe/Rome date +%Y-%m-%d)
-          # Mezzanotte di Roma in UTC, per filtrare i run creati oggi.
-          SINCE=$(date -u -d "$(TZ=Europe/Rome date -d "$TODAY 00:00" --iso-8601=seconds)" +%Y-%m-%dT%H:%M:%SZ)
+          # I cron di GitHub arrivano anche con 14 ore di ritardo: prima delle
+          # 08:00 il refresh di oggi non c'e' ancora, si controlla quello di ieri.
+          if [ "$(TZ=Europe/Rome date +%-H)" -lt 8 ]; then
+            DAY=$(TZ=Europe/Rome date -d yesterday +%Y-%m-%d)
+          else
+            DAY=$(TZ=Europe/Rome date +%Y-%m-%d)
+          fi
+          # Mezzanotte di Roma in UTC, per filtrare i run creati da quel giorno.
+          SINCE=$(date -u -d "$(TZ=Europe/Rome date -d "$DAY 00:00" --iso-8601=seconds)" +%Y-%m-%dT%H:%M:%SZ)
           RUNS=$(gh api "repos/$REPO/actions/workflows/daily-refresh.yml/runs?created=>=$SINCE&per_page=20" \
             --jq '.workflow_runs[].id')
           STARTED=0
+          LAST_RUN=""
           for id in $RUNS; do
-            # Il refresh e' partito se lo step "Run refresh" non e' stato saltato.
+            # Conta solo il refresh concluso bene: un run bloccato e interrotto
+            # e' partito, ma non ha pubblicato nulla.
             STEP=$(gh api "repos/$REPO/actions/runs/$id/jobs" \
-              --jq '[.jobs[].steps[] | select(.name == "Run refresh") | .conclusion] | first // "none"')
+              --jq '[.jobs[].steps[] | select(.name == "Run refresh") | .conclusion // "in_progress"] | first // "none"')
             echo "run $id: Run refresh = $STEP"
-            [ "$STEP" != "skipped" ] && [ "$STEP" != "none" ] && STARTED=1
+            if [ "$STEP" = "success" ]; then
+              echo "::notice::Il refresh del $DAY e' riuscito."
+              exit 0
+            fi
+            if [ "$STEP" != "skipped" ] && [ "$STEP" != "none" ]; then
+              STARTED=1
+              LAST_RUN=${LAST_RUN:-$id}
+            fi
           done
           if [ "$STARTED" = "1" ]; then
-            echo "::notice::Il refresh di oggi ($TODAY) e' partito."
-            exit 0
+            TITLE="[osservatorioseo] Refresh non riuscito $DAY"
+            BODY="Il $DAY Daily Refresh e' partito ma non e' arrivato in fondo (errore, blocco o timeout): il sito e' rimasto all'edizione precedente. Run: $GITHUB_SERVER_URL/$REPO/actions/runs/$LAST_RUN"
+          else
+            TITLE="[osservatorioseo] Refresh non partito $DAY"
+            BODY="Il $DAY nessun run di Daily Refresh ha eseguito il refresh. Il workflow parte solo quando lo sveglia il Cloudflare Worker (workers/cron-trigger): controlla che il Worker sia attivo, poi rilancia con \`gh workflow run \"Daily Refresh\" -f force=true\`."
           fi
-          echo "::error::Oggi ($TODAY) Daily Refresh non e' partito: controlla il Cloudflare Worker."
-          TITLE="[osservatorioseo] Refresh non partito $TODAY"
+          echo "::error::$TITLE"
           if gh issue list --repo "$REPO" --state open --search "\"$TITLE\" in:title" --json number --jq 'length' | grep -qx 0; then
             gh issue create --repo "$REPO" --label bug --label automated --title "$TITLE" \
-              --body "Oggi nessun run di Daily Refresh ha eseguito il refresh. Il workflow parte solo quando lo sveglia il Cloudflare Worker (workers/cron-trigger): controlla che il Worker sia attivo, poi rilancia con \`gh workflow run \"Daily Refresh\" -f force=true\`.
+              --body "$BODY
 
           Run del controllo: $GITHUB_SERVER_URL/$REPO/actions/runs/$GITHUB_RUN_ID"
           fi

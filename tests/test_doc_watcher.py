@@ -1,4 +1,5 @@
 # tests/test_doc_watcher.py
+import time
 from pathlib import Path
 
 import httpx
@@ -7,7 +8,12 @@ from pytest_httpx import HTTPXMock
 
 from osservatorio_seo.config import DocWatcherPage
 from osservatorio_seo.doc_watcher.state import StateStore
-from osservatorio_seo.doc_watcher.watcher import DocExtractError, DocWatcher
+from osservatorio_seo.doc_watcher.watcher import (
+    MAX_DIFF_CHARS,
+    DocExtractError,
+    DocWatcher,
+    _truncate_diff,
+)
 from osservatorio_seo.http_client import HttpClient
 
 # Corpo lungo (~3900 char) per simulare una pagina reale tipo Spam Policies:
@@ -137,6 +143,34 @@ def test_changed_chars_counts_insert_delete_replace() -> None:
     new = "x" * 100 + "BBBB" + "y" * 100
     assert watcher._changed_chars(old, new) == 4
     assert watcher._changed_chars("identical text", "identical text") == 0
+
+
+def test_long_document_compared_quickly() -> None:
+    """Regressione: il PDF delle Quality Rater Guidelines (390 mila caratteri)
+    bloccava il refresh fino al timeout del workflow."""
+    watcher = DocWatcher(http=None, state=None)  # type: ignore[arg-type]
+    lines = [f"Riga {i} con del testo di prova abbastanza lungo da contare." for i in range(7000)]
+    changed = [f"{line} Modificata." if i % 5 == 0 else line for i, line in enumerate(lines)]
+    start = time.monotonic()
+    assert watcher._is_significant_change("\n".join(lines), "\n".join(changed)) is True
+    assert watcher._changed_chars("\n".join(lines), "\n".join(changed)) == 1400 * 12
+    # Anche un testo enorme su una sola riga non deve finire nel confronto quadratico.
+    assert watcher._changed_chars("ab" * 200_000, "ba" * 200_000 + "c") > 0
+    assert time.monotonic() - start < 10
+
+
+def test_truncated_diff_keeps_head_and_tail() -> None:
+    diff = "INIZIO" + "x" * (MAX_DIFF_CHARS * 2) + "REGISTRO MODIFICHE"
+    result = _truncate_diff(diff)
+    assert result.startswith("INIZIO")
+    assert result.endswith("REGISTRO MODIFICHE")
+    assert "[diff truncated]" in result
+    assert len(result) < MAX_DIFF_CHARS + 100
+    assert _truncate_diff("corto") == "corto"
+
+    tail_hunk = "@@ -9 +9 @@\n+ultima riga"
+    result = _truncate_diff("x" * (MAX_DIFF_CHARS * 2) + "\n" + tail_hunk)
+    assert result.endswith("... [diff truncated]\n" + tail_hunk)
 
 
 def test_is_significant_exactly_at_threshold() -> None:
