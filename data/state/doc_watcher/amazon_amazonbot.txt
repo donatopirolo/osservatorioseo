@@ -5,21 +5,21 @@ This page describes how webmasters can control Amazonbot, Amzn-SearchBot, and Am
 Amazonbot is used to improve our products and services. This helps us provide more accurate information to customers and may be used to train Amazon AI models.
 
  * **Example User Agent String** : `Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amazonbot/0.1) Chrome/W.X.Y.Z Safari/537.36`
- * **Published IP Addresses** : https://developer.amazon.com/amazonbot/ip-addresses/
+ * **Published IP Addresses** : https://amzndevresources.com/amazonbot/amazonbot-ip-addresses.json
 
 ## Amzn-SearchBot
 
 Amzn-SearchBot is used to improve search experiences in Amazon products and services. By permitting Amzn-SearchBot access to your website, your content is eligible to appear in search experiences such as Alexa. If robots.txt files don’t mention Amzn-SearchBot but allow other search bots, Amzn-SearchBot will crawl in accordance with the robots.txt directives given to other search bots. Amzn-SearchBot does not crawl content for generative AI model training.
 
  * **Example User Agent String** : `Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amzn-SearchBot/0.1) Chrome/W.X.Y.Z Safari/537.36`
- * **Published IP Addresses** : https://developer.amazon.com/amazonbot/searchbot-ip-addresses/
+ * **Published IP Addresses** : https://amzndevresources.com/amazonbot/searchbot-ip-addresses.json
 
 ## Amzn-User
 
 Amzn-User supports user actions, such as responding to Alexa queries that require up-to-date information. For example, when a customer asks a question, Amzn-User may fetch live information from the web to provide accurate answers on the user’s behalf. Because actions taken by Amzn-User can be initiated by a user, it may not follow all robots.txt directives.Amzn-User does not crawl content for generative AI model training.
 
  * **Example User Agent String** : `Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amzn-User/0.1) Chrome/W.X.Y.Z Safari/537.36`
- * **Published IP Addresses** : https://developer.amazon.com/amazonbot/live-ip-addresses/
+ * **Published IP Addresses** : https://amzndevresources.com/amazonbot/amznuser-ip-addresses.json
 
 ## Our Approach to Robots.txt
 

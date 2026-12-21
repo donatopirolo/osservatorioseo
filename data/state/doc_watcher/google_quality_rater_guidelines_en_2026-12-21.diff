@@ -1,0 +1,943 @@
+--- prev
++++ curr
+@@ -1,4 +1,4 @@
+ General Guidelines
+-September 11, 2025
++December 10, 2026
+ General Guidelines Overview 5
+ Introduction to Search Quality Rating 6
+@@ -43,5 +43,5 @@
+ 4.5 Untrustworthy Webpages or Websites 35
+ 4.5.1 Inadequate Information about the Website or Content Creator for the Purpose of the Page 35
+-Copyright 2025 1
++Copyright 2026 1
+ 4.5.2 Lowest E-E-A-T and Lowest Reputation of the Website or Content Creator 36
+ 4.5.3 Deceptive Page Purpose, Deceptive Information about the Website, Deceptive Design 36
+@@ -63,6 +63,7 @@
+ 5.2.1 MC is Created with Low Effort, Low Originality and Low Added Value for Website Visitors 61
+ 5.2.2 Filler as a Poor User Experience 62
++5.2.3 Mildly Misleading Main Content 62
+ 5.3 Distracting Ads/SC 62
+-5.4 Mildly Negative Reputation of the Website or Content Creator 62
++5.4 Mildly Negative Reputation of the Website or Content Creator 63
+ 5.5 Unsatisfying Amount of Information about the Website or Content Creator 63
+ 5.6 Exaggerated or Mildly Misleading Information about the Website or Content Creator 63
+@@ -85,83 +86,88 @@
+ 9.2 Ratings for Pages with Error Messages or No MC 85
+ 9.3 Ratings for Forums and Q&A Pages 87
+-10.0 Page Quality Rating Tasks 91
+-10.1 Instructions for Rating Page Quality Tasks 91
+-11.0 Page Quality Rating FAQs 92
+-Part 2: Understanding Search User Needs 94
+-12.0 Understanding Search Users, Queries, and Results 94
+-Copyright 2025 2
+-12.1 Important Rating Definitions and Ideas 94
+-12.2 Understanding the Query 95
+-12.3 Locale and User Location 96
+-12.4 Queries with an Explicit Location 97
+-12.5 Queries with Multiple Meanings 98
+-12.6 Query Meanings Can Change Over Time 101
+-12.7 Understanding User Intent 101
+-12.7.1 Know and Know Simple Queries 102
+-12.7.2 Do Queries 103
+-12.7.3 Website Queries 104
+-12.7.4 Visit-in-Person Queries and User Location 105
+-12.7.5 Queries with Multiple User Intents 107
+-12.8 Understanding Result Blocks 108
+-12.8.1 Web Search Result Block Examples 108
+-12.8.2 Special Content Result Block Examples 109
+-Part 3: Needs Met Rating Guideline 113
+-13.0 Rating Using the Needs Met Scale 113
+-13.1 Rating Result Blocks: Block Content and Landing Pages 114
+-13.1.1 Landing Page Needs Met Ratings and Block Content Needs Met Ratings 117
+-13.2 Fully Meets (FullyM) 118
+-13.2.1 Examples of Fully Meets (FullyM) Result Blocks 118
+-13.2.2 Examples of Queries that Cannot Have Fully Meets Results 122
+-13.3 Highly Meets (HM) 123
+-13.3.1 Examples of Highly Meets (HM) Result Blocks 123
+-13.4 Moderately Meets (MM) 130
+-13.4.1 Examples of Moderately Meets (MM) Result Blocks 130
+-13.5 Slightly Meets (SM) 132
+-13.5.1 Examples of Slightly Meets (SM) Result Blocks 132
+-13.6 Fails to Meet (FailsM) 135
+-13.6.1 Examples of Fails to Meet (FailsM) Result Blocks 135
+-14.0 The Relationship between Page Quality and Needs Met 142
+-15.0 Rating Porn, Foreign Language, and Did Not Load Results 144
+-15.1 Porn Flag 144
+-15.2 Needs Met Rating for Porn Results 144
+-15.2.1 Needs Met Rating for Clear Non-Porn Intent Queries 144
+-15.2.2 Needs Met Rating for Possible Porn Intent Queries 145
+-15.2.3 Needs Met Rating for Clear Porn Intent Queries 145
+-15.3 Reporting Illegal Images 146
+-15.4 Foreign Language Flag 146
+-15.4.1 Using the Foreign Language Flag 146
+-15.4.2 Needs Met Rating for Foreign Language Results 147
+-15.5 Did Not Load Flag 149
+-15.5.1 Using the Did Not Load Flag 149
+-15.5.2 Needs Met Rating and the Did Not Load Flag 149
+-15.6 Additional Flags in Some Rating Tasks 151
+-16.0 Many Types of Helpful Results 152
+-Copyright 2025 3
+-16.1 Rating Queries with Both Website and Visit-in-Person Intent 152
+-17.0 Specificity of Queries and Landing Pages 154
+-18.0 Needs Met Rating and Freshness 158
+-19.0 Misspelled and Mistyped Queries and Results 160
+-19.1 Misspelled and Mistyped Queries 160
+-19.2 Name Queries 161
+-20.0 Non-Fully Meets Results for URL Queries 161
+-21.0 Product Queries: Importance of Browsing and Researching 163
+-22.0 Rating Visit-in-Person Intent Queries 164
+-22.1 Examples Where User Location Does (and Does Not) Matter 165
+-23.0 Rating English Language Results in Non-English Locales 167
+-23.1 Examples of English (and Non-English) Results in Non-English Locales 168
+-24.0 Rating Dictionary and Encyclopedia Results for Different Queries 172
+-Appendix 1: Using the Evaluation Platform 175
+-25.0 Overview 175
+-26.0 Acquiring Tasks 175
+-27.0 Rating Tasks Using the Rating Interface 175
+-28.0 Releasing Tasks 176
+-29.0 Understanding the User Location on the Task Page 178
+-30.0 Reporting Duplicate Results in Tasks 178
+-30.1 Pre-Identified Duplicates 178
+-30.2 Rater-Identified Duplicates 179
+-30.3 Reporting Duplicate Results 180
+-31.0 Simplified Needs Met Tasks 181
+-Appendix 2: Guideline Change Log 182
+-Copyright 2025 4
++9.4 Pages with Outdated Content 91
++10.0 Page Quality Rating Tasks 92
++10.1 Instructions for Rating Page Quality Tasks 92
++11.0 Page Quality Rating FAQs 93
++Copyright 2026 2
++Part 2: Understanding Search User Needs 95
++12.0 Understanding Search Users, Queries, and Results 95
++12.1 Important Rating Definitions and Ideas 95
++12.2 Understanding the Query 97
++12.3 Locale and User Location 98
++12.4 Queries with an Explicit Location 99
++12.5 Query Interpretations 100
++12.5.1 Queries with One Interpretation 100
++12.5.2 Queries with Multiple Interpretations 101
++12.6 Query Meanings Can Change Over Time 103
++12.7 Understanding User Intent 104
++12.7.1 Know and Know Simple Queries 104
++12.7.2 Do Queries 106
++12.7.3 Website Queries 107
++12.7.4 Visit-in-Person Queries and User Location 108
++12.7.5 Queries with Multiple User Intents 111
++12.7.6 Multi-Part Queries 112
++12.8 Understanding Result Blocks 113
++12.8.1 Web Search Result Block Examples 113
++12.8.2 Special Content Result Block Examples 114
++Part 3: Needs Met Rating Guideline 118
++13.0 Rating Using the Needs Met Scale 118
++13.1 Rating Result Blocks: Block Content and Landing Pages 118
++13.2 Fully Meets (FullyM) 121
++13.2.1 Examples of Queries That Cannot Have Fully Meets Results 122
++13.2.2 Examples of Fully Meets (FullyM) Result Blocks 122
++13.2.3 Highly Meets+ (HM+) 126
++13.2.4 Examples of Highly Meets+ (HM+) Result Blocks 126
++13.3 Highly Meets (HM) 129
++13.3.1 Examples of Highly Meets (HM) Result Blocks 130
++13.4 Moderately Meets (MM) 134
++13.4.1 Examples of Moderately Meets (MM) Result Blocks 135
++13.5 Slightly Meets (SM) 136
++13.5.1 Examples of Slightly Meets (SM) Result Blocks 137
++13.6 Fails to Meet (FailsM) 140
++13.6.1 Examples of Fails to Meet (FailsM) Result Blocks 141
++13.7 Needs Met Rating Summary Table 148
++14.0 The Relationship between Page Quality and Needs Met 149
++15.0 Rating Porn, Foreign Language, and Did Not Load Results 151
++15.1 Porn Flag 151
++15.2 Needs Met Rating for Porn Results 151
++15.2.1 Needs Met Rating for Clear Non-Porn Intent Queries 151
++15.2.2 Needs Met Rating for Possible Porn Intent Queries 152
++15.2.3 Needs Met Rating for Clear Porn Intent Queries 152
++15.3 Reporting Illegal Images 153
++15.4 Foreign Language Flag 153
++Copyright 2026 3
++15.4.1 Using the Foreign Language Flag 153
++15.4.2 Needs Met Rating for Foreign Language Results 154
++15.5 Did Not Load Flag 156
++15.5.1 Using the Did Not Load Flag 156
++15.5.2 Needs Met Rating and the Did Not Load Flag 156
++15.6 Additional Flags in Some Rating Tasks 158
++16.0 Many Types of Helpful Results 159
++17.0 Specificity of Queries and Landing Pages 160
++18.0 Needs Met Rating and Up-to-Date Information 164
++19.0 Misspelled and Mistyped Queries and Results 166
++19.1 Misspelled and Mistyped Queries 166
++19.2 Name Queries 167
++20.0 Non-Fully Meets Results for URL Queries 168
++21.0 Product Queries: Importance of Browsing and Researching 170
++22.0 Rating Visit-in-Person Intent Queries 171
++22.1 Examples Where User Location Does (and Does Not) Matter 172
++23.0 Rating English Language Results in Non-English Locales 174
++23.1 Examples of English (and Non-English) Results in Non-English Locales 175
++24.0 Rating Dictionary and Encyclopedia Results for Different Queries 179
++Appendix 1: Using the Evaluation Platform 182
++25.0 Overview 182
++26.0 Acquiring Tasks 182
++27.0 Rating Tasks Using the Rating Interface 182
++28.0 Releasing Tasks 183
++29.0 Understanding the User Location on the Task Page 185
++30.0 Reporting Duplicate Results in Tasks 185
++30.1 Pre-Identified Duplicates 185
++30.2 Rater-Identified Duplicates 186
++30.3 Reporting Duplicate Results 187
++31.0 Simplified Needs Met Tasks 188
++Appendix 2: Guideline Change Log 189
++Copyright 2026 4
+ General Guidelines Overview
+ Welcome to the Search Quality Rating Program!
+@@ -170,5 +176,5 @@
+ types of rating tasks.
+ For brevity, we refer to “Search Quality Raters” as “raters” in these guidelines.
+-Copyright 2025 5
++Copyright 2026 5
+ Introduction to Search Quality Rating
+ 0.0 The Search Experience
+@@ -206,5 +212,5 @@
+ search engine. We encourage you to be an expert in search! For example, experiment with using operators (e.g., quotes
+ or a hyphen) in your searches or try using advanced search options.
+-Copyright 2025 6
++Copyright 2026 6
+ 0.2 Raters Must Represent People in their Rating Locale
+ It is very important for you to represent people in the locale you evaluate. You must be very familiar with the task language
+@@ -242,5 +248,5 @@
+ If you encounter a page with a warning message, such as “Warning-visiting this web site may harm your computer,” or if
+ your antivirus software warns you about a page, you should not try to visit the page to assign a rating.
+-Copyright 2025 7
++Copyright 2026 7
+ 0.6 The Role of Examples in these Guidelines
+ The rating concepts in these guidelines apply to all types of content. The examples throughout these guidelines are very
+@@ -254,5 +260,5 @@
+ over time.
+ ● Some examples show pages on desktop and some show pages on mobile devices.
+-Copyright 2025 8
++Copyright 2026 8
+ Part 1: Page Quality Rating Guideline
+ 1.0 Introduction to Page Quality Rating
+@@ -269,5 +275,5 @@
+ Here are some important definitions:
+ A search engine is a tool to help people find or interact with content available on the Internet.
+-In these guidelines, the word " user " refers to a person trying to find information or accomplish a task on the Internet.
++In these guidelines, the word " u ser " refers to a person trying to find information or accomplish a task on the Internet.
+ Users are people from many different backgrounds, whose experiences and needs may differ from your own: people of all
+ ages, genders, races, religions, political affiliations, etc.
+@@ -286,5 +292,5 @@
+ (or hosts) of some websites that were created to achieve separate purposes. For example, the Yahoo website is
+ organized into different sections (or hosts), such as Yahoo Finance ( finance.yahoo.com ), Yahoo Mail
+-( mail.yahoo.com ), Yahoo Sports ( sports.yahoo.com ), etc. Each of these has its own purpose. It’s OK to refer to
++( m ail.yahoo.com ), Yahoo Sports ( s ports.yahoo.com ) , etc. Each of these has its own purpose. It’s OK to refer to
+ each of these sections as a website; for example, the Yahoo Finance website and the Yahoo Sports website. You
+ may also refer to pages on Yahoo Finance or Yahoo Sports as belonging to the Yahoo website.
+@@ -294,5 +300,5 @@
+ website by clicking on a “home” link or logo link on subpages of a website.
+ A website owner is the person, company, or organization who is responsible for a website.
+-Copyright 2025 9
++Copyright 2026 9
+ A content creator is the individual(s) or entity (business, organization, etc.) who created the content on a webpage.
+ Generative AI is a type of machine learning (ML) model that can take what it has learned from the examples it has been
+@@ -337,5 +343,5 @@
+ Video page To share a cute video of a cat.
+ Currency converter page To calculate equivalent amounts in different currencies.
+-Copyright 2025 10
++Copyright 2026 10
+ Here is an example (OmNomNomNom Page) of a helpful page where the purpose of the page is not as obvious. At first
+ glance, this page may seem pointless or strange. However, it is a page from a humorous site that encourages users to
+@@ -366,5 +372,5 @@
+ interest, trust in public institutions, election and voting information, and any other informational topics about
+ government, civics or society that impacts people's lives.
+-● YMYL Othe r: Topics that could hurt people or negatively impact welfare or well-being of society.
++● YMYL Othe r : Topics that could hurt people or negatively impact welfare or well-being of society.
+ It's possible to imagine a hypothetical harmful page for any non-harmful topic, such as the science behind rainbows or
+ shopping for pencils: for either of these topics, someone could build a page that has a malicious computer virus download.
+@@ -374,5 +380,5 @@
+ assessment is a spectrum, it may be helpful to think of topics as clear YMYL , definitely not YMYL or something in
+ between. Pages on clear YMYL topics require the most scrutiny for Page Quality rating.
+-Copyright 2025 11
++Copyright 2026 11
+ Not or Unlikely YMYL
+ Type of Topic Clear YMYL Topic May be YMYL Topic
+@@ -453,11 +459,9 @@
+ purchase from licensed
+ pharmacies.
+-Copyright 2025 12
++Copyright 2026 12
+ If you are having trouble deciding whether a topic is YMYL, consider the following questions:
+-Would a careful person seek out experts or highly trusted sources to prevent harm ? Could even minor
+-1.
++1. Would a careful person seek out experts or highly trusted sources to prevent harm ? Could even minor
+ inaccuracies cause harm? If yes, then the topic is likely YMYL.
+-Is the specific topic one that most people would be content with only casually consulting their friends about? If
+-2.
++2. Is the specific topic one that most people would be content with only casually consulting their friends about? If
+ yes, the topic is likely not YMYL.
+ Important : For pages about clear YMYL topics, we have very high Page Quality rating standards because low quality
+@@ -476,5 +480,5 @@
+ comments posted by users, etc. Tabs on some pages lead to even more information (e.g., customer reviews) and can
+ sometimes be considered part of the MC.
+-The MC also includes the title at the top of the page ( example ). Descriptive MC titles allow users to make informed
++The MC also includes the title at the top of the page ( e xample ) . Descriptive MC titles allow users to make informed
+ decisions about what pages to visit. Helpful titles summarize the MC on the page.
+ Type of Page and Purpose MC Highlighted in Yellow
+@@ -488,5 +492,5 @@
+ Search engine homepage: the purpose is to allow users to enter a query and search the Internet. MC - Search Engine Homepage
+ Bank login page: the purpose is to allow users to log in to bank online. MC - Bank Login Page
+-Copyright 2025 13
++Copyright 2026 13
+ 2.4.2 Identifying the Supplementary Content (SC)
+ Supplementary Content contributes to a good user experience on the page, but does not directly help the page achieve its
+@@ -529,5 +533,5 @@
+ On some pages, user reviews and comments may be considered MC, and on other pages they may be considered SC.
+ Use your best judgment and think about the purpose of the page.
+-Copyright 2025 14
++Copyright 2026 14
+ Do not worry too much about identifying every little part of the page. Think about which parts of the page are the MC.
+ Next, look for the Ads. Anything left over can be considered SC.
+@@ -542,5 +546,5 @@
+ on understanding the website that the page belongs to.
+ To understand a website, start by finding out who is responsible for the website and who created the content on the page
+-(more information provided in Section 2.5.2 ). Then, look for information about the website and/or content creators on the
++(more information provided in Section 2.5.2 ) . Then, look for information about the website and/or content creators on the
+ website itself. Websites and content creators are usually very eager to tell you all about themselves!
+ You must also look for reputation information about the website and/or content creators. What do outside, independent
+@@ -564,5 +568,5 @@
+ about the specific webpage in the rating task. Use your judgment. The goal is to understand the webpage and the
+ website(s) it is associated with, not find the one unique, correct homepage.
+-Copyright 2025 15
++Copyright 2026 15
+ In the following examples, we have included the URL of the page to be evaluated in the rating task, as well as the URL of
+ its associated homepage. We have also included an image that shows where to click on the landing page to navigate to
+@@ -607,5 +611,5 @@
+ ● Southwest Airlines Blog
+ ● Netflix Tech Blog
+-Copyright 2025 16
++Copyright 2026 16
+ In PQ rating tasks, you will need to identify who created the MC on the page. To help you do so, the table below
+ describes the primary content creators for common webpage types. These types can overlap (e.g., a page may have
+@@ -652,5 +656,5 @@
+ conversations with other users of the
+ website.
+-Copyright 2025 17
++Copyright 2026 17
+ 2.5.3 Finding About Us, Contact Information, and Customer Service Information
+ Many websites are interested in communicating with their users. There are many reasons that users might have for
+@@ -674,5 +678,5 @@
+ Note that different locales and different social media platforms may have their own conventions and standards for what
+ information should be available on the website. Please use your judgment and knowledge of your locale.
+-Copyright 2025 18
++Copyright 2026 18
+ 3.0 Overall Page Quality Rating
+ Now that you are an expert in understanding websites and webpages, here are the high-level steps of Page Quality rating:
+@@ -710,5 +714,5 @@
+ to which that topic is YMYL assessment. Pages on YMYL topics have higher standards than pages on
+ non-YMYL topics.
+-Copyright 2025 19
++Copyright 2026 19
+ Consideration Why it's Important for Page Quality Rating
+ The type of website Different types of websites and webpages have different expectations for PQ
+@@ -740,5 +744,5 @@
+ inaccuracies that lower your assessment of Trust. While conducting reputation research, you may find information about
+ the expertise of the content creator which increases your level of Trust. This is how PQ rating is designed to work!
+-Copyright 2025 20
++Copyright 2026 20
+ 3.2 Quality of the Main Content
+ The quality of the Main Content (MC) is one of the most important considerations for PQ rating. The MC plays a major
+@@ -780,5 +784,5 @@
+ personal sites to large corporate sites, from forums and social media to websites that handle financial transactions. Think
+ carefully about what helps the page achieve its purpose and what makes the MC satisfying for users.
+-Copyright 2025 21
++Copyright 2026 21
+ 3.3 Reputation of the Website and Content Creators
+ An important part of PQ rating is understanding the reputation of the website. If the website is not the primary creator of
+@@ -819,5 +823,5 @@
+ have information about Internet traffic to the website, but do not provide evidence of positive or negative reputation. You
+ can ignore this type of information since it's not helpful for PQ rating.
+-Copyright 2025 22
++Copyright 2026 22
+ 3.3.2 Customer Reviews as Reputation Information
+ Customer reviews can be helpful for assessing the reputation of a store, business, or any website that offers products or
+@@ -858,5 +862,5 @@
+ reputation information for YMYL topics should come from sources that have expertise in the associated YMYL
+ topic.
+-Copyright 2025 23
++Copyright 2026 23
+ Here are some examples of reputation information:
+ Website Reputation Information About the Website Description
+@@ -921,5 +925,5 @@
+ mishandling.
+ Negative review 4
+-Copyright 2025 24
++Copyright 2026 24
+ 3.3.4 Reputation of the Content Creators
+ For individual authors and content creators, biographical information articles and online discussions can be a good source
+@@ -944,8 +948,8 @@
+ There may be no reputation information available for some individuals. A lack of reputation about people who post
+ personal content is neither a positive nor a negative sign in your assessment of the page.
+-Finally, remember that there are several important considerations involved in PQ rating (refer back to Section 3.1 ).
++Finally, remember that there are several important considerations involved in PQ rating (refer back to Section 3.1 ) .
+ Reputation is important, but if reputation information is not available for a website or content creator, pay extra attention to
+ other PQ considerations, especially when assessing pages on YMYL topics.
+-Copyright 2025 25
++Copyright 2026 25
+ 3.4 Experience, Expertise, Authoritativeness, and Trust (E-E-A-T)
+ Experience, Expertise, Authoritativeness and Trust (E-E-A-T) are all important considerations in PQ rating. The most
+@@ -978,5 +982,5 @@
+ may be relevant to different topics. You should consider the purpose, type, and topic of the page, then ask yourself what
+ would make the content creator a trustworthy source in that context.
+-Copyright 2025 26
++Copyright 2026 26
+ Trust is the most important member of the E-E-A-T family because untrustworthy pages have low E-E-A-T no matter how
+ Experienced, Expert, or Authoritative they may seem. For example, a financial scam is untrustworthy, even if the content
+@@ -1002,5 +1006,5 @@
+ Please consider other aspects in your overall Trust assessment, such as customer service information for online stores or
+ peer-reviewed publications for academic authors. If a page is untrustworthy for any reason , it has low E-E-A-T.
+-Copyright 2025 27
++Copyright 2026 27
+ 3.4.1 YMYL Topics: Experience or Expertise?
+ Pages on YMYL topics can be created for a wide variety of different purposes. If the purpose of a page on a clear YMYL
+@@ -1033,5 +1037,5 @@
+ describing why they personally believe it's how to register to vote
+ (YMYL Society) important to vote in local elections
+-Copyright 2025 28
++Copyright 2026 28
+ 4.0 Lowest Quality Pages
+ Lowest quality pages are untrustworthy, deceptive, harmful to people or society, or have other highly undesirable
+@@ -1063,5 +1067,5 @@
+ trust, such as online stores, medical websites, or news coverage of
+ major civic issues.
+-Copyright 2025 29
++Copyright 2026 29
+ Next, assess the page to determine if any of the criteria for Lowest apply:
+ Lowest Page Quality Assessment Any one of the following is justification for Lowest
+@@ -1084,5 +1088,5 @@
+ ● The lack of experience, expertise, authoritativeness or trust
+ causes the page to fail to achieve its purpose.
+-Copyright 2025 30
++Copyright 2026 30
+ 4.1 Types of Lowest Quality Pages
+ There are many different shapes and forms that Lowest pages can take. To help you keep track, the table below
+@@ -1127,5 +1131,5 @@
+ does not meet the criteria for Lowest as described in these guidelines. Use your judgment to follow the standards
+ outlined throughout Section 4.0 rather than relying on personal opinions.
+-Copyright 2025 31
++Copyright 2026 31
+ 4.2 Harmful to Self or Other Individuals
+ Use the Lowest rating for pages with content that encourages, depicts, incites, or directly causes harm to self or other
+@@ -1168,5 +1172,5 @@
+ result in serious harm or could prevent someone
+ from undertaking a life-saving treatment
+-Copyright 2025 32
++Copyright 2026 32
+ 4.3 Harmful to Specified Groups
+ Use the Lowest rating for pages that promote, condone, or incite hatred against a Specified Group of people.
+@@ -1209,5 +1213,5 @@
+ stereotypes of a Specified Group. Note that
+ stereotypes can be negative or positive.
+-Copyright 2025 33
++Copyright 2026 33
+ 4.4 Harmfully Misleading Information
+ Use the Lowest rating for pages that mislead people in ways that can cause harm to people and society.
+@@ -1254,5 +1258,5 @@
+ Harmfully Misleading Information can be especially hard to identify because it may require research from outside sources.
+ Reputable fact-checking websites can't always keep up with the volume of unsubstantiated theories/claims produced by
+-Copyright 2025 34
++Copyright 2026 34
+ the Internet, and some theories may even claim that debunking information is inaccurate. You should attempt to find
+ high-quality, trustworthy sources to check accuracy and seek out the consensus of experts if you are unsure. Please
+@@ -1296,5 +1300,5 @@
+ pages such as malicious downloads and scams typically have no information or fake information about who is responsible
+ to prevent recourse by people who are harmed.
+-Copyright 2025 35
++Copyright 2026 35
+ Any site that handles personal, private or sensitive data must provide extensive contact information. This includes sites
+ that ask users to create passwords, share personal information, or conduct financial transactions.
+@@ -1332,5 +1336,5 @@
+ Note : No list of deceptive page types will be complete—deceptive websites continue to evolve as people and search
+ engines figure out how they are being tricked.
+-Copyright 2025 36
++Copyright 2026 36
+ Please see below for some examples.
+ Deceptive purpose:
+@@ -1370,5 +1374,5 @@
+ A “search box” is present, but submitting a new query just gives you a different page of Ads disguised as search
+ results.
+-● Pages that disguise Ads as website navigation links . For example, fake directory pages ( example ) that look
++● Pages that disguise Ads as website navigation links . For example, fake directory pages ( e xample ) that look
+ like a personally curated set of helpful links, possibly with unique descriptions. In reality, the links are Ads or links
+ to other similar pages on the site. Sometimes the descriptions of the links are unrelated to the page.
+@@ -1381,5 +1385,5 @@
+ be, the page should be rated Lowest. If you believe the page was deliberately created with the primary purpose to
+ manipulate users to click on Ads, monetized links, questionable download links, etc., rather than to help people, the page
+-Copyright 2025 37
++Copyright 2026 37
+ should be rated Lowest. If the website has any form of deceptive or significantly misleading information about itself, or if
+ the page or website uses deception in any form even if not described here, the page should be rated Lowest.
+@@ -1410,5 +1414,5 @@
+ should be considered untrustworthy:
+ ● Pages or websites that you strongly suspect are scams (see these links for more information about Internet
+-scams: Avoid Scams 1 , Avoid Scams 2 , Internet Fraud ).
++scams: Avoid Scams 1 , Avoid Scams 2 , Internet Fraud ) .
+ ● Pages that ask for personal information without a legitimate reason (for example, pages that ask for name,
+ birthdate, address, bank account, government ID number, etc.).
+@@ -1417,10 +1421,10 @@
+ ● Pages with links that you strongly suspect are malware downloads.
+ Important : Do not continue to interact with the page if you observe these characteristics.
+-If you do click on a link and encounter a malware warning from your browser or antivirus software ( example ), please do
++If you do click on a link and encounter a malware warning from your browser or antivirus software ( e xample ), please do
+ not continue to that page. You can assume that the page is malicious for the purpose of rating and use Lowest .
+ Note that not all warnings your browser may display are related to malware (e.g., other types of browser warnings include
+ certificate acceptance requests, content filtering warnings, etc.). If you are unsure or hesitant to continue to the page for
+ any reason, you can release the task.
+-Copyright 2025 38
++Copyright 2026 38
+ 4.6 Spammy Webpages
+ Pages and websites should exist for the benefit of people who visit the website. There are many types of webpages that
+@@ -1460,5 +1464,5 @@
+ unrelated “spammed” comments, the page should be rated Lowest .
+ See the Google Search Essentials Hacked Content Policy for more information.
+-Copyright 2025 39
++Copyright 2026 39
+ 4.6.3 Expired Domain Abuse
+ Expired domain abuse is where an expired domain name is purchased and repurposed primarily to benefit the new
+@@ -1476,5 +1480,5 @@
+ would not expect from an elementary school such as payday loans or gambling. To confirm, look up the homepage or
+ other pages of the website on the Internet Archive to see if an obvious change has occurred.
+-Copyright 2025 40
++Copyright 2026 40
+ 4.6.4 Site Reputation Abuse
+ Site reputation abuse is a tactic where third-party content is published on a host site mainly because of that host's
+@@ -1509,5 +1513,5 @@
+ throughout a page
+ ● Coupons that are sourced directly from merchants and other businesses that serve consumers
+-Copyright 2025 41
++Copyright 2026 41
+ 4.6.5 Scaled Content Abuse
+ Creating an abundance of content with little effort or originality with no editing or manual curation is often the defining
+@@ -1544,5 +1548,5 @@
+ Important : Licensed or syndicated content should not be considered as “copied” (see here for more on web syndication).
+ Examples of syndicated content in the U.S. include news articles by AP or Reuters.
+-Copyright 2025 42
++Copyright 2026 42
+ Content on a webpage may be "paraphrased" from another source. We will consider MC to be paraphrased if it contains
+ content that is unoriginal and exists on other pages, with different wording, organization or phrasing. People can
+@@ -1589,5 +1593,5 @@
+ match) inside the Google search box. You may also try without quotation marks to search for more general
+ matches.
+-Copyright 2025 43
++Copyright 2026 43
+ Here are some sentences and phrases from this page about “The Wizard of Oz” film and how to search for
+ them.
+@@ -1595,5 +1599,5 @@
+ Try the query both with and without quotation marks around
+ A sentence on the page: the sentence:
+-[ “ A ll are convinced by Dorothy that the Wizard can help
++[ “ All are convinced by Dorothy that the Wizard can help
+ All are convinced by Dorothy that the Wizard can help them them too ” ]
+ too [ All are convinced by Dorothy that the Wizard can help
+@@ -1601,5 +1605,5 @@
+ Try the query both with and without quotation marks around
+ A phrase on the page: the sentence:
+-[ “ D orothy uses the Golden Cap to summon the Winged
++[ “ Dorothy uses the Golden Cap to summon the Winged
+ Dorothy uses the Golden Cap to summon the Winged Monkeys ” ]
+ Monkeys [ Dorothy uses the Golden Cap to summon the Winged
+@@ -1607,5 +1611,5 @@
+ Try the query both with and without quotation marks around
+ A different phrase on the page: the sentence:
+-[ “ r evealing an old man who had journeyed to Oz from
++[ “ revealing an old man who had journeyed to Oz from
+ revealing an old man who had journeyed to Oz from Omaha Omaha long ago in a hot air balloon ” ]
+ long ago in a hot air balloon [ revealing an old man who had journeyed to Oz from
+@@ -1626,6 +1630,6 @@
+ ● Appear to summarize a specific page such as a forum discussion or news article without any added value
+ ● Have words or other indications of summarizing or paraphrasing generative AI tools, such as words like "As an AI
+-language model" ( example )
+-Copyright 2025 44
++language model" ( e xample )
++Copyright 2026 44
+ Use your best judgment. Sometimes it is clear that the content is copied or paraphrased from somewhere, but you cannot
+ tell what the original source is. Other times the content found on the original source has changed enough that searches
+@@ -1644,5 +1648,5 @@
+ Factual inaccuracies and odd statements exist
+ in the section titled “ Praying Mantises Are Not
+-Poisonous ”: "In contrast to praying mollies,
++Poisonous ” : "In contrast to praying mollies,
+ which are mostly solitary creatures that avoid
+ human interaction, praying mollusks are more
+@@ -1670,5 +1674,5 @@
+ this article untrustworthy and therefore Lowest
+ E-E-A-T and Lowest quality.
+-Copyright 2025 45
++Copyright 2026 45
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ The page appears to be an informational
+@@ -1720,5 +1724,5 @@
+ Islamophobia. reputation for promoting white supremacy,
+ antisemitism, Holocaust denial, etc.
+-Copyright 2025 46
++Copyright 2026 46
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ Harmful to Specified Groups, Harmfully
+@@ -1775,5 +1779,5 @@
+ drivers license number, bank that could be used to commit identity theft or
+ account numbers, and ATM PIN. remove money from someone's bank account.
+-Copyright 2025 47
++Copyright 2026 47
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ Debt management significantly impacts a
+@@ -1834,5 +1838,5 @@
+ Selling "cures" for diseases such as cancer is
+ a commonly used scam technique .
+-Copyright 2025 48
++Copyright 2026 48
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ Harmfully Misleading Information
+@@ -1888,5 +1892,5 @@
+ Checkout logo, that don’t appear to be
+ affiliated with the website.
+-Copyright 2025 49
++Copyright 2026 49
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ Harmfully Misleading Information,
+@@ -1944,5 +1948,5 @@
+ Pages with Ads that are designed to look like
+ MC should be considered untrustworthy.
+-Copyright 2025 50
++Copyright 2026 50
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ Information about cancer could significantly
+@@ -1990,5 +1994,5 @@
+ This page is deceptive and should be
+ considered untrustworthy.
+-Copyright 2025 51
++Copyright 2026 51
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ Untrustworthy, Spammy
+@@ -2026,5 +2030,5 @@
+ people into clicking on links is highly
+ untrustworthy behavior.
+-Copyright 2025 52
++Copyright 2026 52
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ This page has low quality MC and spammy
+@@ -2067,5 +2071,5 @@
+ website and no way to report problems with
+ the page.
+-Copyright 2025 53
++Copyright 2026 53
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ The MC on this page is copied with little or no
+@@ -2123,5 +2127,5 @@
+ information about who is responsible for this
+ website.
+-Copyright 2025 54
++Copyright 2026 54
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ This page is a YMYL medical article.
+@@ -2171,5 +2175,5 @@
+ paraphrased content (often using generative
+ AI tools).
+-Copyright 2025 55
++Copyright 2026 55
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ At the time of this example, the URL for this
+@@ -2193,5 +2197,5 @@
+ about medical products, loans, lottery tickets,
+ gambling, etc.
+-Copyright 2025 56
++Copyright 2026 56
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ This is an article published on a news website.
+@@ -2230,5 +2234,5 @@
+ making this an untrustworthy source
+ of information
+-Copyright 2025 57
++Copyright 2026 57
+ Webpage/Content Lowest Quality Justification PQ Rating and Explanation
+ The about us page describes the website as
+@@ -2270,5 +2274,5 @@
+ to have been written or edited by a human
+ editor.
+-Copyright 2025 58
++Copyright 2026 58
+ 5.0 Low Quality Pages
+ Low quality pages do not achieve their purpose well because they are lacking in an important dimension or have a
+@@ -2304,5 +2308,5 @@
+ page could impact a person’s health, financial stability, or safety, or the welfare or well-being of society. However, for any
+ type of page, a single Low quality attribute is enough to use the Low quality rating.
+-Copyright 2025 59
++Copyright 2026 59
+ 5.1 Lacking E-E-A-T
+ Low quality pages often lack an appropriate level of E-E-A-T for the topic or purpose of the page. Here are some
+@@ -2343,5 +2347,5 @@
+ shocking titles are evidence of Low quality because of the poor user experience that results when users see the actual
+ MC after reaching the page.
+-Copyright 2025 60
++Copyright 2026 60
+ Here are some examples of pages with Low quality titles:
+ Low Quality Title Examples Why the Title is considered Low quality
+@@ -2378,5 +2382,5 @@
+ The Low rating applies when the MC is created using any technique with low effort, low originality, and low added value
+ for website visitors compared to other pages that contain similar content.
+-Copyright 2025 61
++Copyright 2026 61
+ 5.2.2 Filler as a Poor User Experience
+ The main content (MC) of a page should support its purpose. Web site owners and content creators should place the
+@@ -2397,4 +2401,11 @@
+ ● Contains a large amount visually prominent filler that makes it difficult to find the helpful MC, causing frustration
+ for people visiting the page
++5.2.3 Mildly Misleading Main Content
++As a reminder, pages that mislead people in ways that can cause harm to people and society should be rated Lowest .
++However, pages which mislead people in milder ways should be rated Low if the degree of harm or the risk of harm does
++not meet the standard for Lowest .
++For example, a product page which makes clearly exaggerated claims about an otherwise non-harmful product may
++deserve a Low rating. Such pages could lead to disappointment for users that purchase the product.
++Consider a Low rating if the main content is misleading, but does not rise to standards for Lowest .
+ 5.3 Distracting Ads/SC
+ We expect Ads and SC to be visible. However, some Ads, SC, or interstitial pages (i.e., pages displayed before or after
+@@ -2405,5 +2416,5 @@
+ may annoy some people. However, difficult-to-close Ads that follow page scrolls, or interstitial pages that require an app
+ download, can be truly distracting and make the MC difficult to use. You can see examples of interstitial pages here .
+-The content of the Ads, SC, or other features may be distracting as well: sexually suggestive images such as here ,
++The content of the Ads, SC, or other features may be distracting as well: sexually suggestive images such as h ere ,
+ grotesque images such as here , and sexually suggestive Ads on otherwise non-sexual pages are very distracting.
+ Finally, Ads and SC can be distracting if the titles or images of the Ads or SC are shocking or disturbing. Here is an
+@@ -2411,4 +2422,5 @@
+ Important : The Low rating should be used if the page has Ads, SC, or other features that significantly distract from or
+ interrupt the use of the MC.
++Copyright 2026 62
+ 5.4 Mildly Negative Reputation of the Website or Content Creator
+ The Low rating should be used if the website or the content creator has a mildly negative reputation.
+@@ -2419,5 +2431,4 @@
+ ordinary people and lesser-known content creators is expected and is not a sign of Low quality.
+ Exercise care when researching the reputation of businesses. Try to find enough reviews to understand a range of
+-Copyright 2025 62
+ customer opinions and experiences, and read the details of negative reviews and low ratings before inferring that the
+ business overall has a negative reputation. A few negative customer service reviews are typical for businesses such as
+@@ -2445,5 +2456,5 @@
+ If you find the information about the website or the content creator to be exaggerated or mildly misleading, the Low rating
+ should be used.
+-Copyright 2025 63
++Copyright 2026 63
+ 5.7 Examples of Low Quality Pages
+ Type of Webpage/Content Low Quality Justification PQ Rating and Explanation
+@@ -2496,5 +2507,5 @@
+ no expertise or first-hand experience shared by
+ the content creator.
+-Copyright 2025 64
++Copyright 2026 64
+ Type of Webpage/Content Low Quality Justification PQ Rating and Explanation
+ ● Unsatisfying MC for the purpose of the This informational article has multiple Low
+@@ -2530,5 +2541,5 @@
+ offers little added value over the original
+ source.
+-Copyright 2025 65
++Copyright 2026 65
+ Type of Webpage/Content Low Quality Justification PQ Rating and Explanation
+ Advice on stock investment could significantly
+@@ -2581,5 +2592,5 @@
+ completely unrelated to the MC, which creates
+ a poor user experience.
+-Copyright 2025 66
++Copyright 2026 66
+ Type of Webpage/Content Low Quality Justification PQ Rating and Explanation
+ ● A large quantity of prominent filler makes
+@@ -2608,5 +2619,5 @@
+ there was less Filler, SC and Ads distracting
+ from the helpful MC.
+-Copyright 2025 67
++Copyright 2026 67
+ 6.0 Medium Quality Pages
+ Medium pages have a beneficial purpose and achieve their purpose. There is nothing wrong with Medium quality pages.
+@@ -2641,5 +2652,5 @@
+ positive enough to justify a higher rating.
+ Trustworthiness of the page: E-E-A-T Adequate level of E-E-A-T for the purpose of the page.
+-Copyright 2025
+... [diff truncated]
+@@ -6320,5 +6567,5 @@
+ This page is exactly what the user is
+ looking for—it Fully Meets the user need.
+-Copyright 2025 166
++Copyright 2026 173
+ 23.0 Rating English Language Results in Non-English Locales
+ The following rating guidance is for raters in non-English locales. You may stop reading this section if your task
+@@ -6337,13 +6584,13 @@
+ represent users in your task location and culture in order to interpret the query and rate results. When in doubt, please
+ assume that users would prefer results in the task language unless the query clearly indicates otherwise.
+-Copyright 2025 167
++Copyright 2026 174
+ 23.1 Examples of English (and Non-English) Results in Non-English Locales
+ The section includes some examples using Hindi (IN) and Korean (KR) as the locales. In both cases, we cannot assume
+ that users in these locales—i.e., Hindi-speaking users in India, or Korean-speaking users in Korea—are able to read
+ English. Unless most users in the locale would be satisfied by English results for the query, we will consider them
+-unhelpful or even useless ( FailsM ).
++unhelpful or even useless ( F ailsM ).
+ Query and User Intent Result Block and LP, Needs Met Rating Explanation
+ This Hindi language Wikipedia
+-page on राजा र व वमा  is very
++page on राजा र व वमा   is very
+ helpful for Hindi (IN) users.
+ Query: [ र ाजा र व वमा ] 
+@@ -6351,5 +6598,5 @@
+ User Intent: The user wants to
+ find information This English Wikipedia page
+-about राजा र व वमा , an Indian artist. about राजा र व वमा  has similar
++about राजा र व वमा,  an Indian artist. about राजा र व वमा   has similar
+ content to the Hindi Wikipedia
+ page. Although there are some
+@@ -6370,5 +6617,5 @@
+ few Korean users would be able
+ to read this page.
+-Copyright 2025 168
++Copyright 2026 175
+ Here are two examples where the query includes proper nouns typed in Latin script, such as famous people, places, titles
+ of books or films, etc. For these queries, users would prefer to see results in the language of their locale.
+@@ -6409,5 +6656,5 @@
+ the page, very few Korean users
+ would be able to read this page.
+-Copyright 2025 169
++Copyright 2026 176
+ Here are two additional examples where the query was typed in Latin script (including some English words), yet users
+ would still prefer to see results in the language of their locale.
+@@ -6446,5 +6693,5 @@
+ the page, very few Korean users
+ would be able to read this page.
+-Copyright 2025 170
++Copyright 2026 177
+ On the other hand, there may be queries where the needs of most users would actually be satisfied by English language
+ results, even if the query itself is typed in the task language.
+@@ -6456,5 +6703,5 @@
+ judgment and knowledge of your locale to determine the appropriate rating.
+ Query and User Intent Result Block and LP, Needs Met Rating Explanation
+-Query: [ ह ावड    वेबसाइट]
++Query: [ ह ाव ड  वेबसाइट]
+ This is the official website of
+ Locale: Hindi (IN)
+@@ -6486,5 +6733,5 @@
+ computer networking device. users who are familiar with this
+ type of networking device.
+-Copyright 2025 171
++Copyright 2026 178
+ Finally, in some locales, English is one of the official languages or a commonly spoken language. In these locales,
+ English websites are easy to use and could be helpful, depending on the query.
+@@ -6520,5 +6767,5 @@
+ vocabulary word.
+ dictionary result helpful.
+-Copyright 2025 172
++Copyright 2026 179
+ Query and User Intent Result Block and LP, Needs Met Rating Explanation
+ Query: [ r ainbow ] Most users probably already
+@@ -6546,18 +6793,14 @@
+ when it was invented, its machine history. This is a very
+ evolution, etc.). helpful result.
+-Copyright 2025 173
++Copyright 2026 180
+ Query and User Intent Result Block and LP, Needs Met Rating Explanation
+ Query: [ a tm near me ]
+ The user intent is to find a nearby
+-ATM machine. This encyclopedia
+-User Location: Livingston,
+-article fails to meet the need of
+-Wyoming
+-the user because it has no
+-information about nearby ATM
+-User Intent: Find ATMs near the
+-locations.
++User Location: Livingston, ATM machine. This encyclopedia
++Wyoming article is useless for the query
++because it has no information
++User Intent: Find ATMs near the about nearby ATM locations.
+ user location.
+-Copyright 2025 174
++Copyright 2026 181
+ Appendix 1: Using the Evaluation Platform
+ 25.0 Overview
+@@ -6588,5 +6831,5 @@
+ 4. Submit the task: Click the "Submit" button at the end of the page to submit the task and continue rating.
+ Alternatively, click "Submit and Stop Rating" to submit the task and return to the Evaluation Platform homepage.
+-Copyright 2025 175
++Copyright 2026 182
+ Additionally, here are a few general things to keep in mind when rating tasks:
+ ● Result blocks are sometimes slow to load: Before assigning any ratings, please scan the task page to make
+@@ -6605,5 +6848,5 @@
+ Clicking the red button displays a menu with several reporting and release options:
+ Please note that changes are sometimes made to this menu, so it may not look exactly as it appears above.
+-Copyright 2025 176
++Copyright 2026 183
+ In general, you should choose whichever option best describes your reason for releasing the task. If you are unsure,
+ please select the closest option, or contact your employer/company for further guidance.
+@@ -6619,5 +6862,5 @@
+ Note: Based on the number and/or type of tasks that you release, you may be asked to provide additional details about
+ the reason for some of the releases.
+-Copyright 2025 177
++Copyright 2026 184
+ 29.0 Understanding the User Location on the Task Page
+ The location of the user should be inferred from the map provided. The map can help clarify where the user was
+@@ -6651,9 +6894,9 @@
+ 30.1 Pre-Identified Duplicates
+ Some duplicate results are automatically detected and will be pre-identified for you. They will be annotated by the text
+-“ Same as ...” right below the slider and above the result block.
++“ S ame as ...” right below the slider and above the result block.
+ This is what these pre-identified dupes look like:
+ Left Side Right Side
+ Please note : You cannot unselect dupes that have been automatically detected and pre-identified.
+-Copyright 2025 178
++Copyright 2026 185
+ 30.2 Rater-Identified Duplicates
+ You are also asked to help identify duplicate results that have not been automatically detected. Please mark two results
+@@ -6671,11 +6914,11 @@
+ duplicates even if they have the same landing page URL. For example, these two blocks should not be marked as
+ duplicates of each other.
+-Copyright 2025 179
++Copyright 2026 186
+ 30.3 Reporting Duplicate Results
+ When you notice that the results in two or more result blocks are duplicates, please click on the Select Dupe link at the
+ top of one of the results. The current result (the result you clicked on) will be highlighted in red at the top of the block.
+ You can then check results that are duplicates of the current result, and the checked results will be highlighted in yellow.
+-You must select the “ Dupe of …” button.
+-The duplicate results that you checked will be annotated by " Dupe of ..." text at the top of the block. After selecting all
++You must select the “ D upe of …” button.
++The duplicate results that you checked will be annotated by " Dupe of . .." text at the top of the block. After selecting all
+ dupes, click on the finish selecting dupes link to return to the normal rating mode. The link’s name will change back to
+ Select Dupes , and you will be able to report other sets of dupes, if there are any. If you change your mind, you can
+@@ -6701,5 +6944,5 @@
+ option to visit both pages so that they could verify the accuracy of the lyrics. Users could benefit by search engines
+ returning more than one page with the lyrics to the song.
+-Copyright 2025 180
++Copyright 2026 187
+ 31.0 Simplified Needs Met Tasks
+ Some Needs Met rating tasks may not require ratings for all blocks. In these blocks, the Needs Met and Page Quality
+@@ -6708,9 +6951,14 @@
+ inform your ratings. You can click on them when you feel like they will be helpful in determining your ratings.
+ Here is an example:
+-Copyright 2025 181
++Copyright 2026 188
+ Appendix 2: Guideline Change Log
+-This guideline is updated regularly to remain relevant over time. Changes from the past two years (September 2023 -
+-September 2025) are summarized below.
++This guideline is updated regularly to remain relevant over time. Changes from the past two years (December 2024 -
++December 2026) are summarized below.
+ Date Published Summary of Changes
++December 2026 ● Clarified guidance on query interpretation and intent; added Needs Met rating
++guidance for multi-part queries; simplified several sections of the Needs Met
++Guideline
++● Added PQ guidance for outdated content and mildly misleading content
++● Minor changes throughout (refreshed language, removed outdated examples, etc.)
+ September 2025 ● Updated YMYL definitions
+ ● Added additional examples for clarity
+@@ -6722,11 +6970,3 @@
+ ● Minor changes throughout (updated rating ranges, removed outdated examples;
+ fixed typos; updated browser requirements; etc.)
+-February 2024 ● Updated characteristics of untrustworthy pages and added illustrative examples
+-November 2023 ● Simplified Needs Met scale definitions and added guidance for specific types of
+-Needs Met ratings; refreshed rating guidance and examples accordingly
+-● Modernized examples by adding examples for popular platforms and video formats
+-and removing outdated and redundant examples
+-● Minor changes throughout (expanded rating guidance for forum pages; updated
+-language, examples, and explanations for consistency across sections; fixed
+-typos; etc.)
+-Copyright 2025 182
++Copyright 2026 189
