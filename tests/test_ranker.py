@@ -74,3 +74,34 @@ def test_categories_populated() -> None:
     _, by_cat = Ranker().rank(items)
     assert by_cat["google_updates"] == ["a", "c"]  # order by score desc
     assert by_cat["ai_models"] == ["b"]
+
+
+def test_top10_limits_doc_changes() -> None:
+    docs = [
+        mk_item(f"doc{i}", 5, 10, category="google_docs_change", is_doc_change=True)
+        for i in range(5)
+    ]
+    minor = mk_item("minor", 3, 10, category="google_docs_change", is_doc_change=True)
+    news = [mk_item(f"news{i}", 3, 8) for i in range(10)]
+    top10, by_cat = Ranker().rank([*docs, minor, *news])
+    assert top10[:3] == ["doc0", "doc1", "doc2"]
+    assert len(top10) == 10
+    assert not {"doc3", "doc4", "minor"} & set(top10)
+    # Nella loro categoria restano tutti.
+    assert len(by_cat["google_docs_change"]) == 6
+
+
+def test_top10_fills_up_with_doc_changes_on_quiet_days() -> None:
+    items = [
+        mk_item("news", 3, 8),
+        mk_item("minor", 2, 10, category="google_docs_change", is_doc_change=True),
+    ]
+    assert Ranker().rank(items).top10 == ["news", "minor"]
+
+
+def test_ai_overviews_bonus_matches_google_updates() -> None:
+    items = [
+        mk_item("models", 5, 10, category="ai_models"),
+        mk_item("aio", 5, 9, category="ai_overviews_llm_seo"),
+    ]
+    assert Ranker().rank(items).top10 == ["aio", "models"]
