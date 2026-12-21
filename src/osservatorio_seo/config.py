@@ -35,7 +35,7 @@ class Settings(BaseModel):
     openrouter_api_key: str
     jina_api_key: str | None = None
     jina_timeout_s: int = 30
-    summarizer_model: str = "google/gemini-2.5-flash"
+    summarizer_model: str = "google/gemini-3.5-flash-lite"
     fallback_models: list[str] = Field(
         default_factory=lambda: [
             "anthropic/claude-haiku-4.5",

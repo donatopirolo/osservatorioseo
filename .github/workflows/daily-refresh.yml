@@ -10,6 +10,11 @@ on:
         type: boolean
         required: false
         default: false
+      max_age_hours:
+        description: "Finestra delle notizie in ore: alzala per recuperare giorni persi"
+        type: string
+        required: false
+        default: "72"
 
 concurrency:
   group: daily-refresh
@@ -20,7 +25,7 @@ jobs:
     # Fissato a 24.04: ubuntu-latest e' passato a 26.04 (ottobre 2026) e Playwright
     # 1.60 non sa installare chromium li' ("does not support chromium on ubuntu26.04").
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 45
     permissions:
       contents: write
       issues: write
@@ -79,9 +84,14 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
           TZ: Europe/Rome
+          MAX_AGE_HOURS: ${{ inputs.max_age_hours || '72' }}
+        # Timeout sullo step e non solo sul job: cosi' un blocco risulta
+        # "failure" e apre la issue. Il timeout del job da' "cancelled", che
+        # failure() ignora (11-21 dicembre 2026: refresh fermo, nessuna issue).
+        timeout-minutes: 30
         # shell: bash attiva pipefail, cosi' tee non nasconde l'exit code del refresh.
         shell: bash
-        run: uv run python -m osservatorio_seo refresh 2>&1 | tee "$RUNNER_TEMP/refresh.log"
+        run: uv run python -m osservatorio_seo refresh --max-age-hours "$MAX_AGE_HOURS" 2>&1 | tee "$RUNNER_TEMP/refresh.log"
 
       - name: Commit and push
         if: steps.timecheck.outputs.run == 'true'

@@ -24,6 +24,13 @@ def main() -> None:
     refresh.add_argument("--doc-watcher", type=Path, default=Path("config/doc_watcher.yml"))
     refresh.add_argument("--site-data", type=Path, default=Path("site/data"))
 
+    refresh.add_argument(
+        "--max-age-hours",
+        type=int,
+        default=None,
+        help="Finestra di freschezza per questo run (default: 72h), per recuperare giorni persi",
+    )
+
     args = parser.parse_args()
 
     logging.basicConfig(
@@ -33,6 +40,8 @@ def main() -> None:
 
     if args.command == "refresh":
         settings = load_settings()
+        if args.max_age_hours is not None:
+            settings.normalizer_max_age_hours = args.max_age_hours
         pipeline = Pipeline(
             settings=settings,
             sources_path=args.sources,
