@@ -11,8 +11,15 @@ from osservatorio_seo.models import Item
 CATEGORY_BONUS: dict[str, int] = {
     "google_updates": 5,
     "google_docs_change": 10,
+    "ai_overviews_llm_seo": 5,
     "ai_models": 3,
 }
+TOP_SIZE = 10
+# Le modifiche alla documentazione hanno 30 punti di bonus: nei giorni in cui
+# sono tante riempivano la top 10 anche con ritocchi da 2-3 stelle, tenendo
+# fuori notizie da 5 (2026-12-21: 8 posti su 10).
+MAX_DOC_CHANGES_IN_TOP = 3
+MIN_DOC_CHANGE_IMPORTANCE_IN_TOP = 4
 
 
 class RankedOutput(NamedTuple):
@@ -25,13 +32,35 @@ class Ranker:
         scored = [(item, self._score(item)) for item in items]
         scored.sort(key=lambda t: t[1], reverse=True)
 
-        top10 = [item.id for item, _ in scored[:10]]
+        top10 = [item.id for item in self._select_top([item for item, _ in scored])]
 
         by_cat: dict[str, list[str]] = defaultdict(list)
         for item, _ in scored:
             by_cat[item.category].append(item.id)
 
         return RankedOutput(top10=top10, categories=dict(by_cat))
+
+    @staticmethod
+    def _select_top(ranked: list[Item]) -> list[Item]:
+        """Prime notizie in ordine di punteggio, con un limite ai doc-change.
+
+        Quelli esclusi rientrano in coda solo se avanzano posti: in un giorno
+        con poche notizie la home non deve restare mezza vuota.
+        """
+        selected: list[Item] = []
+        excluded: list[Item] = []
+        doc_changes = 0
+        for item in ranked:
+            if item.is_doc_change:
+                if (
+                    item.importance < MIN_DOC_CHANGE_IMPORTANCE_IN_TOP
+                    or doc_changes >= MAX_DOC_CHANGES_IN_TOP
+                ):
+                    excluded.append(item)
+                    continue
+                doc_changes += 1
+            selected.append(item)
+        return [*selected, *excluded][:TOP_SIZE]
 
     @staticmethod
     def _score(item: Item) -> int:

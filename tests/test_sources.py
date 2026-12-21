@@ -50,3 +50,10 @@ def test_override_importance_low_authority_below_cap_unaffected() -> None:
 def test_override_importance_without_authority_is_unaffected() -> None:
     """authority=None (non passato) non deve mai far scattare il tetto D8."""
     assert override_importance("semrush_blog", 5, []) == 5
+
+
+def test_override_importance_other_google_sources_respect_ai_judgment() -> None:
+    for source_id in ("google_deepmind_blog", "chrome_developers_blog", "web_dev"):
+        assert is_google_source(source_id) is True
+        assert override_importance(source_id, 2, [], authority=10) == 2
+        assert override_importance(source_id, 5, [], authority=10) == 5

@@ -3,9 +3,9 @@
 Usa un modello premium (default Claude Sonnet 4.5 via OpenRouter) per
 produrre in un singolo round:
 
-- ``detailed_description``: 500-700 parole, corpo SEO dell'articolo
+- ``detailed_description``: fino a 500-700 parole, corpo SEO dell'articolo
 - ``implications``: 3-5 conseguenze operative concrete per un SEO
-- ``examples``: 3 esempi concreti (cosa fare, cosa evitare, case)
+- ``examples``: 2-3 esempi (cosa fare, cosa evitare, scenario dichiarato ipotetico)
 - ``testing_steps``: 3-6 step testabili per verificare l'impatto
 - ``faqs``: 4-6 domande/risposte in stile Google FAQ guidelines
 - ``editorial_commentary``: commento editoriale "mix tone"
@@ -82,6 +82,21 @@ REGOLE DI TONO (IMPORTANTI):
      dovrebbe preoccuparsi". ESEMPI VIETATI: "noi pensiamo che…", \
      "il nostro consiglio è…".
 
+REGOLE SUI FATTI (LE PIÙ IMPORTANTI, valgono per TUTTI i campi):
+- Numeri, percentuali, date, nomi, ruoli, citazioni e casi reali: SOLO se sono \
+scritti nel testo della notizia. Se la notizia non dà numeri, non darne.
+- VIETATO inventare casi, aziende, test o risultati ("un e-commerce ha notato \
+che…", "il traffico cala del 60%"). Uno scenario ipotetico va dichiarato come \
+tale ("se gestisci un sito di ricette…") e non contiene risultati o cifre.
+- Non rafforzare la fonte: "molte meno persone" non diventa "crollo", \
+un'opinione non diventa un dato, un dipendente non diventa "Google".
+- Scrivi chi afferma cosa. Se la notizia dice che un contenuto è stato \
+rimosso, corretto o smentito, dillo nel primo o secondo paragrafo.
+- Ciò che deduci tu va distinto da ciò che la fonte dice ("se ne può dedurre \
+che…").
+- Se la notizia è breve, scrivi un'analisi breve: meglio poche righe fondate \
+che lunghezza riempita con supposizioni.
+
 REGOLE DI LEGGIBILITÀ:
 - detailed_description va scritta in PARAGRAFI BREVI, da 2-4 frasi ciascuno \
 (massimo ~60 parole per paragrafo). Separa ogni paragrafo con ESATTAMENTE due \
@@ -92,10 +107,11 @@ separati da "\\n\\n".
 SCHEMA JSON DI OUTPUT (NESSUN CAMPO IN PIÙ, NESSUN CAMPO IN MENO):
 
 {{
-  "detailed_description": "string, 500-700 parole, corpo editoriale dell'articolo. \
+  "detailed_description": "string, fino a 500-700 parole (molte meno se la \
+notizia è breve), corpo editoriale dell'articolo. \
 Va scritto come un articleBody SEO in PARAGRAFI BREVI (2-4 frasi, max ~60 parole \
 ciascuno), separati da \\n\\n. Niente heading markdown, niente bullet. \
-Ben argomentato, con almeno un riferimento numerico o fattuale preso dalla notizia. \
+Ben argomentato, con almeno un riferimento fattuale preso dalla notizia. \
 Primo paragrafo: un lead forte che sintetizza l'impatto. NON ripetere il titolo. \
 NON iniziare con 'Google ha annunciato'. Inizia con l'INSIGHT, non con la cronaca. \
 VIETATO 'noi' / 'nostro' in qualsiasi forma.",
@@ -105,8 +121,9 @@ Non 'potrebbe avere impatto', ma 'cosa cambia concretamente'. Se non c'è \
 impatto operativo diretto, dillo. Forma impersonale o seconda persona."
   ],
   "examples": [
-    "3 esempi concreti. Ciascuno è UN paragrafo di 2-4 frasi. Se possibile \
-uno 'cosa fare', uno 'cosa evitare', uno 'caso di studio / scenario tipo'. \
+    "2-3 esempi. Ciascuno è UN paragrafo di 2-4 frasi: 'cosa fare', 'cosa \
+evitare', 'scenario ipotetico' dichiarato come tale, senza cifre né risultati \
+inventati. Casi reali solo se sono nella notizia. \
 Forma impersonale o seconda persona."
   ],
   "testing_steps": [
