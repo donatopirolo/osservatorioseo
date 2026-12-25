@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US20260368222A1",
+    "title": "Low Latency Integration of Contextually Relevant Content Within Artificial Intelligence Generated Responses",
+    "abstract": "Aspects of the disclosure are directed to processing queries to present relevant digital content within AI generated responses to the queries. Determining the relevant digital content to present occurs while creating the AI generated responses to reduce latency as well as to provide more targeted and relevant digital content. An AI model for generating the response generates proxy phrases that another AI model for determining the relevant digital content utilizes. The AI generated response is presented with the relevant digital content by combining the AI generated response with the relevant digital content. This provides users and digital content owners with more of an ability to engage than a typical search engine result page while reducing latency in providing the AI generated response with the relevant digital content.",
+    "claims": [
+      "1 . A method for presenting digital content within an artificial intelligence (AI) response comprising: receiving, by one or more processors, intermediate data derived from an AI model processing a query; determining, by the one or more processors, digital content relevant to the query based on the intermediate data as the AI model is generating a response to the query; placing, by the one or more processors, the digital content with the response to the query; and outputting, by the one or more processors, the digital content with the response to the query for display.",
+      "2 . The method of claim 1 , wherein the intermediate data comprises at least one of classifier decisions or input features utilized by the AI model to generate the response to the query.",
+      "3 . The method of claim 1 , wherein the intermediate data comprises a proxy phrase to represent an intent of the query.",
+      "4 . The method of claim 3 , wherein the proxy phrase omits, rearranges, or both omits and rearranges words in the query.",
+      "5 . The method of claim 3 , wherein determining digital content relevant to the query further comprises: comparing a plurality of digital content candidates to the proxy phrase; and selecting one or more of the digital content candidates that are similar to the proxy phrase to be the digital content relevant to the query.",
+      "6 . The method of claim 5 , wherein the similarity is based at least on words in the proxy phrase compared to words in the digital content candidates or a subject of the proxy phrase compared to subjects of the digital content candidates.",
+      "7 . The method of claim 5 , wherein selecting one or more of the digital content candidates is based on at least one of a similarity threshold, ranking the digital content candidates, or weighting the digital content candidates.",
+      "8 . The method of claim 1 , wherein placing the digital content with the response to the query further comprises generating one or more phrases to represent the digital content.",
+      "9 . The method of claim 8 , wherein generating one or more phrases to represent the digital content further comprises: comparing a number of tokens representing the one or more phrases to a threshold amount of tokens; determining that the number of tokens is greater than the threshold amount of tokens; and truncating the one or more phrases.",
+      "10 . The method of claim 8 , wherein generating one or more phrases to represent the digital content further comprises: comparing a number of tokens representing the one or more phrases to a threshold amount of tokens; determining that the number of tokens is greater than the threshold amount of tokens; and generating one or more new phrases to represent the digital content.",
+      "11 . The method of claim 1 , wherein placing the digital content with the response to the query further comprises determining where to place the digital content within the response to the query based on aspects of the response.",
+      "12 . The method of claim 11 , wherein determining where to place the digital content further comprises determining to place the digital content at one or more of a top, bottom, side, or within the response to the query.",
+      "13 . The method of claim 1 , wherein placing the digital content with the response to the query further comprises providing a graphical element to separate the digital content from the response to the query.",
+      "14 . The method of claim 1 , wherein the outputting the digital content with the response to the query further comprises displaying the digital content with the response to the query on a user device.",
+      "15 . A system comprising: one or more processors; and one or more storage devices coupled to the one or more processors and storing instructions that, when executed by the one or more processors, cause the one or more processors to perform the method for presenting digital content within an artificial intelligence (AI) response, the method comprising: receiving intermediate data derived from an AI model processing a query; determining digital content relevant to the query based on the intermediate data as the AI model is generating a response to the query; placing the digital content with the response to the query; and outputting the digital content with the response to the query for display.",
+      "16 . The system of claim 15 , wherein: the intermediate data comprises a proxy phrase to represent an intent of the query; and determining digital content relevant to the query further comprises: comparing a plurality of digital content candidates to the proxy phrase; and selecting one or more of the digital content candidates that are similar to the proxy phrase to be the digital content relevant to the query.",
+      "17 . The system of claim 15 , wherein placing the digital content with the response to the query further comprises generating one or more phrases to represent the digital content by: comparing a number of tokens representing the one or more phrases to a threshold amount of tokens; determining that the number of tokens is greater than the threshold amount of tokens; and truncating the one or more phrases or generating one or more new phrases to represent the digital content.",
+      "18 . The system of claim 15 , wherein placing the digital content with the response to the query further comprises determining where to place the digital content within the response to the query based on aspects of the response.",
+      "19 . The system of claim 15 , wherein placing the digital content with the response to the query further comprises providing a graphical element to separate the digital content from the response to the query.",
+      "20 . A non-transitory computer readable medium for storing instructions that, when executed by one or more processors, cause the one or more processors to perform the method for presenting digital content within an artificial intelligence (AI) response, the method comprising: receiving intermediate data derived from an AI model processing a query; determining digital content relevant to the query based on the intermediate data as the AI model is generating a response to the query; placing the digital content with the response to the query; and outputting the digital content with the response to the query for display."
+    ],
+    "independent_claims": [
+      "1 . A method for presenting digital content within an artificial intelligence (AI) response comprising: receiving, by one or more processors, intermediate data derived from an AI model processing a query; determining, by the one or more processors, digital content relevant to the query based on the intermediate data as the AI model is generating a response to the query; placing, by the one or more processors, the digital content with the response to the query; and outputting, by the one or more processors, the digital content with the response to the query for display.",
+      "15 . A system comprising: one or more processors; and one or more storage devices coupled to the one or more processors and storing instructions that, when executed by the one or more processors, cause the one or more processors to perform the method for presenting digital content within an artificial intelligence (AI) response, the method comprising: receiving intermediate data derived from an AI model processing a query; determining digital content relevant to the query based on the intermediate data as the AI model is generating a response to the query; placing the digital content with the response to the query; and outputting the digital content with the response to the query for display.",
+      "20 . A non-transitory computer readable medium for storing instructions that, when executed by one or more processors, cause the one or more processors to perform the method for presenting digital content within an artificial intelligence (AI) response, the method comprising: receiving intermediate data derived from an AI model processing a query; determining digital content relevant to the query based on the intermediate data as the AI model is generating a response to the query; placing the digital content with the response to the query; and outputting the digital content with the response to the query for display."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Raghavendra Rao Donamukkala",
+      "Laukik Chitnis",
+      "Alpa Jain",
+      "Timothy Benjamin Whalin",
+      "Abhishek Aggarwal",
+      "Jennifer Veneranda Cordova",
+      "Max Moroz"
+    ],
+    "priority_date": "2025-05-14",
+    "filing_date": "2025-12-30",
+    "publication_date": "2026-11-19",
+    "status": "Pending",
+    "cpc_codes": [
+      "G06F16/00",
+      "G06F16/30",
+      "G06F16/33",
+      "G06F16/332",
+      "G06F16/3329",
+      "G06F16/3331",
+      "G06F16/3332",
+      "G06F16/3334"
+    ],
+    "family": [
+      {
+        "number": "EP4841468A1",
+        "relation": null,
+        "direction": "priority",
+        "title": "Low latency integration of contextually relevant content within artificial intelligence generated responses"
+      }
+    ],
+    "cited_by_count": 0
+  },
+  "analysis": {
+    "title_it": "Integrazione di contenuti digitali nelle risposte AI",
+    "summary": "Il brevetto descrive un metodo per inserire contenuti digitali (principalmente annunci pubblicitari) all'interno di risposte generate da modelli AI, riducendo la latenza attraverso l'elaborazione parallela. Un modello AI genera \"proxy phrases\" (frasi semplificate che rappresentano l'intento della query) durante la creazione della risposta, che un secondo modello utilizza per selezionare i contenuti digitali rilevanti da mostrare insieme alla risposta.",
+    "theme": "selezione_fonti_ai",
+    "seo_relevance": 3,
+    "scope": "Risposte AI generative, contenuti sponsorizzati",
+    "what_it_claims": "La rivendicazione indipendente 1 copre un metodo che prevede: ricevere dati intermedi derivati da un modello AI mentre elabora una query; determinare contenuti digitali rilevanti per la query basandosi su tali dati intermedi mentre il modello AI sta generando la risposta; posizionare i contenuti digitali insieme alla risposta; e fornire in output i contenuti digitali con la risposta per la visualizzazione.\n\nLa rivendicazione 2 specifica che i dati intermedi possono comprendere decisioni di classificatori o feature di input utilizzate dal modello AI. La rivendicazione 3 definisce che i dati intermedi possono includere una \"proxy phrase\" per rappresentare l'intento della query. La rivendicazione 4 precisa che la proxy phrase può omettere, riorganizzare o sia omettere che riorganizzare parole nella query originale.\n\nLe rivendicazioni 5-7 dettagliano il processo di selezione: confrontare una pluralità di candidati di contenuti digitali con la proxy phrase; selezionare uno o più candidati simili alla proxy phrase. La similarità si basa su parole nella proxy phrase confrontate con parole nei candidati o sul soggetto della proxy phrase confrontato con i soggetti dei candidati (rivendicazione 6). La selezione può basarsi su soglie di similarità, ranking o ponderazione dei candidati (rivendicazione 7).\n\nLe rivendicazioni 8-10 coprono la generazione di frasi per rappresentare i contenuti digitali, con confronto del numero di token rispetto a una soglia e troncamento o rigenerazione se il numero supera la soglia. Le rivendicazioni 11-13 riguardano il posizionamento: determinare dove collocare i contenuti digitali in base ad aspetti della risposta (rivendicazione 11), con possibilità di posizionamento in alto, in basso, lateralmente o all'interno della risposta (rivendicazione 12), e fornitura di elementi grafici per separare i contenuti dalla risposta (rivendicazione 13).\n\nLe rivendicazioni 15-20 replicano il metodo in forma di sistema e supporto non transitorio.",
+    "seo_reading": "La descrizione contempla che i contenuti digitali siano principalmente annunci pubblicitari (paragrafo \"In some examples, the digital content is an advertisement\"). Il modello AI può essere un large language model o foundation model. L'esempio fornito nella descrizione mostra una query \"I would like to compare similar leather pants for men from 'Fashion Brand'\" trasformata nella proxy phrase \"compare men's leather pants 'fashion brand'\", rimuovendo parole non necessarie e riordinando i termini per ridurre la latenza.\n\nLa descrizione specifica che le proxy phrases possono essere memorizzate in un database con mappature alle query originali basate su coppie chiave-valore, creando un \"intent lexicon\" (paragrafo sulla memorizzazione). Il recupero di proxy phrases pre-generate può ridurre ulteriormente la latenza rispetto alla generazione ex novo. Il modello AI determina un \"relevance score\" da decisioni di classificatori e feature di input, confrontandolo con soglie per decidere se i dati intermedi sono sufficienti per il modello di selezione dei contenuti.\n\nLa descrizione contempla che la selezione dei contenuti avvenga tramite embeddings: le proxy phrases vengono convertite in embeddings vettoriali, matriciali o tensoriali che rappresentano parole o soggetto complessivo, e confrontate con embeddings dei candidati di contenuti digitali usando cosine similarity (paragrafo del relevance engine 206). Il posizionamento dei contenuti può basarsi sulla lunghezza della risposta: risposte brevi (sotto una soglia) ricevono contenuti in basso; risposte medie (tra due soglie) in alto; risposte lunghe (sopra soglia) all'interno o lateralmente (FIG. 9, blocchi 610-630).\n\nPer la SEO, questo brevetto potrebbe indicare che Google stia esplorando modalità per integrare contenuti sponsorizzati direttamente nelle risposte AI Overview, creando un nuovo formato pubblicitario. Se implementato, potrebbe significare che i proprietari di contenuti avrebbero opportunità di \"engagement\" diverse dalle tradizionali SERP, ma sempre mediate da selezione algoritmica basata su rappresentazioni semplificate dell'intento. La generazione di \"short phrases\" con limite di token (esempio: massimo cinque righe di testo) suggerirebbe formati pubblicitari molto compatti. Tuttavia, il brevetto non fornisce indicazioni su come i contenuti organici (fonti citate nella risposta AI) interagirebbero con questi contenuti sponsorizzati, né su eventuali segnali di ranking per i contenuti digitali oltre alla similarità semantica.",
+    "limits": [
+      "Il brevetto è una domanda pendente (A1), non un brevetto concesso, e non dimostra che Google stia utilizzando questo sistema in produzione nelle AI Overview o in altri prodotti.",
+      "Il documento si concentra esplicitamente sull'integrazione di contenuti sponsorizzati (annunci) nelle risposte AI, non sulla selezione di fonti organiche o sul ranking dei risultati di ricerca tradizionali.",
+      "Non specifica quali segnali di qualità, autorevolezza o affidabilità vengano utilizzati per selezionare i contenuti digitali oltre alla similarità semantica con le proxy phrases.",
+      "Non chiarisce se e come questo sistema si applicherebbe a risposte AI in contesti diversi dalla ricerca web (es. assistente, documenti cloud), sebbene l'ambito sembri essere le risposte AI a query degli utenti in generale."
+    ],
+    "implications": [
+      "Ottimizzare i contenuti per chiarezza dell'intento rimane fondamentale: la trasformazione delle query in proxy phrases semplificate suggerisce che rappresentazioni concise e dirette del topic potrebbero facilitare il matching semantico.",
+      "Mantenere coerenza semantica tra titoli, descrizioni e contenuto principale può favorire il riconoscimento tramite embeddings, indipendentemente dall'applicazione di questo specifico brevetto.",
+      "Considerare formati di contenuto compatti e informativi: se Google sviluppasse integrazioni di contenuti nelle risposte AI, formati che comunicano valore in spazi ridotti (poche righe) potrebbero avere vantaggi.",
+      "Monitorare l'evoluzione dei formati pubblicitari nelle AI Overview: l'eventuale introduzione di contenuti sponsorizzati integrati potrebbe modificare la visibilità dei risultati organici e richiedere strategie di posizionamento differenziate."
+    ],
+    "key_terms": [
+      {
+        "term": "proxy phrase",
+        "explanation": "Frase generata automaticamente che rappresenta l'intento di una query omettendo o riorganizzando parole per migliorare la velocità di elaborazione mantenendo il significato"
+      },
+      {
+        "term": "intermediate data",
+        "explanation": "Dati generati durante l'elaborazione della query da parte del modello AI, includenti decisioni di classificatori, feature di input e proxy phrases, utilizzati per selezionare contenuti digitali in parallelo"
+      },
+      {
+        "term": "digital content",
+        "explanation": "Contenuti principalmente pubblicitari (annunci) ma anche post, recensioni, grafiche o video condensati da integrare nelle risposte AI"
+      },
+      {
+        "term": "relevance score",
+        "explanation": "Punteggio numerico o percentuale che indica la rilevanza dei dati intermedi, confrontato con soglie per determinare se sono sufficienti per la selezione dei contenuti"
+      },
+      {
+        "term": "intent lexicon",
+        "explanation": "Raccolta di mappature tra query e proxy phrases pre-generate, memorizzate per ridurre la latenza evitando di rigenerare le proxy phrases per ogni query"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-25T17:20:27.053840Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.06658224
+}
