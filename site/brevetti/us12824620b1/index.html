@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html class="dark" lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="VAwkz9Wzm0MJwQ_1fboO-BkSqH9KVBcr0SGhP2z9Suc" />
+<title>US12824620B1: Validazione di contenuti multimodali tramite rilevamento di impersonificazioni — Brevetti Google</title>
+<meta name="description" content="Il brevetto affronta il problema della validazione di contenuti multimodali (video, immagini, audio) che potrebbero contenere impersonificazioni di figure pubbliche, inclusi deepfake generati dall&#39;AI. Il sistema riceve un contenuto da validare, identifica un candidato per l&#39;entità raffigurata, recup" />
+<link rel="canonical" href="https://www.osservatorioseo.com/brevetti/us12824620b1/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#131313" />
+<link rel="alternate" type="application/atom+xml" title="Osservatorio SEO" href="https://www.osservatorioseo.com/feed.xml" />
+<meta property="og:title" content="US12824620B1: Validazione di contenuti multimodali tramite rilevamento di impersonificazioni — Brevetti Google" />
+<meta property="og:description" content="Il brevetto affronta il problema della validazione di contenuti multimodali (video, immagini, audio) che potrebbero contenere impersonificazioni di figure pubbliche, inclusi deepfake generati dall&#39;AI. Il sistema riceve un contenuto da validare, identifica un candidato per l&#39;entità raffigurata, recup" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.osservatorioseo.com/brevetti/us12824620b1/" />
+<meta property="og:site_name" content="Osservatorio SEO" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.osservatorioseo.com/logo-512.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tailwind.css?v=698c6ea6a2" />
+<link rel="stylesheet" href="/styles.css?v=1e4e0a3482" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.osservatorioseo.com/"
+    },    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brevetti",
+      "item": "https://www.osservatorioseo.com/brevetti/"
+    },    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US12824620B1",
+      "item": "https://www.osservatorioseo.com/brevetti/us12824620b1/"
+    }  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US12824620B1: Validazione di contenuti multimodali tramite rilevamento di impersonificazioni",
+  "description": "Il brevetto affronta il problema della validazione di contenuti multimodali (video, immagini, audio) che potrebbero contenere impersonificazioni di figure pubbliche, inclusi deepfake generati dall\u0027AI. Il sistema riceve un contenuto da validare, identifica un candidato per l\u0027entit\u00e0 raffigurata, recupera informazioni contestuali sul candidato (background, tipo di attivit\u00e0 tipiche, storia degli endorsement), genera un prompt che include queste informazioni insieme ai metadati del contenuto (trascrizione, OCR, frame chiave) e lo elabora attraverso un modello generativo che determina la probabilit\u00e0 che il contenuto contenga un\u0027impersonificazione.",
+  "articleBody": "Il brevetto affronta il problema della validazione di contenuti multimodali (video, immagini, audio) che potrebbero contenere impersonificazioni di figure pubbliche, inclusi deepfake generati dall\u0027AI. Il sistema riceve un contenuto da validare, identifica un candidato per l\u0027entit\u00e0 raffigurata, recupera informazioni contestuali sul candidato (background, tipo di attivit\u00e0 tipiche, storia degli endorsement), genera un prompt che include queste informazioni insieme ai metadati del contenuto (trascrizione, OCR, frame chiave) e lo elabora attraverso un modello generativo che determina la probabilit\u00e0 che il contenuto contenga un\u0027impersonificazione.\n\nLa rivendicazione indipendente 1 copre un metodo che riceve un contenuto multimodale raffigurante un\u0027entit\u00e0 e una richiesta di validazione, determina un candidato per l\u0027entit\u00e0 e informazioni contestuali indicanti attivit\u00e0 associate al candidato, determina una probabilit\u00e0 che l\u0027attivit\u00e0 rappresentata nel contenuto sia rappresentativa delle attivit\u00e0 associate al candidato come indicato dalle informazioni contestuali, e fornisce una risposta alla richiesta basata sulla probabilit\u00e0.\n\nLa rivendicazione 2 aggiunge la generazione di metadati dal contenuto multimodale, dove la determinazione della probabilit\u00e0 include la misurazione della similarit\u00e0 dell\u0027attivit\u00e0 rappresentata rispetto alle attivit\u00e0 associate al candidato. La rivendicazione 3 specifica che i metadati possono includere una trascrizione del contenuto, testo determinato via OCR, o frame chiave. La rivendicazione 4 indica che la risposta pu\u00f2 segnalare che il contenuto include un\u0027impersonificazione basandosi sulla probabilit\u00e0.\n\nLe rivendicazioni 5-8 dettagliano criteri di confronto: la rivendicazione 5 copre il confronto con il tipo di attivit\u00e0 supportato dal candidato; la rivendicazione 6 verifica se un prodotto promosso non \u00e8 del tipo tipicamente supportato dal candidato; le rivendicazioni 7-8 coprono il confronto con la storia degli engagement passati del candidato, verificando se un prodotto promosso non \u00e8 incluso in tale storia.\n\nLe rivendicazioni 9-10 ribadiscono l\u0027elaborazione per generare metadati (trascrizione, OCR, frame chiave) per determinare l\u0027attivit\u00e0 rappresentata. La rivendicazione 11 copre il recupero delle informazioni contestuali basandosi su un identificatore di entit\u00e0. La rivendicazione 12 specifica che la determinazione considera il tipo di engagement e la storia degli engagement passati.\n\nLe rivendicazioni 13-20 sono rivendicazioni di sistema e supporto non transitorio che ricalcano sostanzialmente le rivendicazioni di metodo, con la rivendicazione 14 che aggiunge che il candidato pu\u00f2 essere determinato tramite un modello di machine learning addestrato a riconoscere entit\u00e0 o via sistema di riconoscimento facciale, e la rivendicazione 15 che specifica che le informazioni contestuali possono essere recuperate da un knowledge engine basandosi sull\u0027identificatore di entit\u00e0.\n\nLa descrizione contempla un sistema di validazione multimodale (media validation system 130, paragrafi relativi a FIG. 2) che utilizza un modello generativo per rilevare impersonificazioni di figure pubbliche in contenuti multimodali, inclusi deepfake generati dall\u0027AI. Il sistema include diversi moduli: un recognition module 220 che identifica entit\u00e0 tramite modelli di machine learning o riconoscimento facciale, un context module 230 che recupera profili e informazioni contestuali dal knowledge engine 232, e un validation module 240 che genera prompt per il generative model 242.\n\nLa descrizione specifica che le informazioni contestuali possono includere l\u0027occupazione dell\u0027individuo, eventi importanti della vita, tipi di engagement o attivit\u00e0 con cui l\u0027entit\u00e0 \u00e8 tipicamente coinvolta (\"the type of product that the entity typically supports\"), e una storia degli engagement (\"products the entity has endorsed or otherwise been associated\", paragrafo relativo al context module 230). Il sistema genera metadati dal contenuto multimodale includendo trascrizioni (ASR), testo via OCR, thumbnail e frame chiave identificati dividendo il contenuto in gruppi di frame continuamente simili.\n\nLa Tabella 1 mostra un esempio di prompt che combina trascrizioni, testi OCR, immagini thumbnail, frame images e background dell\u0027entit\u00e0, chiedendo se il video usa un\u0027impersonificazione per promuovere affermazioni \"too-good-to-be-true\". La Tabella 3 riporta risultati di efficacia: usando tutte le informazioni (thumbnail/frame + contesto entit\u00e0) si ottiene 91,83% di recall con 2,99% di falsi positivi; rimuovendo thumbnail/frame il recall scende a 41,09%; rimuovendo il contesto dell\u0027entit\u00e0 il recall rimane alto (92,82%) ma i falsi positivi salgono a 16,42%.\n\nPer la SEO, questo brevetto potrebbe indicare che Google stia sviluppando capacit\u00e0 di validazione per contenuti multimodali che raffigurano entit\u00e0 note, potenzialmente applicabile a contenuti pubblicitari o altri contenuti indicizzati. Se implementato in Search, potrebbe influenzare quali contenuti multimodali vengono considerati affidabili o idonei alla visualizzazione. Il sistema si baserebbe su coerenza tra il contenuto e il profilo storico dell\u0027entit\u00e0 (tipo di prodotti tipicamente endorsati, storia degli engagement), suggerendo che contenuti che mostrano entit\u00e0 in attivit\u00e0 non coerenti con il loro profilo potrebbero essere penalizzati o filtrati. Tuttavia, la descrizione non afferma esplicitamente che questo sistema sia in uso in Google Search: l\u0027ambiente descritto (FIG. 1) menziona un search system 120 che \"may be configured to provide validated multi-modal content items\" ma il brevetto non dichiara che questo sia attivo in produzione.",
+  "wordCount": 761,
+  "datePublished": "2026-12-29T18:14:27.325584+00:00",
+  "dateModified": "2026-12-29T18:14:27.325584+00:00",
+  "image": ["https://www.osservatorioseo.com/logo-512.png"],
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.osservatorioseo.com/#donato-pirolo",
+    "name": "Donato Pirolo",
+    "url": "https://donatopirolo.dev/chi-sono/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Osservatorio SEO",
+    "url": "https://www.osservatorioseo.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.osservatorioseo.com/logo-512.png",
+      "width": "512",
+      "height": "512"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.osservatorioseo.com/brevetti/us12824620b1/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "Validating multi-modal content",
+    "identifier": "US12824620B1",
+    "url": "https://patents.google.com/patent/US12824620B1/en"
+  },
+  "inLanguage": "it-IT",
+  "articleSection": "Brevetti"
+}
+</script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-surface">
+<header class="relative lg:fixed lg:top-0 left-0 w-full z-50 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-3 lg:gap-0 px-4 sm:px-6 py-3 sm:py-4 bg-[#131313] border-b border-[#919191] border-dashed font-['Space_Grotesk'] tracking-[0.02em] uppercase text-sm">
+  <div class="flex items-center justify-between gap-4 flex-wrap">
+    <a href="/" class="text-lg sm:text-xl font-bold text-white before:content-['>_'] tracking-tighter terminal-glow">OSSERVATORIO_SEO</a>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-4 2xl:gap-x-6 items-center text-xs sm:text-sm">
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/">TODAY</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/top-settimana/">TOP_WEEK</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/archivio/">ARCHIVIO</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/dossier/">DOSSIER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/modifiche/">MODIFICHE</a>
+      <a class="text-[#00f63e] font-bold border-b-2 border-[#00f63e] pb-1" href="/brevetti/">BREVETTI</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/tracker/">AI_TRACKER</a>
+      <a class="text-[#919191] hover:text-white transition-colors duration-150" href="/docs/">DOCS</a>
+    </nav>
+  </div>
+  <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+    <input
+      type="search"
+      id="search"
+      placeholder="SEARCH_DB..."
+      class="bg-surface-container-lowest border border-outline-variant text-white text-xs px-3 py-2 focus:outline-none focus:border-primary-container w-full sm:w-56 xl:w-40 2xl:w-56 uppercase placeholder:text-outline" />
+    <label class="flex items-center gap-2 cursor-pointer group">
+      <input type="checkbox" id="search-archive-toggle" class="cursor-pointer" />
+      <span class="text-[10px] text-outline group-hover:text-primary-container transition-colors">CROSS_ARCHIVE // LAST 7 DAYS</span>
+    </label>
+  </div>
+</header>
+
+<main class="flex-grow pt-6 lg:pt-28 xl:pt-24 pb-12 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+<nav aria-label="breadcrumb" class="text-[10px] text-outline uppercase font-mono mb-6 flex items-center gap-2 flex-wrap">
+  <a href="/" class="hover:text-primary-container">HOME</a>
+  <span class="text-outline-variant">/</span>
+  <a href="/brevetti/" class="hover:text-primary-container">BREVETTI</a>
+  <span class="text-outline-variant">/</span>
+  <span class="text-primary-container">US12824620B1</span>
+</nav>
+
+<article class="max-w-3xl mx-auto">
+  <header class="mb-10">
+    <p class="text-[10px] text-outline uppercase font-mono mb-3 tracking-widest">&gt; BREVETTO CONCESSO · US12824620B1</p>
+    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-white">Validazione di contenuti multimodali tramite rilevamento di impersonificazioni</h1>
+    <p class="text-sm text-outline font-mono mb-4">Titolo originale: <span lang="en">Validating multi-modal content</span></p>
+    <p class="text-lg text-on-surface-variant leading-relaxed">Il brevetto affronta il problema della validazione di contenuti multimodali (video, immagini, audio) che potrebbero contenere impersonificazioni di figure pubbliche, inclusi deepfake generati dall&#39;AI. Il sistema riceve un contenuto da validare, identifica un candidato per l&#39;entità raffigurata, recupera informazioni contestuali sul candidato (background, tipo di attività tipiche, storia degli endorsement), genera un prompt che include queste informazioni insieme ai metadati del contenuto (trascrizione, OCR, frame chiave) e lo elabora attraverso un modello generativo che determina la probabilità che il contenuto contenga un&#39;impersonificazione.</p>
+
+    <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs font-mono">
+      <div><dt class="inline text-outline uppercase">Titolare:</dt> <dd class="inline text-white">Google LLC</dd></div>
+      <div><dt class="inline text-outline uppercase">Ambito:</dt> <dd class="inline text-white">Validazione contenuti multimodali, non specificato Search web</dd></div>
+<div><dt class="inline text-outline uppercase">Pubblicato:</dt> <dd class="inline text-white">08 Dicembre 2026</dd></div><div><dt class="inline text-outline uppercase">Priorità:</dt> <dd class="inline text-white">2024-10-24</dd></div><div><dt class="inline text-outline uppercase">Stato:</dt> <dd class="inline text-white">Active</dd></div>      <div><dt class="inline text-outline uppercase">Filone:</dt> <dd class="inline text-white">Qualità e fiducia dei siti</dd></div>
+      <div><dt class="inline text-outline uppercase">Rilevanza SEO:</dt> <dd class="inline text-[#f5a623]">★★★☆☆</dd></div>
+      <div><dt class="inline text-outline uppercase">Rivendicazioni:</dt> <dd class="inline text-white">20</dd></div>
+    </dl>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA RIVENDICA</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La rivendicazione indipendente 1 copre un metodo che riceve un contenuto multimodale raffigurante un&#39;entità e una richiesta di validazione, determina un candidato per l&#39;entità e informazioni contestuali indicanti attività associate al candidato, determina una probabilità che l&#39;attività rappresentata nel contenuto sia rappresentativa delle attività associate al candidato come indicato dalle informazioni contestuali, e fornisce una risposta alla richiesta basata sulla probabilità.</p>
+      <p>La rivendicazione 2 aggiunge la generazione di metadati dal contenuto multimodale, dove la determinazione della probabilità include la misurazione della similarità dell&#39;attività rappresentata rispetto alle attività associate al candidato. La rivendicazione 3 specifica che i metadati possono includere una trascrizione del contenuto, testo determinato via OCR, o frame chiave. La rivendicazione 4 indica che la risposta può segnalare che il contenuto include un&#39;impersonificazione basandosi sulla probabilità.</p>
+      <p>Le rivendicazioni 5-8 dettagliano criteri di confronto: la rivendicazione 5 copre il confronto con il tipo di attività supportato dal candidato; la rivendicazione 6 verifica se un prodotto promosso non è del tipo tipicamente supportato dal candidato; le rivendicazioni 7-8 coprono il confronto con la storia degli engagement passati del candidato, verificando se un prodotto promosso non è incluso in tale storia.</p>
+      <p>Le rivendicazioni 9-10 ribadiscono l&#39;elaborazione per generare metadati (trascrizione, OCR, frame chiave) per determinare l&#39;attività rappresentata. La rivendicazione 11 copre il recupero delle informazioni contestuali basandosi su un identificatore di entità. La rivendicazione 12 specifica che la determinazione considera il tipo di engagement e la storia degli engagement passati.</p>
+      <p>Le rivendicazioni 13-20 sono rivendicazioni di sistema e supporto non transitorio che ricalcano sostanzialmente le rivendicazioni di metodo, con la rivendicazione 14 che aggiunge che il candidato può essere determinato tramite un modello di machine learning addestrato a riconoscere entità o via sistema di riconoscimento facciale, e la rivendicazione 15 che specifica che le informazioni contestuali possono essere recuperate da un knowledge engine basandosi sull&#39;identificatore di entità.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; LETTURA SEO (INTERPRETAZIONE)</h2>
+    <div class="text-on-surface leading-relaxed space-y-4">
+      <p>La descrizione contempla un sistema di validazione multimodale (media validation system 130, paragrafi relativi a FIG. 2) che utilizza un modello generativo per rilevare impersonificazioni di figure pubbliche in contenuti multimodali, inclusi deepfake generati dall&#39;AI. Il sistema include diversi moduli: un recognition module 220 che identifica entità tramite modelli di machine learning o riconoscimento facciale, un context module 230 che recupera profili e informazioni contestuali dal knowledge engine 232, e un validation module 240 che genera prompt per il generative model 242.</p>
+      <p>La descrizione specifica che le informazioni contestuali possono includere l&#39;occupazione dell&#39;individuo, eventi importanti della vita, tipi di engagement o attività con cui l&#39;entità è tipicamente coinvolta (&#34;the type of product that the entity typically supports&#34;), e una storia degli engagement (&#34;products the entity has endorsed or otherwise been associated&#34;, paragrafo relativo al context module 230). Il sistema genera metadati dal contenuto multimodale includendo trascrizioni (ASR), testo via OCR, thumbnail e frame chiave identificati dividendo il contenuto in gruppi di frame continuamente simili.</p>
+      <p>La Tabella 1 mostra un esempio di prompt che combina trascrizioni, testi OCR, immagini thumbnail, frame images e background dell&#39;entità, chiedendo se il video usa un&#39;impersonificazione per promuovere affermazioni &#34;too-good-to-be-true&#34;. La Tabella 3 riporta risultati di efficacia: usando tutte le informazioni (thumbnail/frame + contesto entità) si ottiene 91,83% di recall con 2,99% di falsi positivi; rimuovendo thumbnail/frame il recall scende a 41,09%; rimuovendo il contesto dell&#39;entità il recall rimane alto (92,82%) ma i falsi positivi salgono a 16,42%.</p>
+      <p>Per la SEO, questo brevetto potrebbe indicare che Google stia sviluppando capacità di validazione per contenuti multimodali che raffigurano entità note, potenzialmente applicabile a contenuti pubblicitari o altri contenuti indicizzati. Se implementato in Search, potrebbe influenzare quali contenuti multimodali vengono considerati affidabili o idonei alla visualizzazione. Il sistema si baserebbe su coerenza tra il contenuto e il profilo storico dell&#39;entità (tipo di prodotti tipicamente endorsati, storia degli engagement), suggerendo che contenuti che mostrano entità in attività non coerenti con il loro profilo potrebbero essere penalizzati o filtrati. Tuttavia, la descrizione non afferma esplicitamente che questo sistema sia in uso in Google Search: l&#39;ambiente descritto (FIG. 1) menziona un search system 120 che &#34;may be configured to provide validated multi-modal content items&#34; ma il brevetto non dichiara che questo sia attivo in produzione.</p>
+    </div>
+  </section>
+
+  <section class="mb-12 p-6 bg-surface-container-low border-l-2 border-[#f5a623]">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA NON DIMOSTRA</h2>
+    <ul class="space-y-3 list-disc list-outside ml-5 text-on-surface-variant leading-relaxed">
+      <li>Il brevetto non dimostra che questo sistema sia attivo in Google Search o in altri prodotti Google: la descrizione parla di integrazione possibile con un search system ma sempre in termini ipotetici (&#34;may be configured&#34;).</li>
+      <li>Non è chiaro se il sistema si applichi a contenuti organici indicizzati o solo a contenuti pubblicitari: gli esempi menzionano &#34;advertisement&#34; ma il metodo è descritto in termini generali per &#34;multi-modal content items&#34;.</li>
+      <li>Il brevetto non specifica soglie concrete per determinare quando un contenuto viene rifiutato, né quali azioni vengono intraprese oltre a fornire una risposta di validazione.</li>
+      <li>La data di priorità è molto recente (ottobre 2024) e il brevetto è stato concesso rapidamente (dicembre 2025): questo potrebbe indicare un fast-track ma non fornisce indicazioni sulla maturità dell&#39;implementazione.</li>
+    </ul>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; COSA FARE COMUNQUE</h2>
+    <ol class="space-y-3 list-decimal list-outside ml-6 marker:text-primary-container marker:font-mono marker:font-bold text-on-surface-variant leading-relaxed">
+      <li class="pl-2">Mantenere coerenza tra contenuti multimodali che raffigurano persone note e il profilo pubblico di tali persone: evitare di associare figure pubbliche a prodotti o attività non coerenti con la loro storia documentata.</li>
+      <li class="pl-2">Documentare chiaramente autorizzazioni e partnership quando si utilizzano immagini o video di figure pubbliche, anche se non si tratta di impersonificazioni, per facilitare eventuali processi di validazione.</li>
+      <li class="pl-2">Prestare attenzione alla qualità e autenticità di contenuti multimodali, specialmente quelli generati o modificati con AI, fornendo metadati e informazioni di contesto che ne attestino la legittimità.</li>
+      <li class="pl-2">Considerare che sistemi di validazione automatica potrebbero analizzare non solo l&#39;aspetto visivo ma anche il contesto semantico (cosa viene promosso, coerenza con attività note) dei contenuti multimodali.</li>
+    </ol>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="text-xs text-outline uppercase font-mono mb-4 tracking-widest">&gt; TERMINI CHIAVE</h2>
+    <dl class="space-y-3">
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">multi-modal content item</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Contenuto che include più modalità come video, immagini, audio e testo, che raffigura un&#39;entità da validare</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">impersonation</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Imitazione ingannevole di un&#39;altra entità, persona o brand, inclusi deepfake generati dall&#39;AI che rappresentano falsamente endorsement o affermazioni</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">contextual information</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Informazioni di contesto e background di un&#39;entità che includono occupazione, eventi importanti, tipi di attività tipicamente supportate e storia degli engagement passati</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">knowledge engine</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Sistema che include un datastore a grafo di entità e fatti associati, utilizzato per recuperare informazioni accurate su entità identificate</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">generative model</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Modello multimodale addestrato a comprendere e generare testo, immagini, audio e video, utilizzato per determinare la probabilità di impersonificazione elaborando prompt che combinano contenuto e contesto</dd>
+      </div>
+      <div>
+        <dt class="text-sm font-mono font-bold text-white" lang="en">history of past engagements</dt>
+        <dd class="text-on-surface-variant leading-relaxed">Cronologia degli endorsement, sponsorizzazioni o associazioni passate di un&#39;entità, utilizzata per verificare la coerenza con attività rappresentate in nuovi contenuti</dd>
+      </div>
+    </dl>
+  </section>
+
+
+  <section class="mb-8 p-6 bg-surface-container-lowest border-l-2 border-outline-variant">
+    <p class="text-sm text-on-surface-variant font-mono leading-relaxed">
+      Scheda generata con l'AI dal testo del brevetto (abstract, rivendicazioni e descrizione) pubblicato su Google Patents, senza fonti esterne. Il testo integrale è su
+      <a href="https://patents.google.com/patent/US12824620B1/en" rel="noopener" target="_blank" class="text-primary-container underline">Google Patents</a>.
+      Aggiornata: 29 Dicembre 2026.
+    </p>
+  </section>
+</article>
+</main>
+
+<footer class="w-full py-8 px-6 flex flex-col gap-4 bg-[#0e0e0e] border-t border-[#474747] border-dashed mt-auto font-['Space_Grotesk'] text-[10px] tracking-widest uppercase">
+  <div class="flex flex-col md:flex-row justify-center md:justify-start gap-3 md:gap-6">
+    <span class="text-[#474747]">DOSSIER:</span>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/core-update/">CORE UPDATE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-overviews/">AI OVERVIEWS</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/ai-mode/">AI MODE</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/local-seo/">LOCAL SEO</a>
+    <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/dossier/technical-seo/">TECHNICAL SEO</a>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-[#919191]">
+      (C) 2026 OSSERVATORIO_SEO // AUTORE:
+      <a class="text-primary-container hover:underline" href="https://donatopirolo.dev" target="_blank" rel="noopener">donatopirolo.dev</a>
+    </div>
+    <div class="flex gap-6">
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/data/feed.json">FEED.JSON</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="/feed.xml">RSS</a>
+      <a class="text-[#919191] hover:text-[#00f63e] transition-opacity duration-200" href="https://github.com/donatopirolo/osservatorioseo" target="_blank" rel="noopener">GITHUB.SYS</a>
+    </div>
+    <div class="text-primary-container font-mono animate-pulse">SYSTEM_UPTIME: 99.998%</div>
+  </div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-40 bg-[radial-gradient(circle_at_50%_0%,rgba(0,246,62,0.05)_0%,transparent_50%)]"></div>
+
+<script src="/app.js?v=f2f6f62e07"></script>
+</body>
+</html>

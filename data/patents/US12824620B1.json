@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "doc": {
+    "number": "US12824620B1",
+    "title": "Validating multi-modal content",
+    "abstract": "Disclosed implementations for validating multi-modal content by detecting public figure impersonation. A request to validate a multi-modal content depicting an entity is received. A candidate for the entity and a profile associated with the candidate is determined based on the multi-modal content item. A prompt is generated based on the profile and the multi-modal content item. A likelihood that the multi-modal content item includes an impersonation of the entity is determined by processing the prompt through a generative model. A response is provided to the request based on the likelihood.",
+    "claims": [
+      "1 . A method comprising: receiving a multi-modal content item depicting an entity and a request to validate the multi-modal content item; determining, based on the multi-modal content item, a candidate for the entity and contextual information indicating activities associated with the candidate; determining a likelihood that activity represented in the multi-modal content item is representative of the activities associated with the candidate as indicated by the contextual information; and providing a response to the request based on the likelihood.",
+      "2 . The method of claim 1 , further comprising: generating metadata based on the multi-modal content item, wherein determining the likelihood includes determining, based on the metadata, a measure of similarity of the activity represented in the multi-modal content item relative to the activities associated with the candidate as indicated by the contextual information.",
+      "3 . The method of claim 2 , wherein generating the metadata includes generating a transcript of the multi-modal content item, determining text displayed in the multi-modal content item via optical character recognition, or determining a plurality of key frames in the multi-modal content item.",
+      "4 . The method of claim 1 , wherein the response indicates that the multi-modal content item includes an impersonation of the entity based on the likelihood.",
+      "5 . The method of claim 1 , wherein determining the likelihood includes comparing the activity represented in the multi-modal content item to a type of activity supported by the candidate.",
+      "6 . The method of claim 1 , wherein determining the likelihood includes determining that an item promoted by the activity represented in the multi-modal content item is not a type of item that the candidate typically supports.",
+      "7 . The method of claim 1 , wherein the contextual information indicates a history of past engagements for the candidate, and wherein determining the likelihood includes comparing the activity represented in the multi-modal content item to the history of past engagements.",
+      "8 . The method of claim 7 , wherein determining the likelihood includes determining that an item promoted by the activity represented in the multi-modal content item is not included in the history of past engagements.",
+      "9 . The method of claim 1 , wherein determining the likelihood includes processing the multi-modal content item to generate metadata for the multi-modal content item and determining, based on the metadata, the activity represented in the multi-modal content item.",
+      "10 . The method of claim 9 , wherein generating the metadata includes generating a transcript of the multi-modal content item, determining text displayed in the multi-modal content item via optical character recognition, or determining a plurality of key frames in the multi-modal content item.",
+      "11 . The method of claim 1 , further comprising retrieving the contextual information based on an entity identifier associated with the candidate.",
+      "12 . The method of claim 1 , wherein determining the likelihood includes determining, based on a type of engagement associated with the candidate and a history of past engagements for the candidate, that the activity represented in the multi-modal content item is representative of the activities associated with the candidate.",
+      "13 . A system comprising: an electronic processor; and a memory communicably coupled to the electronic processor and storing instructions that, when executed by the electronic processor, cause the system to: receive a multi-modal content item depicting an entity and a request to validate the multi-modal content item; determine, based on the multi-modal content item, a candidate for the entity and contextual information indicating activities associated with the candidate; determine a likelihood that activity represented in the multi-modal content item is representative of the activities associated with the candidate as indicated by the contextual information; and provide a response to the request based on the likelihood.",
+      "14 . The system of claim 13 , wherein the candidate is determined by processing the multi-modal content item through a machine learning model trained to recognize entities or via a facial recognition system.",
+      "15 . The system of claim 13 , wherein the contextual information indicating activities associated with the candidate is retrieved based on a knowledge engine and an entity identifier associated with the candidate.",
+      "16 . A non-transitory computer-readable medium storing executable instructions that when executed by an electronic processor, cause the electronic processor to: receive a multi-modal content item depicting an entity and a request to validate the multi-modal content item; determine, based on the multi-modal content item, a candidate for the entity and contextual information indicating activities associated with the candidate; determine a likelihood that activity represented in the multi-modal content item is representative of the activities associated with the candidate as indicated by the contextual information; and provide a response to the request based on the likelihood.",
+      "17 . The non-transitory computer-readable medium of claim 16 , wherein the response includes an indication that the multi-modal content item includes an impersonation of the entity based on the likelihood.",
+      "18 . The non-transitory computer-readable medium of claim 16 , wherein the executable instructions further cause the electronic processor to: generate metadata based on the multi-modal content item, wherein determining the likelihood includes determining, based on the metadata, a measure of representativeness of the activity represented in the multi-modal content item relative to the activities associated with the candidate as indicated by the contextual information.",
+      "19 . The non-transitory computer-readable medium of claim 18 , wherein generating the metadata includes at least one of: generating a transcript of the multi-modal content item, determining text displayed in the multi-modal content item via optical character recognition, and determining a plurality of key frames in the multi-modal content item.",
+      "20 . The non-transitory computer-readable medium of claim 16 , wherein the contextual information indicates a history of past engagements for the candidate, and wherein determining the likelihood includes comparing the activity represented in the multi-modal content item to the history of past engagements for the candidate."
+    ],
+    "independent_claims": [
+      "1 . A method comprising: receiving a multi-modal content item depicting an entity and a request to validate the multi-modal content item; determining, based on the multi-modal content item, a candidate for the entity and contextual information indicating activities associated with the candidate; determining a likelihood that activity represented in the multi-modal content item is representative of the activities associated with the candidate as indicated by the contextual information; and providing a response to the request based on the likelihood.",
+      "13 . A system comprising: an electronic processor; and a memory communicably coupled to the electronic processor and storing instructions that, when executed by the electronic processor, cause the system to: receive a multi-modal content item depicting an entity and a request to validate the multi-modal content item; determine, based on the multi-modal content item, a candidate for the entity and contextual information indicating activities associated with the candidate; determine a likelihood that activity represented in the multi-modal content item is representative of the activities associated with the candidate as indicated by the contextual information; and provide a response to the request based on the likelihood.",
+      "16 . A non-transitory computer-readable medium storing executable instructions that when executed by an electronic processor, cause the electronic processor to: receive a multi-modal content item depicting an entity and a request to validate the multi-modal content item; determine, based on the multi-modal content item, a candidate for the entity and contextual information indicating activities associated with the candidate; determine a likelihood that activity represented in the multi-modal content item is representative of the activities associated with the candidate as indicated by the contextual information; and provide a response to the request based on the likelihood."
+    ],
+    "assignees": [
+      "Google LLC"
+    ],
+    "inventors": [
+      "Dong Jin Kwon",
+      "Yintao Liu",
+      "Alireza Samadianzakaria",
+      "Aayushi Kulshrestha",
+      "Eric Jongman Kim",
+      "Lara Princisvalle",
+      "Benjamin Max Ewing"
+    ],
+    "priority_date": "2024-10-24",
+    "filing_date": "2024-10-24",
+    "publication_date": "2026-12-08",
+    "status": "Active",
+    "cpc_codes": [
+      "G06F21/00",
+      "G06F21/60",
+      "G06F21/62",
+      "G06F21/6218"
+    ],
+    "family": [],
+    "cited_by_count": 0
+  },
+  "analysis": {
+    "title_it": "Validazione di contenuti multimodali tramite rilevamento di impersonificazioni",
+    "summary": "Il brevetto affronta il problema della validazione di contenuti multimodali (video, immagini, audio) che potrebbero contenere impersonificazioni di figure pubbliche, inclusi deepfake generati dall'AI. Il sistema riceve un contenuto da validare, identifica un candidato per l'entità raffigurata, recupera informazioni contestuali sul candidato (background, tipo di attività tipiche, storia degli endorsement), genera un prompt che include queste informazioni insieme ai metadati del contenuto (trascrizione, OCR, frame chiave) e lo elabora attraverso un modello generativo che determina la probabilità che il contenuto contenga un'impersonificazione.",
+    "theme": "qualita_fiducia",
+    "seo_relevance": 3,
+    "scope": "Validazione contenuti multimodali, non specificato Search web",
+    "what_it_claims": "La rivendicazione indipendente 1 copre un metodo che riceve un contenuto multimodale raffigurante un'entità e una richiesta di validazione, determina un candidato per l'entità e informazioni contestuali indicanti attività associate al candidato, determina una probabilità che l'attività rappresentata nel contenuto sia rappresentativa delle attività associate al candidato come indicato dalle informazioni contestuali, e fornisce una risposta alla richiesta basata sulla probabilità.\n\nLa rivendicazione 2 aggiunge la generazione di metadati dal contenuto multimodale, dove la determinazione della probabilità include la misurazione della similarità dell'attività rappresentata rispetto alle attività associate al candidato. La rivendicazione 3 specifica che i metadati possono includere una trascrizione del contenuto, testo determinato via OCR, o frame chiave. La rivendicazione 4 indica che la risposta può segnalare che il contenuto include un'impersonificazione basandosi sulla probabilità.\n\nLe rivendicazioni 5-8 dettagliano criteri di confronto: la rivendicazione 5 copre il confronto con il tipo di attività supportato dal candidato; la rivendicazione 6 verifica se un prodotto promosso non è del tipo tipicamente supportato dal candidato; le rivendicazioni 7-8 coprono il confronto con la storia degli engagement passati del candidato, verificando se un prodotto promosso non è incluso in tale storia.\n\nLe rivendicazioni 9-10 ribadiscono l'elaborazione per generare metadati (trascrizione, OCR, frame chiave) per determinare l'attività rappresentata. La rivendicazione 11 copre il recupero delle informazioni contestuali basandosi su un identificatore di entità. La rivendicazione 12 specifica che la determinazione considera il tipo di engagement e la storia degli engagement passati.\n\nLe rivendicazioni 13-20 sono rivendicazioni di sistema e supporto non transitorio che ricalcano sostanzialmente le rivendicazioni di metodo, con la rivendicazione 14 che aggiunge che il candidato può essere determinato tramite un modello di machine learning addestrato a riconoscere entità o via sistema di riconoscimento facciale, e la rivendicazione 15 che specifica che le informazioni contestuali possono essere recuperate da un knowledge engine basandosi sull'identificatore di entità.",
+    "seo_reading": "La descrizione contempla un sistema di validazione multimodale (media validation system 130, paragrafi relativi a FIG. 2) che utilizza un modello generativo per rilevare impersonificazioni di figure pubbliche in contenuti multimodali, inclusi deepfake generati dall'AI. Il sistema include diversi moduli: un recognition module 220 che identifica entità tramite modelli di machine learning o riconoscimento facciale, un context module 230 che recupera profili e informazioni contestuali dal knowledge engine 232, e un validation module 240 che genera prompt per il generative model 242.\n\nLa descrizione specifica che le informazioni contestuali possono includere l'occupazione dell'individuo, eventi importanti della vita, tipi di engagement o attività con cui l'entità è tipicamente coinvolta (\"the type of product that the entity typically supports\"), e una storia degli engagement (\"products the entity has endorsed or otherwise been associated\", paragrafo relativo al context module 230). Il sistema genera metadati dal contenuto multimodale includendo trascrizioni (ASR), testo via OCR, thumbnail e frame chiave identificati dividendo il contenuto in gruppi di frame continuamente simili.\n\nLa Tabella 1 mostra un esempio di prompt che combina trascrizioni, testi OCR, immagini thumbnail, frame images e background dell'entità, chiedendo se il video usa un'impersonificazione per promuovere affermazioni \"too-good-to-be-true\". La Tabella 3 riporta risultati di efficacia: usando tutte le informazioni (thumbnail/frame + contesto entità) si ottiene 91,83% di recall con 2,99% di falsi positivi; rimuovendo thumbnail/frame il recall scende a 41,09%; rimuovendo il contesto dell'entità il recall rimane alto (92,82%) ma i falsi positivi salgono a 16,42%.\n\nPer la SEO, questo brevetto potrebbe indicare che Google stia sviluppando capacità di validazione per contenuti multimodali che raffigurano entità note, potenzialmente applicabile a contenuti pubblicitari o altri contenuti indicizzati. Se implementato in Search, potrebbe influenzare quali contenuti multimodali vengono considerati affidabili o idonei alla visualizzazione. Il sistema si baserebbe su coerenza tra il contenuto e il profilo storico dell'entità (tipo di prodotti tipicamente endorsati, storia degli engagement), suggerendo che contenuti che mostrano entità in attività non coerenti con il loro profilo potrebbero essere penalizzati o filtrati. Tuttavia, la descrizione non afferma esplicitamente che questo sistema sia in uso in Google Search: l'ambiente descritto (FIG. 1) menziona un search system 120 che \"may be configured to provide validated multi-modal content items\" ma il brevetto non dichiara che questo sia attivo in produzione.",
+    "limits": [
+      "Il brevetto non dimostra che questo sistema sia attivo in Google Search o in altri prodotti Google: la descrizione parla di integrazione possibile con un search system ma sempre in termini ipotetici (\"may be configured\").",
+      "Non è chiaro se il sistema si applichi a contenuti organici indicizzati o solo a contenuti pubblicitari: gli esempi menzionano \"advertisement\" ma il metodo è descritto in termini generali per \"multi-modal content items\".",
+      "Il brevetto non specifica soglie concrete per determinare quando un contenuto viene rifiutato, né quali azioni vengono intraprese oltre a fornire una risposta di validazione.",
+      "La data di priorità è molto recente (ottobre 2024) e il brevetto è stato concesso rapidamente (dicembre 2025): questo potrebbe indicare un fast-track ma non fornisce indicazioni sulla maturità dell'implementazione."
+    ],
+    "implications": [
+      "Mantenere coerenza tra contenuti multimodali che raffigurano persone note e il profilo pubblico di tali persone: evitare di associare figure pubbliche a prodotti o attività non coerenti con la loro storia documentata.",
+      "Documentare chiaramente autorizzazioni e partnership quando si utilizzano immagini o video di figure pubbliche, anche se non si tratta di impersonificazioni, per facilitare eventuali processi di validazione.",
+      "Prestare attenzione alla qualità e autenticità di contenuti multimodali, specialmente quelli generati o modificati con AI, fornendo metadati e informazioni di contesto che ne attestino la legittimità.",
+      "Considerare che sistemi di validazione automatica potrebbero analizzare non solo l'aspetto visivo ma anche il contesto semantico (cosa viene promosso, coerenza con attività note) dei contenuti multimodali."
+    ],
+    "key_terms": [
+      {
+        "term": "multi-modal content item",
+        "explanation": "Contenuto che include più modalità come video, immagini, audio e testo, che raffigura un'entità da validare"
+      },
+      {
+        "term": "impersonation",
+        "explanation": "Imitazione ingannevole di un'altra entità, persona o brand, inclusi deepfake generati dall'AI che rappresentano falsamente endorsement o affermazioni"
+      },
+      {
+        "term": "contextual information",
+        "explanation": "Informazioni di contesto e background di un'entità che includono occupazione, eventi importanti, tipi di attività tipicamente supportate e storia degli engagement passati"
+      },
+      {
+        "term": "knowledge engine",
+        "explanation": "Sistema che include un datastore a grafo di entità e fatti associati, utilizzato per recuperare informazioni accurate su entità identificate"
+      },
+      {
+        "term": "generative model",
+        "explanation": "Modello multimodale addestrato a comprendere e generare testo, immagini, audio e video, utilizzato per determinare la probabilità di impersonificazione elaborando prompt che combinano contenuto e contesto"
+      },
+      {
+        "term": "history of past engagements",
+        "explanation": "Cronologia degli endorsement, sponsorizzazioni o associazioni passate di un'entità, utilizzata per verificare la coerenza con attività rappresentate in nuovi contenuti"
+      }
+    ]
+  },
+  "origin": "discovery",
+  "generated_at": "2026-12-29T18:14:27.325584Z",
+  "model_used": "anthropic/claude-sonnet-4.5",
+  "cost_eur": 0.07052904000000002
+}
